@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "prov": "openai-compatible-chat-supertoken",
+      "url": "https://std.ai.id/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "supertoken",
+      "name": "SuperToken",
+      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 500M tokens/day shared across all users. Signup: https://std.ai.id",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    }
+  ]
+}

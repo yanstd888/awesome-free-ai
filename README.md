@@ -24,7 +24,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ```text
 AWESOME FREE AI                           2026-12-16
 ----------------------------------------------------
- 38  LLM APIs                                  $0.00
+ 39  LLM APIs                                  $0.00
  15  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-16
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-160  services, each with a source
-152  verified by a person
+161  services, each with a source
+153  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://yanstd888.github.io/awesome-free-ai/) has all 160 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://yanstd888.github.io/awesome-free-ai/) has all 161 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -90,7 +90,7 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 38 services. 30 built into 9RouterX. 34 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 39 services. 30 built into 9RouterX. 35 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | no card | OpenAI format | built in | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | Monthly free tier of at least 1M tokens across open models, renewed each calendar month. | At least 1M tokens/month, renewed monthly | no card | OpenAI format | import file | 2026-12-16 |
 | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | Free tier for many Gemini models; input and output tokens are free of charge with per-model rate limits. | not published | not stated | OpenAI format | built in | 2026-12-16 |
+| [GrexLabs](https://yanstd888.github.io/awesome-free-ai/s/grexlabs/) | Keyless OpenAI-compatible gateway with free :free models and daily request caps. | keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day | no signup | OpenAI format | import file | 2026-12-16 |
 | [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/) | Fast LPU inference with a free tier on open models. | Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table | not stated | OpenAI format | built in | 2026-12-16 |
 | [Inference.net](https://yanstd888.github.io/awesome-free-ai/s/inference-net/) | Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment. | Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment | not stated | OpenAI format | built in | 2026-12-16 |
 | [Inpherio](https://yanstd888.github.io/awesome-free-ai/s/inpherio/) | UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps. | 25 free calls/day total; up to 20 calls/hour per free model | no card | OpenAI format | import file | 2026-12-16 |

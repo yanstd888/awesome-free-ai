@@ -24,7 +24,7 @@
 ```text
 AWESOME FREE AI                           2026-12-16
 ----------------------------------------------------
- 38  LLM APIs                                  $0.00
+ 39  LLM APIs                                  $0.00
  15  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-16
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-160  项服务，均有来源
-152  已人工核验
+161  项服务，均有来源
+153  已人工核验
 合计                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-16
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 160 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 161 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -90,7 +90,7 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 38 项服务，30 项已内置于 9RouterX，34 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 39 项服务，30 项已内置于 9RouterX，35 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,7 @@ npm install -g 9routerx && 9routerx
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | 每月免费套餐，跨开源模型至少 100 万 token，按自然月更新。 | At least 1M tokens/month, renewed monthly | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | 多个 Gemini 模型提供免费套餐；输入和输出 token 免费，但有按模型的速度限制。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [GrexLabs](https://yanstd888.github.io/awesome-free-ai/s/grexlabs/) | 无需密钥的 OpenAI 兼容网关，提供 :free 模型免费层和每日请求上限。 | keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/) | 面向开源模型的免费套餐，提供高速 LPU 推理。 | Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Inference.net](https://yanstd888.github.io/awesome-free-ai/s/inference-net/) | Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment. | Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Inpherio](https://yanstd888.github.io/awesome-free-ai/s/inpherio/) | 英国模型市场，标注 Free 的模型可免费调用，但有每小时和每日上限。 | 25 free calls/day total; up to 20 calls/hour per free model | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |

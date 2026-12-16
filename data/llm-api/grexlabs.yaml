@@ -1,0 +1,46 @@
+id: grexlabs
+name: GrexLabs
+category: llm-api
+url: https://www.grexlabs.in
+summary: Keyless OpenAI-compatible gateway with free :free models and daily request caps.
+summary_i18n:
+  id: "Gateway OpenAI-compatible tanpa kunci dengan model :free gratis dan batas permintaan harian."
+  zh-CN: "无需密钥的 OpenAI 兼容网关，提供 :free 模型免费层和每日请求上限。"
+free_type: permanent
+signup_url: https://www.grexlabs.in/signup
+limits: keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day
+access:
+- api
+requires:
+  account: false
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://www.grexlabs.in/api/v1
+  keyless: true
+  models_endpoint_public: true
+commercial_use: null
+watch:
+  url: "https://www.grexlabs.in/faq"
+  contains: ["keyless IPs get 60 requests per minute"]
+tos: ok
+data_use: Prompts and completions are processed transiently and are not used to train models, per the privacy policy.
+affiliation: none
+notes: The free plan says unlimited, but the FAQ and terms set per-IP and per-key daily caps.
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+- url: https://www.grexlabs.in/docs
+  quote: "Base URL: https://www.grexlabs.in/api/v1"
+  checked: '2026-12-16'
+- url: https://www.grexlabs.in/faq
+  quote: "keyless IPs get 60 requests per minute, 20 per 10 seconds and 100 per day"
+  checked: '2026-12-16'
+- url: https://www.grexlabs.in/terms
+  quote: "Free tier accounts are limited to 1,000 requests per day per API key."
+  checked: '2026-12-16'
+- url: https://www.grexlabs.in/privacy
+  quote: "We do not use your prompts to train machine-learning models."
+  checked: '2026-12-16'

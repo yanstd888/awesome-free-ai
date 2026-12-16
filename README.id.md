@@ -24,7 +24,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ```text
 AWESOME FREE AI                           2026-12-16
 ----------------------------------------------------
- 38  API LLM                                   $0.00
+ 39  API LLM                                   $0.00
  15  Aplikasi chat                             $0.00
  20  Agent coding dan IDE                      $0.00
  14  Pembuatan gambar                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-16
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-160  layanan, semuanya bersumber
-152  diverifikasi manusia
+161  layanan, semuanya bersumber
+153  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 160 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 161 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -90,7 +90,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 38 layanan. 30 bawaan 9RouterX. 34 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 39 layanan. 30 bawaan 9RouterX. 35 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | Paket gratis bulanan minimal 1 juta token untuk berbagai model terbuka, diperbarui tiap bulan kalender. | At least 1M tokens/month, renewed monthly | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | Paket gratis untuk banyak model Gemini; token input dan output gratis dengan batas laju per model. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
+| [GrexLabs](https://yanstd888.github.io/awesome-free-ai/s/grexlabs/) | Gateway OpenAI-compatible tanpa kunci dengan model :free gratis dan batas permintaan harian. | keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day | tanpa daftar | format OpenAI | file impor | 2026-12-16 |
 | [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/) | Inferensi LPU cepat dengan paket gratis untuk model terbuka. | Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Inference.net](https://yanstd888.github.io/awesome-free-ai/s/inference-net/) | Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment. | Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Inpherio](https://yanstd888.github.io/awesome-free-ai/s/inpherio/) | Marketplace Inggris dengan panggilan gratis untuk model berlabel Free, dibatasi per jam dan per hari. | 25 free calls/day total; up to 20 calls/hour per free model | tanpa kartu | format OpenAI | file impor | 2026-12-16 |

@@ -292,6 +292,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "grexlabs",
+      "name": "GrexLabs",
+      "url": "https://www.grexlabs.in",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/grexlabs/",
+      "signup_url": "https://www.grexlabs.in/signup",
+      "base_url": "https://www.grexlabs.in/api/v1",
+      "openai_compatible": true,
+      "keyless": true,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day",
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Prompts and completions are processed transiently and are not used to train models, per the privacy policy.",
+      "status": "active",
+      "last_verified": "2026-12-16"
+    },
+    {
       "id": "groq",
       "name": "Groq",
       "url": "https://groq.com",

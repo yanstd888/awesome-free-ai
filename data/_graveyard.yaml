@@ -40,3 +40,7 @@
   ended: null
   what: No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402.
   source: https://docs.mistral.ai/admin/billing-usage/usage-limits
+- name: Intel Tiber AI Cloud
+  ended: null
+  what: ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms.
+  source: https://cloud.intel.com

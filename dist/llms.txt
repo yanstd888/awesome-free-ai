@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 159 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-16.
+> Curated, machine-readable list of free AI services: 161 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-16.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -12,8 +12,10 @@
 - [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/): Free tier with a daily credit allowance for the API, agent jobs and browser chat. Limits: 15 RPM, 20K tokens/minute, 20K tokens/day. Card required. Base URL: https://api.aionlabs.ai/v1. Verified 2026-12-16.
 - [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/): Free token quota per Qwen model for new accounts. Limits: 1M tokens per model, valid 90 days. Base URL: https://WORKSPACE_ID.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1. Verified 2026-12-16.
 - [AnyAPI](https://yanstd888.github.io/awesome-free-ai/s/anyapi/): Unified API gateway with a free plan of 100K tokens a day. Limits: Free: 100K AnyTokens/day; all free models. Base URL: https://api.anyapi.ai/v1. Verified 2026-12-16.
+- [API Airforce](https://yanstd888.github.io/awesome-free-ai/s/api-airforce/): Free API plan for basic models with a low per-minute and daily request cap. Limits: 1 request/min, 1,000 requests/day. Base URL: https://api.airforce/v1. Verified 2026-12-16.
 - [AxForge](https://yanstd888.github.io/awesome-free-ai/s/axforge/): Free monthly token allowance on open chat models hosted in the EU. Limits: 3M free tokens every 30 days, shared across 10 models. Card required. Base URL: https://api.axforge.ai/v1. Verified 2026-12-16.
 - [Baseten](https://yanstd888.github.io/awesome-free-ai/s/baseten/): New workspaces receive testing and deployment credits; no perpetual free plan. Verified 2026-12-16.
+- [BazaarLink](https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/): Free API key for six free models with shared per-account daily limits. Limits: 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models. Base URL: https://api.bazaarlink.ai/v1. Verified 2026-12-16.
 - [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/): Inference API with a $5 free trial credit and token-based rate limits. Limits: Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM. Base URL: https://api.cerebras.ai/v1. Verified 2026-12-16.
 - [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/): Daily free neuron allowance for text, image and speech models on Workers AI. Limits: 10,000 Neurons/day. Base URL: https://api.cloudflare.com/client/v4/accounts/ACCOUNT_ID/ai/v1. Verified 2026-12-16.
 - [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/): Trial API key for Command, Embed and Rerank models. Limits: 1,000 API calls/month. Base URL: https://api.cohere.com/v2. Verified 2026-12-16.
@@ -34,6 +36,7 @@
 - [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/): Free variants of many models, marked with the :free suffix. Limits: 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+. Base URL: https://openrouter.ai/api/v1. Verified 2026-12-16.
 - [OrcaRouter](https://yanstd888.github.io/awesome-free-ai/s/orcarouter/): OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Base URL: https://api.orcarouter.ai/v1. Verified 2026-12-16.
 - [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/): Anonymous free access to open-weight models hosted in the EU, with no API key. Limits: 2 requests/minute per IP per model anonymously; 400/minute per project with a key. Base URL: https://oai.endpoints.kepler.ai.cloud.ovh.net/v1. Verified 2026-12-16.
+- [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/): Free API tier for the micro and lite models with daily request and token caps. Limits: 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys. Base URL: https://api.plugsky.com/v1. Verified 2026-12-16.
 - [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/): OpenAI-compatible text API; a key is required and free balance comes from Quests. Limits: Quest credits; amount not published. Base URL: https://gen.pollinations.ai/v1. Verified 2026-12-16.
 - [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/): Free-tier API access to open models with daily rate limits. Limits: 20 RPM, 20 RPD, 200K TPD per model (Free Tier). Base URL: https://api.sambanova.ai/v1. Verified 2026-12-16.
 - [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/): Free token allowance on hosted open models in Europe. Limits: 1,000,000 tokens for new customers. Base URL: https://api.scaleway.ai/v1. Verified 2026-12-16.
@@ -43,7 +46,7 @@
 - [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/): Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Base URL: https://vaaya.ai/api/llm/v1. Verified 2026-12-16.
 - [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/): Every Vercel team gets $5/month in AI Gateway credits for free-tier models. Limits: $5/month credit, free-tier models only. Base URL: https://ai-gateway.vercel.sh/v1. Verified 2026-12-16.
 - [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/): GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. Limits: GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache. Base URL: https://open.bigmodel.cn/api/paas/v4. Verified 2026-12-16.
-- [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 500M tokens/day shared across all users. Base URL: https://std.ai.id/v1. Not verified yet.
+- [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Base URL: https://std.ai.id/v1. Not verified yet.
 - [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/): Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. Base URL: https://api.novita.ai/openai/v1. Not verified yet.
 
 ## Free AI chat apps
@@ -153,7 +156,6 @@
 - [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/): Weekly free GPU quota for notebooks; a Kaggle account is required. Limits: 30 GPU hours/week (quota resets weekly); 12 hours per session. Verified 2026-12-16.
 - [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/): Free Studio with 4-hour restarts; GPUs are pay-as-you-go. Limits: 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go. Verified 2026-12-16.
 - [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/): Monthly free credits for serverless GPU compute. Limits: $30/month free credits; 1 TiB/month free network egress. Verified 2026-12-16.
-- [Intel Tiber AI Cloud](https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/): Intel Tiber AI Cloud notebook service; availability could not be confirmed. Not verified yet.
 
 ## Free AI credits for students and startups
 

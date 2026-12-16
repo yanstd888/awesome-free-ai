@@ -27,11 +27,27 @@
       "status": "active"
     },
     {
+      "id": "api-airforce",
+      "name": "API Airforce",
+      "ninerouterx_id": "api-airforce",
+      "signup_url": "https://api.airforce/",
+      "limits": "1 request/min, 1,000 requests/day",
+      "status": "active"
+    },
+    {
       "id": "baseten",
       "name": "Baseten",
       "ninerouterx_id": "baseten",
       "signup_url": "https://app.baseten.co",
       "limits": null,
+      "status": "active"
+    },
+    {
+      "id": "bazaarlink",
+      "name": "BazaarLink",
+      "ninerouterx_id": "bazaarlink",
+      "signup_url": "https://bazaarlink.ai/free",
+      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models",
       "status": "active"
     },
     {

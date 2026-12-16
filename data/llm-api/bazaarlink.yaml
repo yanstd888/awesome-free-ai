@@ -1,0 +1,42 @@
+id: bazaarlink
+name: BazaarLink
+category: llm-api
+url: https://bazaarlink.ai
+signup_url: https://bazaarlink.ai/free
+summary: Free API key for six free models with shared per-account daily limits.
+free_type: permanent
+limits: 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models
+access: [api]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.bazaarlink.ai/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: null
+tos: caution
+data_use: BazaarLink does not train on request content; upstream model providers may train under their own policies.
+ninerouterx_id: bazaarlink
+affiliation: none
+watch:
+  url: https://bazaarlink.ai/free
+  contains: ["Free LLM API Start with free models"]
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+  - url: https://bazaarlink.ai/free
+    quote: "Free LLM API Start with free models · Shared limits apply Try 6 enabled free models."
+    checked: '2026-12-16'
+  - url: https://bazaarlink.ai/free
+    quote: "No credit: 10 RPM and 60 weighted units/day."
+    checked: '2026-12-16'
+  - url: https://bazaarlink.ai/docs
+    quote: "https://api.bazaarlink.ai/v1"
+    checked: '2026-12-16'
+  - url: https://bazaarlink.ai/privacy
+    quote: "BazaarLink 不使用您的請求內容訓練模型。"
+    checked: '2026-12-16'

@@ -1,0 +1,42 @@
+id: plugsky
+name: Plugsky
+category: llm-api
+url: https://plugsky.com
+signup_url: https://plugsky.com/
+summary: Free API tier for the micro and lite models with daily request and token caps.
+free_type: permanent
+limits: 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys
+access: [api]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.plugsky.com/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: null
+tos: ok
+data_use: Plugsky does not use prompts, completions, or RAG documents to train models; free-tier failover providers may keep short-lived abuse logs.
+ninerouterx_id: null
+affiliation: none
+watch:
+  url: https://plugsky.com/docs
+  contains: ["100 requests and 50K tokens/day"]
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+  - url: https://plugsky.com/docs
+    quote: "The free tier includes 100 requests and 50K tokens/day for accounts created from 2 November 2026, or 500 requests and 250K tokens/day for older accounts until migration"
+    checked: '2026-12-16'
+  - url: https://plugsky.com/docs
+    quote: "plus 1 concurrent request for those new accounts (2 for legacy accounts), 30 req/min, 2 API keys and no agents."
+    checked: '2026-12-16'
+  - url: https://plugsky.com/docs
+    quote: "https://api.plugsky.com/v1"
+    checked: '2026-12-16'
+  - url: https://plugsky.com/legal/privacy
+    quote: "We do not use your prompts, completions, or uploaded documents to train any AI model."
+    checked: '2026-12-16'

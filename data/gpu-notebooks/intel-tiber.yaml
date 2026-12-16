@@ -8,7 +8,7 @@ access:
 - web
 tos: ok
 affiliation: none
-status: unverified
+status: dead
 last_verified: null
 added: '2026-12-16'
 notes: ai.cloud.intel.com failed DNS resolution on 2026-12-16; cloud.intel.com opened but showed no free-tier or credit terms.

@@ -9,53 +9,53 @@
   decided: 2026-12-16
   note: Resells access to proprietary models at a discount ("80% Off"); no evidence the model owners permit it and no public quota.
 - name: Bazaarlink
-  url: null
+  url: https://bazaarlink.ai
   reason: Third-party gateway found in the 9RouterX catalog; quota unpublished.
-  decision: pending
+  decision: listed
   decided: 2026-12-16
-  note: Needs operator identity, a public quota page, and public terms before it can be listed.
+  note: "Listed as data/llm-api/bazaarlink.yaml after checking https://bazaarlink.ai/free and /docs on 2026-12-16. Six free models with 10 RPM and 60 weighted units/day without credit (20 RPM and 120 with credit), shared per account; terms and privacy are public."
 - name: Bluesminds
-  url: null
+  url: https://bluesminds.com
   reason: Third-party gateway; quota unpublished.
-  decision: pending
+  decision: rejected
   decided: 2026-12-16
-  note: Needs operator identity, a public quota page, and public terms.
+  note: "Checked https://bluesminds.com and /pricing on 2026-12-16. The site is an enterprise AI agent platform (\"Enterprise AI intelligence platform\") with no published free LLM API tier or quota."
 - name: API Airforce
-  url: null
+  url: https://api.airforce
   reason: Third-party gateway; quota unpublished.
-  decision: pending
+  decision: listed
   decided: 2026-12-16
-  note: Needs operator identity, a public quota page, and public terms.
+  note: "Listed as data/llm-api/api-airforce.yaml after checking https://api.airforce/terms/ and /docs/ on 2026-12-16. Free plan is 1 request/min and 1,000 requests/day for basic models; operated by Deloxity, LLC."
 - name: Silvr
-  url: null
+  url: https://silvrai.net
   reason: Shared daily dollar budget; no key validation.
-  decision: pending
+  decision: rejected
   decided: 2026-12-16
-  note: Needs key validation, operator identity, and published terms.
+  note: "https://silvrai.net/free publishes a $3.5/day free allowance on any model with no card, but there is no public terms or privacy policy: /terms, /privacy, /terms-of-service and /privacy-policy all return 404 (checked 2026-12-16). Revisit if terms are published."
 - name: Plugsky
-  url: null
+  url: https://plugsky.com
   reason: Free aliases; confirm operator and terms.
-  decision: pending
+  decision: listed
   decided: 2026-12-16
-  note: Needs operator identity and public terms.
+  note: "Listed as data/llm-api/plugsky.yaml after checking https://plugsky.com/docs and /legal/privacy on 2026-12-16. Free plan: 100 requests and 50K tokens/day for new accounts (500/250K legacy), 30 req/min, 2 concurrent, 2 API keys, micro and lite models, no card; operated by Plugsky Inc."
 - name: PowerTokens
-  url: null
+  url: https://powertokens.ai
   reason: Free GLM Flash route; confirm operator and terms.
-  decision: pending
+  decision: rejected
   decided: 2026-12-16
-  note: Needs operator identity and public terms.
+  note: "Checked https://powertokens.ai and /pricing on 2026-12-16. Pricing lists paid per-token rates only; no free plan, free model route or free quota is published on the official pages."
 - name: IteraCompute
-  url: null
+  url: https://iteracompute.com
   reason: 30M tokens/month claim; confirm operator and terms.
-  decision: pending
+  decision: rejected
   decided: 2026-12-16
-  note: Confirm the 30M tokens/month claim on an official page and read the terms.
+  note: "Checked https://iteracompute.com/free-tier-terms/ and /pricing/ on 2026-12-16. The Auto promotion ended (terms last updated 2026-11-24, retained allowances only for existing top-ups); current plans are $10 to $199 per 30 days. No 30M tokens/month free tier."
 - name: Blackbox AI (keyless)
   url: https://www.blackbox.ai
   reason: Keyless endpoint used by gateways; confirm it is an official, documented API.
-  decision: pending
+  decision: rejected
   decided: 2026-12-16
-  note: Blackbox is an official product; confirm the keyless endpoint is documented by Blackbox itself before listing it.
+  note: "Checked https://docs.blackbox.ai/api-reference/dedicated/introduction on 2026-12-16. The documented API requires an API key (\"Authorization: Bearer $BLACKBOX_API_KEY\"); no keyless endpoint is documented by Blackbox itself."
 - name: Movoa, Kavel, Veida
   url: null
   reason: Added to other lists by the same contributor with promotional copy; verify independently.

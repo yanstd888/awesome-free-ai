@@ -7,7 +7,7 @@ summary_i18n:
   id: "Marketplace token AI dengan paket gratis token harian bersama dan API key publik."
   zh-CN: "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
 free_type: permanent
-limits: 500M tokens/day shared across all users
+limits: null
 access:
 - api
 - web
@@ -21,10 +21,10 @@ api:
   keyless: false
   models_endpoint_public: false
 affiliation: maintainer
-notes: Free tier needs no signup and uses one shared public API key; 500M tokens/day shared across all users, reset 00:00 UTC.
+notes: Free tier needs no signup and uses one shared public API key; the shared daily quota is not published as a number, reset 00:00 UTC.
 watch:
   url: "https://std.ai.id/free"
-  contains: ["500 juta token per hari"]
+  contains: ["Kuota Free Tier dibatasi kuota harian untuk seluruh pengguna"]
 tos: ok
 status: changed
 status_since: '2026-12-16'
@@ -32,7 +32,7 @@ last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://std.ai.id/free
-  quote: Kuota Free Tier dibatasi 500 juta token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).
+  quote: Kuota Free Tier dibatasi kuota harian untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).
   checked: '2026-12-16'
 - url: https://std.ai.id/docs
   quote: BASE URL https://std.ai.id/v1

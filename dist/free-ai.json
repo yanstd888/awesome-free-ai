@@ -6,17 +6,17 @@
   "updated": "2026-12-16",
   "bot_checked_at": "2026-12-16T21:11:36.334Z",
   "counts": {
-    "total": 159,
-    "verified": 153,
+    "total": 161,
+    "verified": 156,
     "by_category": {
-      "llm-api": 37,
+      "llm-api": 40,
       "chat": 15,
       "coding": 20,
       "image": 14,
       "video": 12,
       "audio": 11,
       "embeddings-rag": 10,
-      "gpu-notebooks": 6,
+      "gpu-notebooks": 5,
       "credits": 6,
       "local": 10,
       "agents": 6,
@@ -322,6 +322,59 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/anyapi/"
     },
     {
+      "id": "api-airforce",
+      "name": "API Airforce",
+      "category": "llm-api",
+      "url": "https://api.airforce",
+      "signup_url": "https://api.airforce/",
+      "summary": "Free API plan for basic models with a low per-minute and daily request cap.",
+      "free_type": "permanent",
+      "limits": "1 request/min, 1,000 requests/day",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.airforce/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": "api-airforce",
+      "affiliation": "none",
+      "watch": {
+        "url": "https://api.airforce/terms/",
+        "contains": [
+          "Free Plan 1 req/min, 1000 req/day"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://api.airforce/terms/",
+          "quote": "Free Plan 1 req/min, 1000 req/day",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://api.airforce/docs/",
+          "quote": "point your base URL at https://api.airforce/v1",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/api-airforce/"
+    },
+    {
       "id": "axforge",
       "name": "AxForge",
       "category": "llm-api",
@@ -420,6 +473,69 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T21:11:15.742Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/baseten/"
+    },
+    {
+      "id": "bazaarlink",
+      "name": "BazaarLink",
+      "category": "llm-api",
+      "url": "https://bazaarlink.ai",
+      "signup_url": "https://bazaarlink.ai/free",
+      "summary": "Free API key for six free models with shared per-account daily limits.",
+      "free_type": "permanent",
+      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.bazaarlink.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
+      "ninerouterx_id": "bazaarlink",
+      "affiliation": "none",
+      "watch": {
+        "url": "https://bazaarlink.ai/free",
+        "contains": [
+          "Free LLM API Start with free models"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://bazaarlink.ai/free",
+          "quote": "Free LLM API Start with free models · Shared limits apply Try 6 enabled free models.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://bazaarlink.ai/free",
+          "quote": "No credit: 10 RPM and 60 weighted units/day.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://bazaarlink.ai/docs",
+          "quote": "https://api.bazaarlink.ai/v1",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://bazaarlink.ai/privacy",
+          "quote": "BazaarLink 不使用您的請求內容訓練模型。",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/"
     },
     {
       "id": "cerebras",
@@ -1539,6 +1655,69 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/"
     },
     {
+      "id": "plugsky",
+      "name": "Plugsky",
+      "category": "llm-api",
+      "url": "https://plugsky.com",
+      "signup_url": "https://plugsky.com/",
+      "summary": "Free API tier for the micro and lite models with daily request and token caps.",
+      "free_type": "permanent",
+      "limits": "100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.plugsky.com/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": "Plugsky does not use prompts, completions, or RAG documents to train models; free-tier failover providers may keep short-lived abuse logs.",
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "watch": {
+        "url": "https://plugsky.com/docs",
+        "contains": [
+          "100 requests and 50K tokens/day"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://plugsky.com/docs",
+          "quote": "The free tier includes 100 requests and 50K tokens/day for accounts created from 2 November 2026, or 500 requests and 250K tokens/day for older accounts until migration",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://plugsky.com/docs",
+          "quote": "plus 1 concurrent request for those new accounts (2 for legacy accounts), 30 req/min, 2 API keys and no agents.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://plugsky.com/docs",
+          "quote": "https://api.plugsky.com/v1",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://plugsky.com/legal/privacy",
+          "quote": "We do not use your prompts, completions, or uploaded documents to train any AI model.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/plugsky/"
+    },
+    {
       "id": "pollinations-text",
       "name": "Pollinations (text)",
       "category": "llm-api",
@@ -1992,7 +2171,7 @@
         "zh-CN": "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
       },
       "free_type": "permanent",
-      "limits": "500M tokens/day shared across all users",
+      "limits": null,
       "access": [
         "api",
         "web"
@@ -2009,11 +2188,11 @@
         "models_endpoint_public": false
       },
       "affiliation": "maintainer",
-      "notes": "Free tier needs no signup and uses one shared public API key; 500M tokens/day shared across all users, reset 00:00 UTC.",
+      "notes": "Free tier needs no signup and uses one shared public API key; the shared daily quota is not published as a number, reset 00:00 UTC.",
       "watch": {
         "url": "https://std.ai.id/free",
         "contains": [
-          "500 juta token per hari"
+          "Kuota Free Tier dibatasi kuota harian untuk seluruh pengguna"
         ]
       },
       "tos": "ok",
@@ -2024,7 +2203,7 @@
       "evidence": [
         {
           "url": "https://std.ai.id/free",
-          "quote": "Kuota Free Tier dibatasi 500 juta token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).",
+          "quote": "Kuota Free Tier dibatasi kuota harian untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).",
           "checked": "2026-12-16"
         },
         {
@@ -5160,33 +5339,6 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/modal/"
     },
     {
-      "id": "intel-tiber",
-      "name": "Intel Tiber AI Cloud",
-      "category": "gpu-notebooks",
-      "url": "https://ai.cloud.intel.com",
-      "summary": "Intel Tiber AI Cloud notebook service; availability could not be confirmed.",
-      "free_type": "permanent",
-      "access": [
-        "web"
-      ],
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "ai.cloud.intel.com failed DNS resolution on 2026-12-16; cloud.intel.com opened but showed no free-tier or credit terms.",
-      "evidence": [
-        {
-          "url": "https://cloud.intel.com",
-          "note": "Official Intel cloud page; no free-tier text found on 2026-12-16.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "down",
-      "bot_checked_at": "2026-12-16T21:11:14.060Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/"
-    },
-    {
       "id": "aws-activate",
       "name": "AWS Activate",
       "category": "credits",
@@ -6413,6 +6565,12 @@
       "ended": null,
       "what": "No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402.",
       "source": "https://docs.mistral.ai/admin/billing-usage/usage-limits"
+    },
+    {
+      "name": "Intel Tiber AI Cloud",
+      "ended": null,
+      "what": "ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms.",
+      "source": "https://cloud.intel.com"
     }
   ]
 }

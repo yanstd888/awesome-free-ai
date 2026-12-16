@@ -93,6 +93,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "api-airforce",
+      "name": "API Airforce",
+      "url": "https://api.airforce",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/api-airforce/",
+      "signup_url": "https://api.airforce/",
+      "base_url": "https://api.airforce/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": "api-airforce",
+      "free_type": "permanent",
+      "limits": "1 request/min, 1,000 requests/day",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-16"
+    },
+    {
       "id": "axforge",
       "name": "AxForge",
       "url": "https://axforge.ai",
@@ -134,6 +156,28 @@
       },
       "tos": "ok",
       "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "bazaarlink",
+      "name": "BazaarLink",
+      "url": "https://bazaarlink.ai",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/",
+      "signup_url": "https://bazaarlink.ai/free",
+      "base_url": "https://api.bazaarlink.ai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": "bazaarlink",
+      "free_type": "permanent",
+      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
       "status": "active",
       "last_verified": "2026-12-16"
     },
@@ -581,6 +625,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "plugsky",
+      "name": "Plugsky",
+      "url": "https://plugsky.com",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/plugsky/",
+      "signup_url": "https://plugsky.com/",
+      "base_url": "https://api.plugsky.com/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Plugsky does not use prompts, completions, or RAG documents to train models; free-tier failover providers may keep short-lived abuse logs.",
+      "status": "active",
+      "last_verified": "2026-12-16"
+    },
+    {
       "id": "pollinations-text",
       "name": "Pollinations (text)",
       "url": "https://pollinations.ai",
@@ -783,7 +849,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "500M tokens/day shared across all users",
+      "limits": null,
       "requires": {
         "account": false,
         "credit_card": false,

@@ -86,14 +86,14 @@
       "apiType": "chat"
     },
     {
-      "prov": "openai-compatible-chat-vaaya",
-      "url": "https://vaaya.ai/api/llm/v1",
+      "prov": "openai-compatible-chat-plugsky",
+      "url": "https://api.plugsky.com/v1",
       "api": [],
       "keys": [],
       "models": "free",
-      "prefix": "vaaya",
-      "name": "Vaaya",
-      "note": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Signup: https://vaaya.ai/free-llm-api/key",
+      "prefix": "plugsky",
+      "name": "Plugsky",
+      "note": "Free API tier for the micro and lite models with daily request and token caps. Limits: 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys. Signup",
       "type": "openai-compatible",
       "apiType": "chat"
     }

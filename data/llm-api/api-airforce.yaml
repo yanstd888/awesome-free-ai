@@ -1,0 +1,36 @@
+id: api-airforce
+name: API Airforce
+category: llm-api
+url: https://api.airforce
+signup_url: https://api.airforce/
+summary: Free API plan for basic models with a low per-minute and daily request cap.
+free_type: permanent
+limits: 1 request/min, 1,000 requests/day
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.airforce/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: api-airforce
+affiliation: none
+watch:
+  url: https://api.airforce/terms/
+  contains: ["Free Plan 1 req/min, 1000 req/day"]
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+  - url: https://api.airforce/terms/
+    quote: "Free Plan 1 req/min, 1000 req/day"
+    checked: '2026-12-16'
+  - url: https://api.airforce/docs/
+    quote: "point your base URL at https://api.airforce/v1"
+    checked: '2026-12-16'

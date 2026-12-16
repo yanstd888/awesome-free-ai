@@ -2,17 +2,21 @@ id: adobe-firefly
 name: Adobe Firefly
 category: image
 url: https://firefly.adobe.com
-summary: Monthly free generative credits; designed for commercially safe output.
+summary: Free daily generations plus paid credit plans; designed for commercially safe output.
 free_type: credits
+limits: Free daily generations; amount not published
 access:
 - web
+requires:
+  account: true
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
-notes: Adobe pricing and help pages returned Access Denied from this environment on 2026-12-16; free credit terms could not be confirmed.
+notes: Adobe Firefly plans page confirmed free daily generations on 2026-12-16.
 evidence:
-- url: https://firefly.adobe.com
-  note: Official site opened 2026-12-16; no free-tier or credit details shown without an account.
+- url: https://www.adobe.com/products/firefly/plans.html
+  quote: "You don't need a plan to get free daily generations for images, video, and audio, with access to popular models like Nano Banana and Luma Ray 3.14."
+  note: Official plans page, free section.
   checked: '2026-12-16'

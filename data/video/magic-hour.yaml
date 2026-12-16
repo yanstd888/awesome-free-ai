@@ -1,0 +1,29 @@
+id: magic-hour
+name: Magic Hour Image-to-Video
+category: video
+url: https://magichour.ai/products/image-to-video
+summary: 'Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day.'
+free_type: permanent
+limits: 3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools
+access:
+- web
+requires:
+  account: false
+  credit_card: null
+  phone: null
+tos: ok
+data_use: Prompts, uploads and outputs are not used to train models, per the Terms and Privacy Policy.
+affiliation: none
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+notes: Submitted by the provider; this listing is editorial and unaffiliated.
+evidence:
+- url: https://magichour.ai/products/image-to-video
+  quote: Free 3-second clips at 480p with audio and a watermark. No sign up.
+  note: Official product page.
+  checked: '2026-12-16'
+- url: https://magichour.ai/faq
+  quote: Image-to-Video, Text-to-Video, AI Video Editor, and other video and audio tools share 3 free generation requests per day. Users on the same network share this allowance.
+  note: Official FAQ.
+  checked: '2026-12-16'

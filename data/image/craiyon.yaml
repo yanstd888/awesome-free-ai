@@ -2,21 +2,23 @@ id: craiyon
 name: Craiyon
 category: image
 url: https://www.craiyon.com
-summary: No-signup image generator with ads.
+summary: "No-signup image generator with a free, watermarked tier and paid plans."
 free_type: permanent
+limits: Free images with a watermark; paid plans add credits
 access:
 - web
 requires:
-  account: null
+  account: false
   credit_card: null
   phone: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
-notes: craiyon.com was blocked by Cloudflare from this environment on 2026-12-16; free offer could not be confirmed.
+notes: "Free, no-account tier confirmed on craiyon.com on 2026-12-16."
 evidence:
-- url: https://www.craiyon.com
-  note: Official site only; blocked by Cloudflare on 2026-12-16.
+- url: https://www.craiyon.com/en
+  quote: "Turn your words into AI images in seconds: photos, art, anime, logos and more. Free, no account needed."
+  note: "Official site."
   checked: '2026-12-16'

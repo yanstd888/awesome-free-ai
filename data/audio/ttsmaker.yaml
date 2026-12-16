@@ -2,16 +2,19 @@ id: ttsmaker
 name: TTSMaker
 category: audio
 url: https://ttsmaker.com
-summary: Free online text-to-speech tool.
+summary: "Free online text-to-speech tool with a weekly character allowance."
 free_type: permanent
+limits: 20,000 characters per week; some voices are unlimited
 access:
 - web
 tos: ok
+notes: "Free limit confirmed on ttsmaker.com on 2026-12-16."
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://ttsmaker.com
-  note: HTTP 403 Cloudflare security verification on ttsmaker.com and /faq; page text not readable
+- url: https://ttsmaker.com/
+  quote: "Enter the text that needs to be converted into speech, the free limit is 20000 characters per week, some voices support unlimited free use."
+  note: "Official site."
   checked: '2026-12-16'

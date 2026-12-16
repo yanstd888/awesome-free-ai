@@ -2,8 +2,9 @@ id: adobe-express-video
 name: Adobe Express
 category: video
 url: https://www.adobe.com/express/
-summary: AI video generation in Adobe Express; free-plan credit allowance could not be confirmed.
+summary: "AI video editing and generation in Adobe Express; the free plan includes limited AI credits."
 free_type: credits
+limits: "Free plan: limited generative AI credits and assets; no credit card"
 access:
 - web
 requires:
@@ -11,11 +12,12 @@ requires:
   credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
-notes: adobe.com pricing and help pages returned HTTP 403 from this environment on 2026-12-16; free video credits not confirmed.
+notes: "Adobe Express Free plan confirmed on adobe.com/express on 2026-12-16."
 evidence:
-- url: https://www.adobe.com/express/pricing
-  note: Official pricing page; blocked (HTTP 403) on 2026-12-16, so no quote could be read.
+- url: https://www.adobe.com/express/
+  quote: "Free to use. No credit card required."
+  note: "Official site, Adobe Express Free plan."
   checked: '2026-12-16'

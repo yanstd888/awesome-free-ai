@@ -74,3 +74,39 @@
   decision: rejected
   decided: 2026-12-16
   note: Promotional submissions from one contributor with no independent evidence of official free offers.
+- name: Saturn Cloud
+  url: https://saturncloud.io
+  reason: Paid GPU and serverless pricing only; no free tier or trial published.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://saturncloud.io/plans/saturn_cloud_plans/ on 2026-12-16. Page text: \"Pay for the tokens you use\""
+- name: DeepInfra
+  url: https://deepinfra.com
+  reason: Pay-as-you-go pricing only; no free tier or trial credit published.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://deepinfra.com/pricing on 2026-12-16. Page text: \"Low pay-as-you-go pricing - no long-term contracts, no hidden fees, no surprises.\""
+- name: Fireworks AI
+  url: https://fireworks.ai
+  reason: Serverless usage draws down prepaid credits; free training is a separate promotion, not free inference.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://fireworks.ai/pricing on 2026-12-16. Page text: \"Call any serverless model in seconds. No commitment. Usage draws down prepaid credits.\""
+- name: LLM7.io
+  url: https://llm7.io
+  reason: Usage is billed from balance; no free tier or trial credit published.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://llm7.io on 2026-12-16. Page text: \"Usage is billed at the applicable model rates and is subject to available balance, rate limits, and model availability.\""
+- name: Runcrate
+  url: https://www.runcrate.ai
+  reason: Prepaid balance only; no free tier or trial credit published.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://runcrate.com on 2026-12-16. Page text: \"One prepaid balance pays for GPUs, models and storage. These prices are live and are what you are billed.\""
+- name: DeepSeek Platform
+  url: https://platform.deepseek.com
+  reason: Paid per-token API; no free tier or public trial credit.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://api-docs.deepseek.com/quick_start/pricing on 2026-12-16. Page text: \"The corresponding fees will be directly deducted from your topped-up balance or granted balance, with a preference for using the granted balance first when both balances are available.\""

@@ -6,17 +6,17 @@
   "updated": "2026-12-16",
   "bot_checked_at": "2026-12-16T11:33:49.256Z",
   "counts": {
-    "total": 163,
-    "verified": 137,
+    "total": 158,
+    "verified": 151,
     "by_category": {
-      "llm-api": 41,
+      "llm-api": 36,
       "chat": 15,
       "coding": 20,
       "image": 14,
-      "video": 11,
+      "video": 12,
       "audio": 11,
       "embeddings-rag": 10,
-      "gpu-notebooks": 7,
+      "gpu-notebooks": 6,
       "credits": 6,
       "local": 10,
       "agents": 6,
@@ -804,6 +804,53 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/groq/"
     },
     {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "category": "llm-api",
+      "url": "https://inference.net",
+      "summary": "Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment.",
+      "free_type": "trial",
+      "limits": "Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.inference.net/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "ninerouterx_id": "inference-net",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "No automatic signup credit; phone-verification credit is conditional (checked 2026-12-16).",
+      "evidence": [
+        {
+          "url": "https://inference.net/docs/getting-started/",
+          "quote": "If the dashboard shows a Credits banner, you may be able to claim phone verification credit without a top-up.",
+          "note": "Official docs, add credits step.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://inference.net/subscription/",
+          "quote": "Get $5 welcome credit on your first eligible payment.",
+          "note": "Official subscription page.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:52.549Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inference-net/"
+    },
+    {
       "id": "inpherio",
       "name": "Inpherio",
       "category": "llm-api",
@@ -1291,6 +1338,52 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/"
     },
     {
+      "id": "pollinations-text",
+      "name": "Pollinations (text)",
+      "category": "llm-api",
+      "url": "https://pollinations.ai",
+      "summary": "OpenAI-compatible text API; a key is required and free balance comes from Quests.",
+      "free_type": "trial",
+      "limits": "Quest credits; amount not published",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://gen.pollinations.ai/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "ninerouterx_id": "pollinations-direct",
+      "notes": "No automatic free text tier; Quests add free balance (checked 2026-12-16).",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://pollinations.ai/",
+          "quote": "Complete Quests to add to your balance: solve GitHub issues, try models, or build an app or agent.",
+          "note": "Official site, Free credits section.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://gen.pollinations.ai/docs",
+          "quote": "client = OpenAI(base_url=\"https://gen.pollinations.ai/v1\", api_key=\"YOUR_API_KEY\")",
+          "note": "Text API requires a key.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:53.657Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/"
+    },
+    {
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "category": "llm-api",
@@ -1555,6 +1648,41 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/together-ai/"
     },
     {
+      "id": "upstage",
+      "name": "Upstage Console",
+      "category": "llm-api",
+      "url": "https://console.upstage.ai",
+      "summary": "Document AI API with free File Search; model inference is billed.",
+      "free_type": "permanent",
+      "limits": "File Search storage, processing and search free; model inference billed",
+      "access": [
+        "api"
+      ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.upstage.ai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "upstage",
+      "tos": "ok",
+      "affiliation": "none",
+      "notes": "upstage.ai pricing lists File Search storage, processing and search as Free; model tokens are billed (checked 2026-12-16).",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://upstage.ai/pricing",
+          "quote": "Search Free",
+          "note": "Official pricing page; File Search storage, processing and search are Free, model inference is not.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:54.427Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/upstage/"
+    },
+    {
       "id": "vaaya",
       "name": "Vaaya",
       "category": "llm-api",
@@ -1708,201 +1836,6 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/"
     },
     {
-      "id": "deepinfra",
-      "name": "DeepInfra",
-      "category": "llm-api",
-      "url": "https://deepinfra.com",
-      "summary": "Pay-as-you-go open-model hosting; no free tier or signup credit published.",
-      "free_type": "trial",
-      "limits": null,
-      "access": [
-        "api"
-      ],
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.deepinfra.com/v1/openai",
-        "keyless": false
-      },
-      "tos": "caution",
-      "ninerouterx_id": "deepinfra",
-      "notes": "No free tier or signup credit is listed on deepinfra.com/pricing or docs.deepinfra.com (checked 2026-12-16); pricing is per-token.",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://deepinfra.com/pricing",
-          "note": "Per-token pricing only; no free tier or signup credit (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:52.079Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepinfra/"
-    },
-    {
-      "id": "deepseek-platform",
-      "name": "DeepSeek Platform",
-      "category": "llm-api",
-      "url": "https://platform.deepseek.com",
-      "summary": "DeepSeek API with pay-as-you-go pricing; no free credits published.",
-      "free_type": "trial",
-      "limits": null,
-      "access": [
-        "api"
-      ],
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.deepseek.com/v1",
-        "keyless": false
-      },
-      "ninerouterx_id": "deepseek",
-      "notes": "No free credits or free tier are published on api-docs.deepseek.com pricing as of 2026-12-16.",
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://api-docs.deepseek.com/quick_start/pricing",
-          "note": "Lists paid per-token prices only; no free credits or trial (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:52.109Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-platform/"
-    },
-    {
-      "id": "fireworks",
-      "name": "Fireworks AI",
-      "category": "llm-api",
-      "url": "https://fireworks.ai",
-      "summary": "Small signup credit for open models.",
-      "free_type": "trial",
-      "limits": null,
-      "access": [
-        "api"
-      ],
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.fireworks.ai/inference/v1",
-        "keyless": false
-      },
-      "ninerouterx_id": "fireworks",
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "No free tier or signup credit found on fireworks.ai/pricing or docs.fireworks.ai (checked 2026-12-16); $1 credit unconfirmed.",
-      "evidence": [
-        {
-          "url": "https://fireworks.ai/pricing",
-          "quote": "Usage draws down prepaid credits.",
-          "note": "Pay-per-token serverless and reserved capacity; no free tier (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:52.195Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fireworks/"
-    },
-    {
-      "id": "inference-net",
-      "name": "Inference.net",
-      "category": "llm-api",
-      "url": "https://inference.net",
-      "summary": "Small signup credit for open models.",
-      "free_type": "trial",
-      "limits": null,
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.inference.net/v1",
-        "keyless": false,
-        "models_endpoint_public": true
-      },
-      "ninerouterx_id": "inference-net",
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "No free signup credit; inference.net/subscription offers $5 welcome credit only on your first eligible payment (checked 2026-12-16).",
-      "evidence": [
-        {
-          "url": "https://inference.net/docs/getting-started/",
-          "note": "Docs list pay-as-you-go top-ups from $10 and an optional phone-verification credit; no $1 signup credit (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        },
-        {
-          "url": "https://inference.net/subscription/",
-          "quote": "Get $5 welcome credit on your first eligible payment.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:52.549Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/inference-net/"
-    },
-    {
-      "id": "llm7",
-      "name": "LLM7.io",
-      "category": "llm-api",
-      "url": "https://llm7.io",
-      "summary": "OpenAI-compatible gateway for many models; an API key from the dashboard is required.",
-      "free_type": "permanent",
-      "signup_url": "https://dash.llm7.io/",
-      "limits": null,
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.llm7.io/v1",
-        "keyless": false,
-        "models_endpoint_public": true
-      },
-      "tos": "caution",
-      "ninerouterx_id": "llm7",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "llm7.io states pay-as-you-go access; API key required from dash.llm7.io. No free tier documented on llm7.io or docs.llm7.io (checked 2026-12-16).",
-      "evidence": [
-        {
-          "url": "https://llm7.io/",
-          "quote": "LLM7.io offers pay-as-you-go access.",
-          "checked": "2026-12-16"
-        },
-        {
-          "url": "https://docs.llm7.io/api-reference/introduction",
-          "quote": "https://api.llm7.io/v1",
-          "note": "API base URL",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:52.637Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llm7/"
-    },
-    {
       "id": "meta-llama-api",
       "name": "Meta Model API",
       "category": "llm-api",
@@ -1988,124 +1921,6 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-16T08:17:53.388Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/"
-    },
-    {
-      "id": "pollinations-text",
-      "name": "Pollinations (text)",
-      "category": "llm-api",
-      "url": "https://pollinations.ai",
-      "summary": "OpenAI-compatible text API with zero-price models that still require a key and a positive balance.",
-      "free_type": "permanent",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://gen.pollinations.ai/v1",
-        "keyless": false
-      },
-      "tos": "caution",
-      "ninerouterx_id": "pollinations-direct",
-      "notes": "No keyless free text tier found; docs say API calls use a key and free models need a positive Quest or paid balance.",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://gen.pollinations.ai/docs",
-          "quote": "client = OpenAI(base_url=\"https://gen.pollinations.ai/v1\", api_key=\"YOUR_API_KEY\")",
-          "checked": "2026-12-16"
-        },
-        {
-          "url": "https://pollinations.ai/",
-          "quote": "Complete Quests to add to your balance",
-          "note": "Free credits come from Quests; no automatic free text tier (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:53.657Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/"
-    },
-    {
-      "id": "runcrate",
-      "name": "Runcrate",
-      "category": "llm-api",
-      "url": "https://www.runcrate.ai",
-      "summary": "Open-model inference API with a CLI and dashboard; no free tier is documented.",
-      "free_type": "permanent",
-      "limits": null,
-      "signup_url": "https://www.runcrate.ai/dashboard/api-keys",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.runcrate.ai/v1",
-        "keyless": false
-      },
-      "ninerouterx_id": "runcrate",
-      "tos": "ok",
-      "affiliation": "none",
-      "notes": "No free usage or trial found on runcrate.ai/inference or its docs on 2026-12-16; free-tier claim unconfirmed.",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://www.runcrate.ai",
-          "note": "Site lists per-token and storage pricing; no free tier or trial found (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:53.686Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/runcrate/"
-    },
-    {
-      "id": "upstage",
-      "name": "Upstage Console",
-      "category": "llm-api",
-      "url": "https://console.upstage.ai",
-      "summary": "Trial credit for Solar Pro and Solar Mini.",
-      "free_type": "trial",
-      "limits": "$10 credit, 3 months",
-      "access": [
-        "api"
-      ],
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.upstage.ai/v1",
-        "keyless": false
-      },
-      "ninerouterx_id": "upstage",
-      "tos": "ok",
-      "affiliation": "none",
-      "notes": "upstage.ai pricing and console docs state no trial credit; only File Search storage/processing is free.",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://upstage.ai/pricing",
-          "note": "Only File Search storage, processing and search are listed as Free; no trial credit (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:54.427Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/upstage/"
     },
     {
       "id": "xiaomi-mimo",
@@ -2362,6 +2177,41 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/grok/"
     },
     {
+      "id": "kimi",
+      "name": "Kimi",
+      "category": "chat",
+      "url": "https://www.kimi.com",
+      "summary": "Chat with Moonshot's Kimi models and long-context document reading.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "limits": "Free plan: $0; 1 agent concurrent task",
+      "tos": "caution",
+      "notes": "The membership page lists a Free plan at $0 on 2026-12-16.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.kimi.com/membership/pricing",
+          "quote": "Free $0",
+          "note": "Free plan row in the plan table.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:47.096Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kimi/"
+    },
+    {
       "id": "lmarena",
       "name": "LMArena",
       "category": "chat",
@@ -2594,6 +2444,40 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/"
     },
     {
+      "id": "z-ai-chat",
+      "name": "Z.ai Chat",
+      "category": "chat",
+      "url": "https://chat.z.ai",
+      "summary": "Chat with Z.ai's GLM models; guest mode works without an account.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "limits": "Not published",
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://chat.z.ai",
+          "quote": "Guest",
+          "note": "Guest mode in the header on 2026-12-16; no free limit published.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:47.448Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/"
+    },
+    {
       "id": "deepseek-chat",
       "name": "DeepSeek Chat",
       "category": "chat",
@@ -2627,39 +2511,6 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/"
     },
     {
-      "id": "kimi",
-      "name": "Kimi",
-      "category": "chat",
-      "url": "https://www.kimi.com",
-      "summary": "Chat with Moonshot's Kimi models and long-context document reading.",
-      "free_type": "permanent",
-      "access": [
-        "web",
-        "app"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "limits": null,
-      "tos": "caution",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://www.kimi.com/membership/pricing",
-          "note": "Retry 2026-12-16 lists only paid membership plans; no free plan or free limits stated",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:47.096Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kimi/"
-    },
-    {
       "id": "meta-ai",
       "name": "Meta AI",
       "category": "chat",
@@ -2691,39 +2542,6 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-16T08:17:47.292Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-ai/"
-    },
-    {
-      "id": "z-ai-chat",
-      "name": "Z.ai Chat",
-      "category": "chat",
-      "url": "https://chat.z.ai",
-      "summary": "Chat with Z.ai's GLM models on web and app.",
-      "free_type": "permanent",
-      "access": [
-        "web",
-        "app"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "limits": null,
-      "tos": "caution",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://chat.z.ai",
-          "note": "Retry 2026-12-16 works as Guest but no official page states free terms or limits; z.ai redirects here",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:47.448Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/"
     },
     {
       "id": "aider",
@@ -3502,6 +3320,38 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/"
     },
     {
+      "id": "adobe-firefly",
+      "name": "Adobe Firefly",
+      "category": "image",
+      "url": "https://firefly.adobe.com",
+      "summary": "Free daily generations plus paid credit plans; designed for commercially safe output.",
+      "free_type": "credits",
+      "limits": "Free daily generations; amount not published",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "Adobe Firefly plans page confirmed free daily generations on 2026-12-16.",
+      "evidence": [
+        {
+          "url": "https://www.adobe.com/products/firefly/plans.html",
+          "quote": "You don't need a plan to get free daily generations for images, video, and audio, with access to popular models like Nano Banana and Luma Ray 3.14.",
+          "note": "Official plans page, free section.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:50.814Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-firefly/"
+    },
+    {
       "id": "canva-ai",
       "name": "Canva AI image tools",
       "category": "image",
@@ -3599,6 +3449,40 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T08:17:50.893Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/comfyui/"
+    },
+    {
+      "id": "craiyon",
+      "name": "Craiyon",
+      "category": "image",
+      "url": "https://www.craiyon.com",
+      "summary": "No-signup image generator with a free, watermarked tier and paid plans.",
+      "free_type": "permanent",
+      "limits": "Free images with a watermark; paid plans add credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "Free, no-account tier confirmed on craiyon.com on 2026-12-16.",
+      "evidence": [
+        {
+          "url": "https://www.craiyon.com/en",
+          "quote": "Turn your words into AI images in seconds: photos, art, anime, logos and more. Free, no account needed.",
+          "note": "Official site.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:50.924Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/craiyon/"
     },
     {
       "id": "dreamina-image",
@@ -3738,6 +3622,38 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/krea-image/"
     },
     {
+      "id": "leonardo",
+      "name": "Leonardo.Ai",
+      "category": "image",
+      "url": "https://leonardo.ai",
+      "summary": "Image and video generation with a free plan of 150 daily generations.",
+      "free_type": "permanent",
+      "limits": "150 generations per day on the Free plan",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "Leonardo pricing page confirmed a FREE plan with 150 daily generations on 2026-12-16.",
+      "evidence": [
+        {
+          "url": "https://leonardo.ai/pricing",
+          "quote": "150 / daily",
+          "note": "Official pricing page, Free plan daily generation limit.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:51.281Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/leonardo/"
+    },
+    {
       "id": "microsoft-designer",
       "name": "Microsoft Designer / Bing Image Creator",
       "category": "image",
@@ -3842,92 +3758,6 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-image/"
     },
     {
-      "id": "adobe-firefly",
-      "name": "Adobe Firefly",
-      "category": "image",
-      "url": "https://firefly.adobe.com",
-      "summary": "Monthly free generative credits; designed for commercially safe output.",
-      "free_type": "credits",
-      "access": [
-        "web"
-      ],
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "Adobe pricing and help pages returned Access Denied from this environment on 2026-12-16; free credit terms could not be confirmed.",
-      "evidence": [
-        {
-          "url": "https://firefly.adobe.com",
-          "note": "Official site opened 2026-12-16; no free-tier or credit details shown without an account.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:50.814Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-firefly/"
-    },
-    {
-      "id": "craiyon",
-      "name": "Craiyon",
-      "category": "image",
-      "url": "https://www.craiyon.com",
-      "summary": "No-signup image generator with ads.",
-      "free_type": "permanent",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": null,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "craiyon.com was blocked by Cloudflare from this environment on 2026-12-16; free offer could not be confirmed.",
-      "evidence": [
-        {
-          "url": "https://www.craiyon.com",
-          "note": "Official site only; blocked by Cloudflare on 2026-12-16.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:50.924Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/craiyon/"
-    },
-    {
-      "id": "leonardo",
-      "name": "Leonardo.Ai",
-      "category": "image",
-      "url": "https://leonardo.ai",
-      "summary": "Image generation and editing platform; free tier could not be confirmed.",
-      "free_type": "permanent",
-      "access": [
-        "web"
-      ],
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "leonardo.ai was blocked by Cloudflare on 2026-12-16; docs mention free or web app subscriptions but publish no free limits.",
-      "evidence": [
-        {
-          "url": "https://docs.leonardo.ai/docs/getting-started",
-          "note": "Official docs; no free-tier limits published.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:51.281Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/leonardo/"
-    },
-    {
       "id": "perchance",
       "name": "Perchance AI image generator",
       "category": "image",
@@ -3958,6 +3788,39 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-16T08:17:51.318Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perchance/"
+    },
+    {
+      "id": "adobe-express-video",
+      "name": "Adobe Express",
+      "category": "video",
+      "url": "https://www.adobe.com/express/",
+      "summary": "AI video editing and generation in Adobe Express; the free plan includes limited AI credits.",
+      "free_type": "credits",
+      "limits": "Free plan: limited generative AI credits and assets; no credit card",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "Adobe Express Free plan confirmed on adobe.com/express on 2026-12-16.",
+      "evidence": [
+        {
+          "url": "https://www.adobe.com/express/",
+          "quote": "Free to use. No credit card required.",
+          "note": "Official site, Adobe Express Free plan.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:56.058Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-express-video/"
     },
     {
       "id": "dreamina-video",
@@ -4022,6 +3885,72 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/google-flow/"
     },
     {
+      "id": "hailuo",
+      "name": "Hailuo AI",
+      "category": "video",
+      "url": "https://hailuoai.video",
+      "summary": "AI video generator with new-user free credits and paid credit packs.",
+      "free_type": "trial",
+      "limits": "New-user free credits; amount not published",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null
+      },
+      "tos": "ok",
+      "notes": "Homepage offers free credits to new users on 2026-12-16.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://hailuoai.video/",
+          "quote": "New users receive free credits and unlock AI video creation",
+          "note": "Official homepage sign-up banner.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:56.207Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hailuo/"
+    },
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "category": "video",
+      "url": "https://kling.ai",
+      "summary": "AI video generator with 3 free uses per day; subscribers get extra daily credits.",
+      "free_type": "permanent",
+      "limits": "3 free uses per day; paid credits for more",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "Membership page lists Daily 3 Free Uses on 2026-12-16.",
+      "evidence": [
+        {
+          "url": "https://kling.ai/app/membership/membership-plan",
+          "quote": "Daily 3 Free Uses",
+          "note": "Official membership page, model benefits.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:56.384Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kling/"
+    },
+    {
       "id": "ltx-video",
       "name": "LTX-Video",
       "category": "video",
@@ -4057,6 +3986,47 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T08:17:56.450Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ltx-video/"
+    },
+    {
+      "id": "magic-hour",
+      "name": "Magic Hour Image-to-Video",
+      "category": "video",
+      "url": "https://magichour.ai/products/image-to-video",
+      "summary": "Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day.",
+      "free_type": "permanent",
+      "limits": "3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Prompts, uploads and outputs are not used to train models, per the Terms and Privacy Policy.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "notes": "Submitted by the provider; this listing is editorial and unaffiliated.",
+      "evidence": [
+        {
+          "url": "https://magichour.ai/products/image-to-video",
+          "quote": "Free 3-second clips at 480p with audio and a watermark. No sign up.",
+          "note": "Official product page.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://magichour.ai/faq",
+          "quote": "Image-to-Video, Text-to-Video, AI Video Editor, and other video and audio tools share 3 free generation requests per day. Users on the same network share this allowance.",
+          "note": "Official FAQ.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/magic-hour/"
     },
     {
       "id": "pika",
@@ -4236,100 +4206,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T08:17:57.124Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/wan-video/"
-    },
-    {
-      "id": "adobe-express-video",
-      "name": "Adobe Express",
-      "category": "video",
-      "url": "https://www.adobe.com/express/",
-      "summary": "AI video generation in Adobe Express; free-plan credit allowance could not be confirmed.",
-      "free_type": "credits",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "adobe.com pricing and help pages returned HTTP 403 from this environment on 2026-12-16; free video credits not confirmed.",
-      "evidence": [
-        {
-          "url": "https://www.adobe.com/express/pricing",
-          "note": "Official pricing page; blocked (HTTP 403) on 2026-12-16, so no quote could be read.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:56.058Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/adobe-express-video/"
-    },
-    {
-      "id": "hailuo",
-      "name": "Hailuo AI",
-      "category": "video",
-      "url": "https://hailuoai.video",
-      "summary": "AI video generator with a free plan and paid credit packs.",
-      "free_type": "trial",
-      "limits": null,
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://hailuoai.video/pricing",
-          "note": "Pricing URL redirected to the homepage on 2026-12-16; no free-plan terms to quote",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:56.207Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/hailuo/"
-    },
-    {
-      "id": "kling",
-      "name": "Kling AI",
-      "category": "video",
-      "url": "https://klingai.com",
-      "summary": "Free Basic plan; the membership page lists daily free credits for subscribers only.",
-      "free_type": "permanent",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "Basic plan is $0, but no free credit allowance is listed for it on 2026-12-16.",
-      "evidence": [
-        {
-          "url": "https://kling.ai/app/membership/membership-plan",
-          "quote": "Daily Free Credits for Subscribers",
-          "note": "Official membership page; free-tier credits not confirmed.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:56.384Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kling/"
     },
     {
       "id": "chatterbox",
@@ -4627,6 +4503,35 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/suno/"
     },
     {
+      "id": "ttsmaker",
+      "name": "TTSMaker",
+      "category": "audio",
+      "url": "https://ttsmaker.com",
+      "summary": "Free online text-to-speech tool with a weekly character allowance.",
+      "free_type": "permanent",
+      "limits": "20,000 characters per week; some voices are unlimited",
+      "access": [
+        "web"
+      ],
+      "tos": "ok",
+      "notes": "Free limit confirmed on ttsmaker.com on 2026-12-16.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://ttsmaker.com/",
+          "quote": "Enter the text that needs to be converted into speech, the free limit is 20000 characters per week, some voices support unlimited free use.",
+          "note": "Official site.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:46.798Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ttsmaker/"
+    },
+    {
       "id": "whisper",
       "name": "Whisper",
       "category": "audio",
@@ -4657,32 +4562,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T08:17:46.799Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/whisper/"
-    },
-    {
-      "id": "ttsmaker",
-      "name": "TTSMaker",
-      "category": "audio",
-      "url": "https://ttsmaker.com",
-      "summary": "Free online text-to-speech tool.",
-      "free_type": "permanent",
-      "access": [
-        "web"
-      ],
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://ttsmaker.com",
-          "note": "HTTP 403 Cloudflare security verification on ttsmaker.com and /faq; page text not readable",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:46.798Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ttsmaker/"
     },
     {
       "id": "chroma",
@@ -5178,33 +5057,6 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/intel-tiber/"
     },
     {
-      "id": "saturn-cloud",
-      "name": "Saturn Cloud",
-      "category": "gpu-notebooks",
-      "url": "https://saturncloud.io",
-      "summary": "Notebook platform; a free hosted tier could not be confirmed.",
-      "free_type": "permanent",
-      "access": [
-        "web"
-      ],
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "notes": "Saturn Cloud's pricing and docs pages listed paid dedicated and serverless offerings only on 2026-12-16; no free-tier statement found.",
-      "evidence": [
-        {
-          "url": "https://saturncloud.io/plans/saturn_cloud_plans/",
-          "note": "Official plans page; paid GPU and serverless prices only, no free tier.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:50.600Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/saturn-cloud/"
-    },
-    {
       "id": "aws-activate",
       "name": "AWS Activate",
       "category": "credits",
@@ -5643,6 +5495,44 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llamafile/"
     },
     {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "category": "local",
+      "url": "https://lmstudio.ai",
+      "summary": "Desktop app to discover, download and run local models; the Free plan also includes the Bionic Agent.",
+      "free_type": "permanent",
+      "limits": "Free plan: $0; local models and Bionic Agent; cloud usage beyond the allowance needs credits",
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "open_source": {
+        "license": "Proprietary (free)"
+      },
+      "tos": "ok",
+      "notes": "lmstudio.ai/pricing lists a Free plan at $0 on 2026-12-16; the app is proprietary but free.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://lmstudio.ai/pricing",
+          "quote": "Yes. The Free plan includes Bionic Agent and local model support.",
+          "note": "Official pricing FAQ.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-16T08:17:55.641Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lm-studio/"
+    },
+    {
       "id": "ollama",
       "name": "Ollama",
       "category": "local",
@@ -5761,41 +5651,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T08:17:56.011Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/vllm/"
-    },
-    {
-      "id": "lm-studio",
-      "name": "LM Studio",
-      "category": "local",
-      "url": "https://lmstudio.ai",
-      "summary": "Desktop app to discover, download and run local models.",
-      "free_type": "open-source",
-      "access": [
-        "self-host",
-        "app"
-      ],
-      "requires": {
-        "account": false,
-        "credit_card": null,
-        "phone": null
-      },
-      "open_source": {
-        "license": "Proprietary (free)"
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://lmstudio.ai",
-          "note": "Official site only; the app is proprietary (no public license repo) and publishes no free-tier terms, so the open-source claim cannot be verified.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-16T08:17:55.641Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lm-studio/"
     },
     {
       "id": "activepieces",

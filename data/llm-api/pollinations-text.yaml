@@ -2,8 +2,9 @@ id: pollinations-text
 name: Pollinations (text)
 category: llm-api
 url: https://pollinations.ai
-summary: OpenAI-compatible text API with zero-price models that still require a key and a positive balance.
-free_type: permanent
+summary: "OpenAI-compatible text API; a key is required and free balance comes from Quests."
+free_type: trial
+limits: "Quest credits; amount not published"
 access:
 - api
 requires:
@@ -16,16 +17,17 @@ api:
   keyless: false
 tos: caution
 ninerouterx_id: pollinations-direct
-notes: No keyless free text tier found; docs say API calls use a key and free models need a positive Quest or paid balance.
+notes: "No automatic free text tier; Quests add free balance (checked 2026-12-16)."
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://gen.pollinations.ai/docs
-  quote: 'client = OpenAI(base_url="https://gen.pollinations.ai/v1", api_key="YOUR_API_KEY")'
-  checked: '2026-12-16'
 - url: https://pollinations.ai/
-  quote: Complete Quests to add to your balance
-  note: Free credits come from Quests; no automatic free text tier (checked 2026-12-16)
+  quote: "Complete Quests to add to your balance: solve GitHub issues, try models, or build an app or agent."
+  note: "Official site, Free credits section."
+  checked: '2026-12-16'
+- url: https://gen.pollinations.ai/docs
+  quote: "client = OpenAI(base_url=\"https://gen.pollinations.ai/v1\", api_key=\"YOUR_API_KEY\")"
+  note: "Text API requires a key."
   checked: '2026-12-16'

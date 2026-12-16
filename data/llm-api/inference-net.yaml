@@ -2,9 +2,9 @@ id: inference-net
 name: Inference.net
 category: llm-api
 url: https://inference.net
-summary: Small signup credit for open models.
+summary: "Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment."
 free_type: trial
-limits: null
+limits: "Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment"
 access:
 - api
 requires:
@@ -19,14 +19,16 @@ api:
 ninerouterx_id: inference-net
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
-notes: No free signup credit; inference.net/subscription offers $5 welcome credit only on your first eligible payment (checked 2026-12-16).
+notes: "No automatic signup credit; phone-verification credit is conditional (checked 2026-12-16)."
 evidence:
 - url: https://inference.net/docs/getting-started/
-  note: Docs list pay-as-you-go top-ups from $10 and an optional phone-verification credit; no $1 signup credit (checked 2026-12-16)
+  quote: "If the dashboard shows a Credits banner, you may be able to claim phone verification credit without a top-up."
+  note: "Official docs, add credits step."
   checked: '2026-12-16'
 - url: https://inference.net/subscription/
   quote: "Get $5 welcome credit on your first eligible payment."
+  note: "Official subscription page."
   checked: '2026-12-16'

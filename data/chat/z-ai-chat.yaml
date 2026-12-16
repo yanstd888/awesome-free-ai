@@ -2,22 +2,23 @@ id: z-ai-chat
 name: Z.ai Chat
 category: chat
 url: https://chat.z.ai
-summary: Chat with Z.ai's GLM models on web and app.
+summary: Chat with Z.ai's GLM models; guest mode works without an account.
 free_type: permanent
 access:
 - web
 - app
 requires:
-  account: true
+  account: false
   credit_card: null
   phone: null
-limits: null
+limits: Not published
 tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://chat.z.ai
-  note: Retry 2026-12-16 works as Guest but no official page states free terms or limits; z.ai redirects here
+  quote: Guest
+  note: Guest mode in the header on 2026-12-16; no free limit published.
   checked: '2026-12-16'

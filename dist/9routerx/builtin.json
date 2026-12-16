@@ -75,6 +75,14 @@
       "status": "active"
     },
     {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "ninerouterx_id": "inference-net",
+      "signup_url": "https://inference.net",
+      "limits": "Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment",
+      "status": "active"
+    },
+    {
       "id": "kilo-gateway",
       "name": "Kilo Gateway",
       "ninerouterx_id": "kilo-gateway",
@@ -131,6 +139,14 @@
       "status": "active"
     },
     {
+      "id": "pollinations-text",
+      "name": "Pollinations (text)",
+      "ninerouterx_id": "pollinations-direct",
+      "signup_url": "https://pollinations.ai",
+      "limits": "Quest credits; amount not published",
+      "status": "active"
+    },
+    {
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "ninerouterx_id": "sambanova",
@@ -163,6 +179,14 @@
       "status": "active"
     },
     {
+      "id": "upstage",
+      "name": "Upstage Console",
+      "ninerouterx_id": "upstage",
+      "signup_url": "https://console.upstage.ai",
+      "limits": "File Search storage, processing and search free; model inference billed",
+      "status": "active"
+    },
+    {
       "id": "vercel-ai-gateway",
       "name": "Vercel AI Gateway",
       "ninerouterx_id": "vercel-ai-gateway",
@@ -179,46 +203,6 @@
       "status": "active"
     },
     {
-      "id": "deepinfra",
-      "name": "DeepInfra",
-      "ninerouterx_id": "deepinfra",
-      "signup_url": "https://deepinfra.com",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "deepseek-platform",
-      "name": "DeepSeek Platform",
-      "ninerouterx_id": "deepseek",
-      "signup_url": "https://platform.deepseek.com",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "fireworks",
-      "name": "Fireworks AI",
-      "ninerouterx_id": "fireworks",
-      "signup_url": "https://fireworks.ai",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "inference-net",
-      "name": "Inference.net",
-      "ninerouterx_id": "inference-net",
-      "signup_url": "https://inference.net",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "llm7",
-      "name": "LLM7.io",
-      "ninerouterx_id": "llm7",
-      "signup_url": "https://dash.llm7.io/",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
       "id": "meta-llama-api",
       "name": "Meta Model API",
       "ninerouterx_id": "meta-llama",
@@ -232,30 +216,6 @@
       "ninerouterx_id": "novita",
       "signup_url": "https://novita.ai",
       "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "pollinations-text",
-      "name": "Pollinations (text)",
-      "ninerouterx_id": "pollinations-direct",
-      "signup_url": "https://pollinations.ai",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "runcrate",
-      "name": "Runcrate",
-      "ninerouterx_id": "runcrate",
-      "signup_url": "https://www.runcrate.ai/dashboard/api-keys",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "upstage",
-      "name": "Upstage Console",
-      "ninerouterx_id": "upstage",
-      "signup_url": "https://console.upstage.ai",
-      "limits": "$10 credit, 3 months",
       "status": "unverified"
     },
     {

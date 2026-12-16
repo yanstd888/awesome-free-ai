@@ -2,7 +2,7 @@ id: kimi
 name: Kimi
 category: chat
 url: https://www.kimi.com
-summary: Chat with Moonshot's Kimi models and long-context document reading.
+summary: "Chat with Moonshot's Kimi models and long-context document reading."
 free_type: permanent
 access:
 - web
@@ -11,13 +11,15 @@ requires:
   account: true
   credit_card: null
   phone: null
-limits: null
+limits: "Free plan: $0; 1 agent concurrent task"
 tos: caution
+notes: "The membership page lists a Free plan at $0 on 2026-12-16."
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://www.kimi.com/membership/pricing
-  note: Retry 2026-12-16 lists only paid membership plans; no free plan or free limits stated
+  quote: "Free $0"
+  note: "Free plan row in the plan table."
   checked: '2026-12-16'

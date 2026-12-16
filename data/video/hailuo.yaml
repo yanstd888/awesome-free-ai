@@ -2,20 +2,22 @@ id: hailuo
 name: Hailuo AI
 category: video
 url: https://hailuoai.video
-summary: AI video generator with a free plan and paid credit packs.
+summary: "AI video generator with new-user free credits and paid credit packs."
 free_type: trial
-limits: null
+limits: "New-user free credits; amount not published"
 access:
 - web
 requires:
   account: true
   credit_card: null
 tos: ok
+notes: "Homepage offers free credits to new users on 2026-12-16."
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://hailuoai.video/pricing
-  note: Pricing URL redirected to the homepage on 2026-12-16; no free-plan terms to quote
+- url: https://hailuoai.video/
+  quote: "New users receive free credits and unlock AI video creation"
+  note: "Official homepage sign-up banner."
   checked: '2026-12-16'

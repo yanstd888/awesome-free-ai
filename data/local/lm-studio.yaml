@@ -2,8 +2,9 @@ id: lm-studio
 name: LM Studio
 category: local
 url: https://lmstudio.ai
-summary: Desktop app to discover, download and run local models.
-free_type: open-source
+summary: "Desktop app to discover, download and run local models; the Free plan also includes the Bionic Agent."
+free_type: permanent
+limits: "Free plan: $0; local models and Bionic Agent; cloud usage beyond the allowance needs credits"
 access:
 - self-host
 - app
@@ -14,11 +15,13 @@ requires:
 open_source:
   license: Proprietary (free)
 tos: ok
+notes: "lmstudio.ai/pricing lists a Free plan at $0 on 2026-12-16; the app is proprietary but free."
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
-- url: https://lmstudio.ai
-  note: Official site only; the app is proprietary (no public license repo) and publishes no free-tier terms, so the open-source claim cannot be verified.
+- url: https://lmstudio.ai/pricing
+  quote: "Yes. The Free plan includes Bionic Agent and local model support."
+  note: "Official pricing FAQ."
   checked: '2026-12-16'

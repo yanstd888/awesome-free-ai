@@ -2,17 +2,21 @@ id: leonardo
 name: Leonardo.Ai
 category: image
 url: https://leonardo.ai
-summary: Image generation and editing platform; free tier could not be confirmed.
+summary: Image and video generation with a free plan of 150 daily generations.
 free_type: permanent
+limits: 150 generations per day on the Free plan
 access:
 - web
+requires:
+  account: true
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
-notes: leonardo.ai was blocked by Cloudflare on 2026-12-16; docs mention free or web app subscriptions but publish no free limits.
+notes: Leonardo pricing page confirmed a FREE plan with 150 daily generations on 2026-12-16.
 evidence:
-- url: https://docs.leonardo.ai/docs/getting-started
-  note: Official docs; no free-tier limits published.
+- url: https://leonardo.ai/pricing
+  quote: 150 / daily
+  note: Official pricing page, Free plan daily generation limit.
   checked: '2026-12-16'

@@ -1,9 +1,10 @@
 id: kling
 name: Kling AI
 category: video
-url: https://klingai.com
-summary: Free Basic plan; the membership page lists daily free credits for subscribers only.
+url: https://kling.ai
+summary: "AI video generator with 3 free uses per day; subscribers get extra daily credits."
 free_type: permanent
+limits: "3 free uses per day; paid credits for more"
 access:
 - web
 requires:
@@ -11,12 +12,12 @@ requires:
   credit_card: null
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
-notes: Basic plan is $0, but no free credit allowance is listed for it on 2026-12-16.
+notes: "Membership page lists Daily 3 Free Uses on 2026-12-16."
 evidence:
 - url: https://kling.ai/app/membership/membership-plan
-  quote: Daily Free Credits for Subscribers
-  note: Official membership page; free-tier credits not confirmed.
+  quote: "Daily 3 Free Uses"
+  note: "Official membership page, model benefits."
   checked: '2026-12-16'

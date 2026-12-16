@@ -2,9 +2,9 @@ id: upstage
 name: Upstage Console
 category: llm-api
 url: https://console.upstage.ai
-summary: Trial credit for Solar Pro and Solar Mini.
-free_type: trial
-limits: $10 credit, 3 months
+summary: Document AI API with free File Search; model inference is billed.
+free_type: permanent
+limits: File Search storage, processing and search free; model inference billed
 access:
 - api
 api:
@@ -14,11 +14,12 @@ api:
 ninerouterx_id: upstage
 tos: ok
 affiliation: none
-notes: upstage.ai pricing and console docs state no trial credit; only File Search storage/processing is free.
-status: unverified
-last_verified: null
+notes: upstage.ai pricing lists File Search storage, processing and search as Free; model tokens are billed (checked 2026-12-16).
+status: active
+last_verified: '2026-12-16'
 added: '2026-12-16'
 evidence:
 - url: https://upstage.ai/pricing
-  note: Only File Search storage, processing and search are listed as Free; no trial credit (checked 2026-12-16)
+  quote: Search Free
+  note: Official pricing page; File Search storage, processing and search are Free, model inference is not.
   checked: '2026-12-16'

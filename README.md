@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-16
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
 160  services, each with a source
-153  verified by a person
+152  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -90,7 +90,7 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 38 services. 30 built into 9RouterX. 35 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 38 services. 30 built into 9RouterX. 34 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -123,12 +123,12 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Free-tier API access to open models with daily rate limits. | 20 RPM, 20 RPD, 200K TPD per model (Free Tier) | no card | OpenAI format | built in | 2026-12-16 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Free token allowance on hosted open models in Europe. | 1,000,000 tokens for new customers | not stated | OpenAI format | built in | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | no card | OpenAI format | built in | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (by the maintainers) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 1B tokens/day shared across all users | no signup | OpenAI format | import file | 2026-12-16 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. | not published | not stated | OpenAI format | built in | 2026-12-16 |
 | [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | not stated | OpenAI format | built in | 2026-12-16 |
 | [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. | 200,000 tokens/day, 30 requests/minute | no card | OpenAI format | import file | 2026-12-16 |
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Every Vercel team gets $5/month in AI Gateway credits for free-tier models. | $5/month credit, free-tier models only | not stated | OpenAI format | built in | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | not stated | OpenAI format | built in | 2026-12-16 |
+| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (by the maintainers) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 500M tokens/day shared across all users | no signup | OpenAI format | import file | 2026-12-16 |
 | [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | not published | not stated | OpenAI format | built in | not yet |
 | [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | not published | not stated | OpenAI format | built in | not yet |
 | [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | not published | not stated |  | built in | not yet |

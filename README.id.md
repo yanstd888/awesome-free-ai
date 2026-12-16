@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-16
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
 160  layanan, semuanya bersumber
-153  diverifikasi manusia
+152  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -90,7 +90,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 38 layanan. 30 bawaan 9RouterX. 35 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 38 layanan. 30 bawaan 9RouterX. 34 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -123,12 +123,12 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 20 RPM, 20 RPD, 200K TPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Jatah token gratis untuk model terbuka ter-host di Eropa. | 1,000,000 tokens for new customers | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | 1B tokens/day shared across all users | tanpa daftar | format OpenAI | file impor | 2026-12-16 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | API kompatibel OpenAI gratis untuk empat model terbuka, 200.000 token per hari, tanpa kartu. | 200,000 tokens/day, 30 requests/minute | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis. | $5/month credit, free-tier models only | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
+| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | 500M tokens/day shared across all users | tanpa daftar | format OpenAI | file impor | 2026-12-16 |
 | [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | belum |
 | [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | belum |
 | [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | tidak dipublikasikan | belum diketahui |  | bawaan | belum |

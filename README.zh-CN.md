@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-16
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
 160  项服务，均有来源
-153  已人工核验
+152  已人工核验
 合计                                             $0.00
 ```
 
@@ -90,7 +90,7 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 38 项服务，30 项已内置于 9RouterX，35 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 38 项服务，30 项已内置于 9RouterX，34 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -123,12 +123,12 @@ npm install -g 9routerx && 9routerx
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 20 RPM, 20 RPD, 200K TPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | 欧洲托管的开源模型提供免费 token 额度。 | 1,000,000 tokens for new customers | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | 在 100 多个模型、以付费为主的目录中提供永久免费模型。 | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 1B tokens/day shared across all users | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | 四种开源模型提供免费 OpenAI 兼容 API，每天 200,000 token，无需信用卡。 | 200,000 tokens/day, 30 requests/minute | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | 每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。 | $5/month credit, free-tier models only | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。 | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 500M tokens/day shared across all users | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 尚未 |
 | [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 尚未 |
 | [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | 未公布 | 未说明 |  | 已内置 | 尚未 |

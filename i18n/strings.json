@@ -71,6 +71,8 @@
     "cat_link": "Compare them on the website",
     "site_title": "Search it on the website",
     "site_text": "The [website]({site}) has all {n} services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.",
+    "agent_title": "Use from your AI agent",
+    "agent_text": "The `awesome-free-ai` CLI and MCP server search this catalog from a terminal or an MCP client. Run `npx awesome-free-ai search \"video\"`, or add `npx awesome-free-ai mcp` as a stdio MCP server in Claude Desktop, Cursor or another client.",
     "demo_alt": "Searching the Awesome Free AI website for video, then opening the coding agents category"
   },
   "id": {
@@ -145,6 +147,8 @@
     "cat_link": "Bandingkan di website",
     "site_title": "Cari di website",
     "site_text": "[Website]({site}) memuat semua {n} layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.",
+    "agent_title": "Pakai dari agent AI-mu",
+    "agent_text": "CLI dan MCP server `awesome-free-ai` mencari katalog ini dari terminal atau klien MCP. Jalankan `npx awesome-free-ai search \"video\"`, atau daftarkan `npx awesome-free-ai mcp` sebagai MCP server stdio di Claude Desktop, Cursor, atau klien lain.",
     "demo_alt": "Mencari \"video\" di website Awesome Free AI, lalu membuka kategori coding agents"
   },
   "zh-CN": {
@@ -219,6 +223,8 @@
     "cat_link": "在网站上比较",
     "site_title": "在网站上搜索",
     "site_text": "[网站]({site})把全部 {n} 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。",
+    "agent_title": "在你的 AI agent 中使用",
+    "agent_text": "`awesome-free-ai` CLI 和 MCP server 可从终端或 MCP 客户端搜索此目录。运行 `npx awesome-free-ai search \"video\"`，或在 Claude Desktop、Cursor 等客户端中把 `npx awesome-free-ai mcp` 注册为 stdio MCP server。",
     "demo_alt": "在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类"
   }
 }

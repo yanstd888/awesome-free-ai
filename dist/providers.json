@@ -226,6 +226,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "freepi",
+      "name": "Freepi",
+      "url": "https://freepi.ai",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freepi/",
+      "signup_url": null,
+      "base_url": "https://inference.freepi.ai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": "freepi",
+      "free_type": "permanent",
+      "limits": "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Free-tier prompts, code, tool outputs, and conversations may be stored for advertising and AI model training.",
+      "status": "active",
+      "last_verified": "2026-12-16"
+    },
+    {
       "id": "gonka-broker",
       "name": "Gonka Broker",
       "url": "https://gonkabroker.com",
@@ -353,6 +375,28 @@
         "phone": null
       },
       "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-16"
+    },
+    {
+      "id": "kiosapi",
+      "name": "KiosAPI",
+      "url": "https://kiosapi.id",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kiosapi/",
+      "signup_url": null,
+      "base_url": "https://api.kiosapi.id/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": "kiosapi",
+      "free_type": "permanent",
+      "limits": "50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-16"

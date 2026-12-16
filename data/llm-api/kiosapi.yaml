@@ -1,0 +1,43 @@
+id: kiosapi
+name: KiosAPI
+category: llm-api
+url: https://kiosapi.id
+summary: "OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day."
+free_type: permanent
+limits: "50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request"
+access: [api, web]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.kiosapi.id/v1
+  keyless: false
+tos: caution
+data_use: null
+ninerouterx_id: kiosapi
+affiliation: none
+watch:
+  url: https://kiosapi.id/docs
+  contains: ["50 request/hari"]
+notes: Free tier needs a verified email; free models do not draw on the paid balance.
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+- url: https://kiosapi.id/docs
+  quote: "Model gratis 50 request/hari tanpa top-up; badge Gratis di picker model"
+  checked: '2026-12-16'
+- url: https://kiosapi.id/docs
+  quote: "Free tier: 50 request/hari per akun (reset 07:00 WIB), wajib email terverifikasi."
+  checked: '2026-12-16'
+- url: https://kiosapi.id/docs
+  quote: "Free tier: maksimal output ~2048 token & input ~24k karakter per request."
+  checked: '2026-12-16'
+- url: https://kiosapi.id/docs
+  quote: "Base URL : https://api.kiosapi.id/v1"
+  checked: '2026-12-16'
+- url: https://kiosapi.id/terms
+  quote: "Batas yang berlaku saat ini tercantum pada Dokumentasi dan dapat diubah atau dihentikan sewaktu-waktu."
+  checked: '2026-12-16'

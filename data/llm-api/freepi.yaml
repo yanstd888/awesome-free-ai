@@ -1,0 +1,43 @@
+id: freepi
+name: Freepi
+category: llm-api
+url: https://freepi.ai
+summary: "Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published."
+free_type: permanent
+limits: "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)"
+access: [api, cli]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://inference.freepi.ai/v1
+  keyless: false
+tos: caution
+data_use: "Free-tier prompts, code, tool outputs, and conversations may be stored for advertising and AI model training."
+ninerouterx_id: freepi
+affiliation: none
+watch:
+  url: https://freepi.ai/docs/models-and-limits
+  contains: ["free daily allowance"]
+notes: Free models are funded by terminal ads; the daily allowance size is server-set and can change.
+status: active
+last_verified: '2026-12-16'
+added: '2026-12-16'
+evidence:
+- url: https://freepi.ai/
+  quote: "Free to start, no card."
+  checked: '2026-12-16'
+- url: https://freepi.ai/docs/models-and-limits
+  quote: "Each account gets a free allowance every day."
+  checked: '2026-12-16'
+- url: https://freepi.ai/docs/models-and-limits
+  quote: "The size of the allowance is set by the server and can change, so these docs do not state a fixed amount."
+  checked: '2026-12-16'
+- url: https://freepi.ai/docs/api
+  quote: "Base URL: https://inference.freepi.ai/v1"
+  checked: '2026-12-16'
+- url: https://freepi.ai/docs/api
+  quote: "we may store your prompts, code, tool outputs, and conversations for advertising and AI model training"
+  checked: '2026-12-16'

@@ -26,18 +26,6 @@
   decision: pending
   decided: 2026-12-16
   note: Needs operator identity, a public quota page, and public terms.
-- name: FreePI
-  url: https://freepi.ai
-  reason: Ad-supported credits; confirm terms.
-  decision: pending
-  decided: 2026-12-16
-  note: Official site says free models funded by terminal ads and no card; open it once and confirm the free quota and terms before listing.
-- name: Kios API
-  url: null
-  reason: 50 shared free requests/day; confirm operator and terms.
-  decision: pending
-  decided: 2026-12-16
-  note: Needs operator identity, a public page stating the 50 requests/day, and terms.
 - name: Silvr
   url: null
   reason: Shared daily dollar budget; no key validation.

@@ -6,10 +6,10 @@
   "updated": "2026-12-16",
   "bot_checked_at": "2026-12-16T11:33:49.256Z",
   "counts": {
-    "total": 158,
-    "verified": 151,
+    "total": 160,
+    "verified": 153,
     "by_category": {
-      "llm-api": 36,
+      "llm-api": 38,
       "chat": 15,
       "coding": 20,
       "image": 14,
@@ -638,6 +638,73 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/free-ai/"
     },
     {
+      "id": "freepi",
+      "name": "Freepi",
+      "category": "llm-api",
+      "url": "https://freepi.ai",
+      "summary": "Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published.",
+      "free_type": "permanent",
+      "limits": "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)",
+      "access": [
+        "api",
+        "cli"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://inference.freepi.ai/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "data_use": "Free-tier prompts, code, tool outputs, and conversations may be stored for advertising and AI model training.",
+      "ninerouterx_id": "freepi",
+      "affiliation": "none",
+      "watch": {
+        "url": "https://freepi.ai/docs/models-and-limits",
+        "contains": [
+          "free daily allowance"
+        ]
+      },
+      "notes": "Free models are funded by terminal ads; the daily allowance size is server-set and can change.",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://freepi.ai/",
+          "quote": "Free to start, no card.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://freepi.ai/docs/models-and-limits",
+          "quote": "Each account gets a free allowance every day.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://freepi.ai/docs/models-and-limits",
+          "quote": "The size of the allowance is set by the server and can change, so these docs do not state a fixed amount.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://freepi.ai/docs/api",
+          "quote": "Base URL: https://inference.freepi.ai/v1",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://freepi.ai/docs/api",
+          "quote": "we may store your prompts, code, tool outputs, and conversations for advertising and AI model training",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freepi/"
+    },
+    {
       "id": "gonka-broker",
       "name": "Gonka Broker",
       "category": "llm-api",
@@ -966,6 +1033,73 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-16T11:33:32.400Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kilo-gateway/"
+    },
+    {
+      "id": "kiosapi",
+      "name": "KiosAPI",
+      "category": "llm-api",
+      "url": "https://kiosapi.id",
+      "summary": "OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day.",
+      "free_type": "permanent",
+      "limits": "50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.kiosapi.id/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": "kiosapi",
+      "affiliation": "none",
+      "watch": {
+        "url": "https://kiosapi.id/docs",
+        "contains": [
+          "50 request/hari"
+        ]
+      },
+      "notes": "Free tier needs a verified email; free models do not draw on the paid balance.",
+      "status": "active",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://kiosapi.id/docs",
+          "quote": "Model gratis 50 request/hari tanpa top-up; badge Gratis di picker model",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://kiosapi.id/docs",
+          "quote": "Free tier: 50 request/hari per akun (reset 07:00 WIB), wajib email terverifikasi.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://kiosapi.id/docs",
+          "quote": "Free tier: maksimal output ~2048 token & input ~24k karakter per request.",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://kiosapi.id/docs",
+          "quote": "Base URL : https://api.kiosapi.id/v1",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://kiosapi.id/terms",
+          "quote": "Batas yang berlaku saat ini tercantum pada Dokumentasi dan dapat diubah atau dihentikan sewaktu-waktu.",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kiosapi/"
     },
     {
       "id": "modelscope",

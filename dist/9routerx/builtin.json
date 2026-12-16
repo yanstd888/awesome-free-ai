@@ -59,6 +59,14 @@
       "status": "active"
     },
     {
+      "id": "freepi",
+      "name": "Freepi",
+      "ninerouterx_id": "freepi",
+      "signup_url": "https://freepi.ai",
+      "limits": "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)",
+      "status": "active"
+    },
+    {
       "id": "google-ai-studio",
       "name": "Google AI Studio (Gemini API)",
       "ninerouterx_id": "gemini",
@@ -88,6 +96,14 @@
       "ninerouterx_id": "kilo-gateway",
       "signup_url": "https://app.kilo.ai/profile",
       "limits": null,
+      "status": "active"
+    },
+    {
+      "id": "kiosapi",
+      "name": "KiosAPI",
+      "ninerouterx_id": "kiosapi",
+      "signup_url": "https://kiosapi.id",
+      "limits": "50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request",
       "status": "active"
     },
     {

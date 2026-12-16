@@ -2,6 +2,9 @@
   "name": "awesome-free-ai",
   "version": "0.1.0",
   "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
   "description": "Every free AI in one place: free LLM APIs, models, chat apps, coding agents, image, video and audio tools, GPUs and credits. Auto-checked daily.",
   "type": "module",
   "license": "MIT",

@@ -141,6 +141,7 @@ function readme(lang) {
   if (existsSync(join(ROOT, 'assets', 'demo.gif'))) {
     parts.push(`## ${L('site_title')}\n\n${L('site_text', { n: total, site: `${SITE_URL}/` })}\n\n<a href="${SITE_URL}/"><img src="assets/demo.gif" alt="${cell(L('demo_alt'))}" width="100%"></a>`);
   }
+  parts.push(`## ${L('agent_title')}\n\n${L('agent_text')}`);
 
   const picks = quickPicks
     .map((p) => ({ ...p, entry: entries.find((e) => e.id === p.id) }))

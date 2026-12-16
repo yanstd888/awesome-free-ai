@@ -1,0 +1,52 @@
+{
+  "name": "awesome-free-ai",
+  "version": "0.1.0",
+  "description": "Search free AI services and LLM providers from the terminal or an MCP client.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "awesome-free-ai": "bin/cli.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "sync-data": "node scripts/sync-data.mjs",
+    "prepack": "node scripts/sync-data.mjs"
+  },
+  "keywords": [
+    "free",
+    "llm",
+    "ai",
+    "mcp",
+    "cli"
+  ],
+  "homepage": "https://yanstd888.github.io/awesome-free-ai/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yanstd888/awesome-free-ai.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/yanstd888/awesome-free-ai/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

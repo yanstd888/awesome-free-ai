@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 161 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-16.
+> Curated, machine-readable list of free AI services: 159 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-16.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -44,9 +44,7 @@
 - [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/): Every Vercel team gets $5/month in AI Gateway credits for free-tier models. Limits: $5/month credit, free-tier models only. Base URL: https://ai-gateway.vercel.sh/v1. Verified 2026-12-16.
 - [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/): GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. Limits: GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache. Base URL: https://open.bigmodel.cn/api/paas/v4. Verified 2026-12-16.
 - [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 500M tokens/day shared across all users. Base URL: https://std.ai.id/v1. Not verified yet.
-- [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/): Official Meta Model API with an OpenAI-compatible endpoint. Base URL: https://api.meta.ai/v1. Not verified yet.
 - [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/): Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. Base URL: https://api.novita.ai/openai/v1. Not verified yet.
-- [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/): Free API credits for Xiaomi MiMo models. Not verified yet.
 
 ## Free AI chat apps
 

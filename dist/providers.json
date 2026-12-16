@@ -795,28 +795,6 @@
       "last_verified": "2026-12-16"
     },
     {
-      "id": "meta-llama-api",
-      "name": "Meta Model API",
-      "url": "https://dev.meta.ai",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/",
-      "signup_url": null,
-      "base_url": "https://api.meta.ai/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": "meta-llama",
-      "free_type": "permanent",
-      "limits": null,
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": null,
-      "status": "unverified",
-      "last_verified": null
-    },
-    {
       "id": "novita",
       "name": "Novita AI",
       "url": "https://novita.ai",
@@ -833,24 +811,6 @@
         "credit_card": null,
         "phone": null
       },
-      "tos": "ok",
-      "data_use": null,
-      "status": "unverified",
-      "last_verified": null
-    },
-    {
-      "id": "xiaomi-mimo",
-      "name": "Xiaomi MiMo Platform",
-      "url": "https://platform.xiaomimimo.com",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/",
-      "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
-      "ninerouterx_id": "xiaomi-mimo-token-plan",
-      "free_type": "trial",
-      "limits": null,
-      "requires": null,
       "tos": "ok",
       "data_use": null,
       "status": "unverified",

@@ -219,26 +219,10 @@
       "status": "active"
     },
     {
-      "id": "meta-llama-api",
-      "name": "Meta Model API",
-      "ninerouterx_id": "meta-llama",
-      "signup_url": "https://dev.meta.ai",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
       "id": "novita",
       "name": "Novita AI",
       "ninerouterx_id": "novita",
       "signup_url": "https://novita.ai",
-      "limits": null,
-      "status": "unverified"
-    },
-    {
-      "id": "xiaomi-mimo",
-      "name": "Xiaomi MiMo Platform",
-      "ninerouterx_id": "xiaomi-mimo-token-plan",
-      "signup_url": "https://platform.xiaomimimo.com",
       "limits": null,
       "status": "unverified"
     }

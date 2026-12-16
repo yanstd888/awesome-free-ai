@@ -24,7 +24,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ```text
 AWESOME FREE AI                           2026-12-16
 ----------------------------------------------------
- 39  API LLM                                   $0.00
+ 37  API LLM                                   $0.00
  15  Aplikasi chat                             $0.00
  20  Agent coding dan IDE                      $0.00
  14  Pembuatan gambar                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-16
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-161  layanan, semuanya bersumber
+159  layanan, semuanya bersumber
 153  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 161 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 159 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -78,7 +78,7 @@ Pilihan terverifikasi untuk kebutuhan paling umum.
 
 ## Pakai API gratis lewat satu endpoint
 
-Free tier ada batasnya. [9RouterX](https://github.com/yanstd888/9routerx), gateway open-source dari tim yang sama dengan daftar ini, menaruh API LLM gratis di balik satu endpoint kompatibel OpenAI dan berpindah provider saat satu provider habis kuotanya. 30 API di bawah sudah bawaan; sisanya diimpor dari [`dist/9routerx/`](dist/9routerx/).
+Free tier ada batasnya. [9RouterX](https://github.com/yanstd888/9routerx), gateway open-source dari tim yang sama dengan daftar ini, menaruh API LLM gratis di balik satu endpoint kompatibel OpenAI dan berpindah provider saat satu provider habis kuotanya. 28 API di bawah sudah bawaan; sisanya diimpor dari [`dist/9routerx/`](dist/9routerx/).
 
 ```bash
 npm install -g 9routerx && 9routerx
@@ -90,7 +90,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 39 layanan. 30 bawaan 9RouterX. 35 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 37 layanan. 28 bawaan 9RouterX. 35 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -130,9 +130,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis. | $5/month credit, free-tier models only | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | 500M tokens/day shared across all users | tanpa daftar | format OpenAI | file impor | 2026-12-16 |
-| [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | belum |
 | [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | belum |
-| [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | tidak dipublikasikan | belum diketahui |  | bawaan | belum |
 
 <a id="chat"></a>
 

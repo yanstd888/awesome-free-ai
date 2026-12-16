@@ -24,7 +24,7 @@
 ```text
 AWESOME FREE AI                           2026-12-16
 ----------------------------------------------------
- 39  LLM APIs                                  $0.00
+ 37  LLM APIs                                  $0.00
  15  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-16
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-161  项服务，均有来源
+159  项服务，均有来源
 153  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-16
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 161 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 159 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -78,7 +78,7 @@ AWESOME FREE AI                           2026-12-16
 
 ## 用一个端点调用所有免费 API
 
-免费额度总会用完。[9RouterX](https://github.com/yanstd888/9routerx) 是本列表同一团队开发的开源网关，把免费大模型 API 放在一个兼容 OpenAI 的端点后面，某个提供商额度用完时自动切换。下方有 30 个 API 已内置，其余可从 [`dist/9routerx/`](dist/9routerx/) 导入。
+免费额度总会用完。[9RouterX](https://github.com/yanstd888/9routerx) 是本列表同一团队开发的开源网关，把免费大模型 API 放在一个兼容 OpenAI 的端点后面，某个提供商额度用完时自动切换。下方有 28 个 API 已内置，其余可从 [`dist/9routerx/`](dist/9routerx/) 导入。
 
 ```bash
 npm install -g 9routerx && 9routerx
@@ -90,7 +90,7 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 39 项服务，30 项已内置于 9RouterX，35 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 37 项服务，28 项已内置于 9RouterX，35 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -130,9 +130,7 @@ npm install -g 9routerx && 9routerx
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | 每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。 | $5/month credit, free-tier models only | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。 | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 500M tokens/day shared across all users | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 尚未 |
 | [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 尚未 |
-| [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | 未公布 | 未说明 |  | 已内置 | 尚未 |
 
 <a id="chat"></a>
 

@@ -24,7 +24,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ```text
 AWESOME FREE AI                           2026-12-16
 ----------------------------------------------------
- 39  LLM APIs                                  $0.00
+ 37  LLM APIs                                  $0.00
  15  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-16
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-161  services, each with a source
+159  services, each with a source
 153  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://yanstd888.github.io/awesome-free-ai/) has all 161 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://yanstd888.github.io/awesome-free-ai/) has all 159 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -78,7 +78,7 @@ Verified picks for the most common jobs.
 
 ## Use the free APIs through one endpoint
 
-Free tiers run out. [9RouterX](https://github.com/yanstd888/9routerx), an open-source gateway built by the same team as this list, puts free LLM APIs behind one OpenAI-compatible endpoint and switches provider when one hits its limit. 30 of the APIs below are built in; the rest import from [`dist/9routerx/`](dist/9routerx/).
+Free tiers run out. [9RouterX](https://github.com/yanstd888/9routerx), an open-source gateway built by the same team as this list, puts free LLM APIs behind one OpenAI-compatible endpoint and switches provider when one hits its limit. 28 of the APIs below are built in; the rest import from [`dist/9routerx/`](dist/9routerx/).
 
 ```bash
 npm install -g 9routerx && 9routerx
@@ -90,7 +90,7 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 39 services. 30 built into 9RouterX. 35 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 37 services. 28 built into 9RouterX. 35 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -130,9 +130,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Every Vercel team gets $5/month in AI Gateway credits for free-tier models. | $5/month credit, free-tier models only | not stated | OpenAI format | built in | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | not stated | OpenAI format | built in | 2026-12-16 |
 | [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (by the maintainers) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 500M tokens/day shared across all users | no signup | OpenAI format | import file | 2026-12-16 |
-| [Meta Model API](https://yanstd888.github.io/awesome-free-ai/s/meta-llama-api/) | Official Meta Model API with an OpenAI-compatible endpoint. | not published | not stated | OpenAI format | built in | not yet |
 | [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | not published | not stated | OpenAI format | built in | not yet |
-| [Xiaomi MiMo Platform](https://yanstd888.github.io/awesome-free-ai/s/xiaomi-mimo/) | Free API credits for Xiaomi MiMo models. | not published | not stated |  | built in | not yet |
 
 <a id="chat"></a>
 

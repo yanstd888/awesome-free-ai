@@ -98,3 +98,15 @@
   decision: rejected
   decided: 2026-12-16
   note: "Removed from the catalog after checking https://api-docs.deepseek.com/quick_start/pricing on 2026-12-16. Page text: \"The corresponding fees will be directly deducted from your topped-up balance or granted balance, with a preference for using the granted balance first when both balances are available.\""
+- name: Meta Model API
+  url: https://dev.meta.ai
+  reason: Pay-as-you-go only; Contributor mode is no longer available on the Model API.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://dev.meta.ai/docs/pricing-rate-limits on 2026-12-16. Page text: \"pay-as-you-go billing on Meta Model API\""
+- name: Xiaomi MiMo Platform
+  url: https://platform.xiaomimimo.com
+  reason: Paid Token Plans only; no free LLM credit.
+  decision: rejected
+  decided: 2026-12-16
+  note: "Removed from the catalog after checking https://mimo.mi.com/platform/ on 2026-12-16. Page text: \"Free TTS Models\" (a limited-time plan benefit, not a free LLM tier)."

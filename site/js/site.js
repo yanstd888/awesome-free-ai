@@ -83,7 +83,14 @@
   }
 
   // Changes the user asked for get a short cross-fade so it is clear what moved.
-  const animate = (fn) => (!reduce && d.startViewTransition ? d.startViewTransition(fn) : fn());
+  const animate = (fn) => {
+    if (reduce || !d.startViewTransition) return fn();
+    const t = d.startViewTransition(fn);
+    // A second click can abort the running transition; the callback still runs,
+    // but the rejected promises would surface as unhandled errors.
+    t.ready.catch(() => {});
+    t.finished.catch(() => {});
+  };
 
   // Filters in the hero act on the catalog below: bring it into view if it is far down.
   function reveal() {

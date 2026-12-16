@@ -8,6 +8,7 @@ permissions:
   issues: write
   pages: write
   id-token: write
+  actions: read
 concurrency: { group: build-deploy, cancel-in-progress: false }
 jobs:
   check:
@@ -47,6 +48,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
+      - uses: ./.github/actions/wait-pages-artifact
       - id: deploy
         uses: actions/deploy-pages@v4
       - name: Tell Bing and other IndexNow engines

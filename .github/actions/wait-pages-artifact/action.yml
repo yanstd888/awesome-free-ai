@@ -1,0 +1,19 @@
+name: Wait for Pages artifact
+description: Wait until the github-pages artifact is visible to the Pages deployment API.
+runs:
+  using: composite
+  steps:
+    - name: Poll the run artifacts
+      shell: bash
+      env: { GH_TOKEN: '${{ github.token }}' }
+      run: |
+        for _ in $(seq 1 30); do
+          if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
+            --jq '.artifacts[] | select(.name == "github-pages") | .id' | grep -q .; then
+            echo "github-pages artifact is visible."
+            exit 0
+          fi
+          sleep 2
+        done
+        echo "github-pages artifact was not visible after 60 seconds." >&2
+        exit 1

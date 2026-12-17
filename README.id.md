@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-17
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
 166  layanan, semuanya bersumber
-160  diverifikasi manusia
+162  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -89,7 +89,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 40 layanan. 30 bawaan 9RouterX. 39 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 40 layanan. 30 bawaan 9RouterX. 40 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -127,12 +127,12 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-17 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Jatah token gratis untuk model terbuka ter-host di Eropa. | 1,000,000 tokens for new customers | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
+| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | 250,000,000 tokens/day shared across all free-tier users | tanpa daftar | format OpenAI | file impor | 2026-12-17 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | API kompatibel OpenAI gratis untuk empat model terbuka, 200.000 token per hari, tanpa kartu. | 200,000 tokens/day, 30 requests/minute | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis. | $5/month credit, free-tier models only | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | tidak dipublikasikan | tanpa daftar | format OpenAI | file impor | 2026-12-16 |
 
 <a id="chat"></a>
 
@@ -195,7 +195,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 12 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 13 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -209,9 +209,9 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 1
 | [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | belum diketahui | 2026-12-16 |
 | [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | belum diketahui | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | belum diketahui | 2026-12-16 |
+| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | tanpa daftar | 2026-12-17 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | belum diketahui | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
-| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-signup image generator built on Stable Diffusion variants. | tidak dipublikasikan | belum diketahui | belum |
 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | down |
 
 <a id="video"></a>

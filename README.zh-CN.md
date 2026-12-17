@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-17
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
 166  项服务，均有来源
-160  已人工核验
+162  已人工核验
 合计                                             $0.00
 ```
 
@@ -89,7 +89,7 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 40 项服务，30 项已内置于 9RouterX，39 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 40 项服务，30 项已内置于 9RouterX，40 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -127,12 +127,12 @@ npm install -g 9routerx && 9routerx
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 60 RPM, 12,000 RPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-17 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | 欧洲托管的开源模型提供免费 token 额度。 | 1,000,000 tokens for new customers | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | 在 100 多个模型、以付费为主的目录中提供永久免费模型。 | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 250,000,000 tokens/day shared across all free-tier users | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-17 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | 四种开源模型提供免费 OpenAI 兼容 API，每天 200,000 token，无需信用卡。 | 200,000 tokens/day, 30 requests/minute | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | 每个 Vercel 团队每月获得 5 美元 AI Gateway 额度，用于免费套餐模型。 | $5/month credit, free-tier models only | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash 和 GLM-4.6V-Flash 在开放平台免费，包含缓存。 | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) （维护者项目） | AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。 | 未公布 | 无需注册 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 
 <a id="chat"></a>
 
@@ -195,7 +195,7 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 14 项服务，12 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 14 项服务，13 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -209,9 +209,9 @@ npm install -g 9routerx && 9routerx
 | [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | 未说明 | 2026-12-16 |
 | [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | 未说明 | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | 未说明 | 2026-12-16 |
+| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | 无需注册 | 2026-12-17 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | 未说明 | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
-| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-signup image generator built on Stable Diffusion variants. | 未公布 | 未说明 | 尚未 |
 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
 
 <a id="video"></a>

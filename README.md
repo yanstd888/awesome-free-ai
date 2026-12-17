@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-17
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
 166  services, each with a source
-160  verified by a person
+162  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -89,7 +89,7 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 40 services. 30 built into 9RouterX. 39 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 40 services. 30 built into 9RouterX. 40 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -127,12 +127,12 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Free-tier API access to open models with daily rate limits. | 60 RPM, 12,000 RPD per model (Free Tier) | no card | OpenAI format | built in | 2026-12-17 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Free token allowance on hosted open models in Europe. | 1,000,000 tokens for new customers | not stated | OpenAI format | built in | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | no card | OpenAI format | built in | 2026-12-16 |
+| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (by the maintainers) | AI token marketplace with a free tier of shared daily tokens and a public API key. | 250,000,000 tokens/day shared across all free-tier users | no signup | OpenAI format | import file | 2026-12-17 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. | not published | not stated | OpenAI format | built in | 2026-12-16 |
 | [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | not stated | OpenAI format | built in | 2026-12-16 |
 | [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/) | Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. | 200,000 tokens/day, 30 requests/minute | no card | OpenAI format | import file | 2026-12-16 |
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Every Vercel team gets $5/month in AI Gateway credits for free-tier models. | $5/month credit, free-tier models only | not stated | OpenAI format | built in | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | not stated | OpenAI format | built in | 2026-12-16 |
-| [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (by the maintainers) | AI token marketplace with a free tier of shared daily tokens and a public API key. | not published | no signup | OpenAI format | import file | 2026-12-16 |
 
 <a id="chat"></a>
 
@@ -195,7 +195,7 @@ Editors, terminal agents and app builders with a free plan or bring-your-own-key
 
 ## Image generation
 
-Make and edit images for free, in the browser, through an API or on your own GPU. 14 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/image/).
+Make and edit images for free, in the browser, through an API or on your own GPU. 14 services. 13 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -209,9 +209,9 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 | [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | not stated | 2026-12-16 |
 | [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | not stated | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | not stated | 2026-12-16 |
+| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | no signup | 2026-12-17 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | not stated | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | not published |  | 2026-12-16 |
-| [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-signup image generator built on Stable Diffusion variants. | not published | not stated | not yet |
 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | not stated | down |
 
 <a id="video"></a>

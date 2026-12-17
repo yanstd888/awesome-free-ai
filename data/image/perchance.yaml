@@ -1,22 +1,31 @@
 id: perchance
 name: Perchance AI image generator
 category: image
-url: https://perchance.org/ai-image-generator
-summary: No-signup image generator built on Stable Diffusion variants.
+url: https://perchance.org/aiimagegenerator
+summary: No-login AI image generator with no daily credit limits.
 free_type: permanent
+limits: Unlimited images; no daily credit limits or restrictions
 access:
 - web
 requires:
-  account: null
+  account: false
   credit_card: null
   phone: null
+commercial_use: null
 tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-17'
 added: '2026-12-16'
-notes: perchance.org was blocked by Cloudflare on 2026-12-17; free access could not be confirmed.
+notes: Verified 2026-12-17 via Perchance's official generator API; the public page returns a Cloudflare challenge.
 evidence:
-- url: https://perchance.org/ai-image-generator
-  note: Official site; Cloudflare challenge on retry 2026-12-17.
+- url: https://perchance.org/api/downloadGenerator?generatorName=aiimagegenerator
+  note: Official generator API; $meta title and description in the returned generator source.
+  quote: AI Image Generator (free, no sign-up, unlimited)
+  checked: '2026-12-17'
+- url: https://perchance.org/api/downloadGenerator?generatorName=aiimagegenerator
+  quote: No watermark, no account needed, unlimited images.
+  checked: '2026-12-17'
+- url: https://perchance.org/aiimagegenerator
+  note: Public page; direct reading blocked by a Cloudflare challenge on 2026-12-17.
   checked: '2026-12-17'

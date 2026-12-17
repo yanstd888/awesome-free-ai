@@ -754,6 +754,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "supertoken",
+      "name": "SuperToken",
+      "url": "https://std.ai.id",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supertoken/",
+      "signup_url": null,
+      "base_url": "https://std.ai.id/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "250,000,000 tokens/day shared across all free-tier users",
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-17"
+    },
+    {
       "id": "together-ai",
       "name": "Together AI",
       "url": "https://www.together.ai",
@@ -858,28 +880,6 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
-    },
-    {
-      "id": "supertoken",
-      "name": "SuperToken",
-      "url": "https://std.ai.id",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supertoken/",
-      "signup_url": null,
-      "base_url": "https://std.ai.id/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "permanent",
-      "limits": null,
-      "requires": {
-        "account": false,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "ok",
-      "data_use": null,
-      "status": "changed",
       "last_verified": "2026-12-16"
     }
   ]

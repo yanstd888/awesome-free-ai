@@ -42,12 +42,12 @@
 - [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/): Free-tier API access to open models with daily rate limits. Limits: 60 RPM, 12,000 RPD per model (Free Tier). Base URL: https://api.sambanova.ai/v1. Verified 2026-12-17.
 - [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/): Free token allowance on hosted open models in Europe. Limits: 1,000,000 tokens for new customers. Base URL: https://api.scaleway.ai/v1. Verified 2026-12-16.
 - [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/): Permanently free models inside a mostly paid catalog of 100+ models. Limits: Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token. Base URL: https://api.siliconflow.cn/v1. Verified 2026-12-16.
+- [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 250,000,000 tokens/day shared across all free-tier users. Base URL: https://std.ai.id/v1. Verified 2026-12-17.
 - [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/): One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. Base URL: https://api.together.xyz/v1. Verified 2026-12-16.
 - [Upstage Console](https://yanstd888.github.io/awesome-free-ai/s/upstage/): Document AI API with free File Search; model inference is billed. Limits: File Search storage, processing and search free; model inference billed. Base URL: https://api.upstage.ai/v1. Verified 2026-12-16.
 - [Vaaya](https://yanstd888.github.io/awesome-free-ai/s/vaaya/): Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Base URL: https://vaaya.ai/api/llm/v1. Verified 2026-12-16.
 - [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/): Every Vercel team gets $5/month in AI Gateway credits for free-tier models. Limits: $5/month credit, free-tier models only. Base URL: https://ai-gateway.vercel.sh/v1. Verified 2026-12-16.
 - [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/): GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. Limits: GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache. Base URL: https://open.bigmodel.cn/api/paas/v4. Verified 2026-12-16.
-- [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Base URL: https://std.ai.id/v1. Not verified yet.
 
 ## Free AI chat apps
 
@@ -106,9 +106,9 @@
 - [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/): Image generation with a free signup tier; limits are not published. Limits: Not published. Verified 2026-12-16.
 - [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/): Image and video generation with a free plan of 150 daily generations. Limits: 150 generations per day on the Free plan. Verified 2026-12-16.
 - [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/): Free image generation with a Microsoft account. Limits: Not published; subscription may be required for frequent use. Verified 2026-12-16.
+- [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/): No-login AI image generator with no daily credit limits. Limits: Unlimited images; no daily credit limits or restrictions. Verified 2026-12-17.
 - [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/): Open-source image generation API with free models and daily limits. Limits: Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours. Verified 2026-12-16.
 - [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/): Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. Verified 2026-12-16.
-- [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/): No-signup image generator built on Stable Diffusion variants. Not verified yet.
 - [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/): Image generation and editing in the free Gemini app. Limits: Up to four images with a single prompt. Not verified yet.
 
 ## Free AI video generators

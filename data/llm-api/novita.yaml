@@ -4,7 +4,7 @@ category: llm-api
 url: https://novita.ai
 summary: Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage.
 free_type: trial
-limits: null
+limits: Trial credits when eligible; no free amount published
 access:
 - api
 requires:
@@ -16,16 +16,19 @@ api:
   base_url: https://api.novita.ai/openai/v1
   keyless: false
 ninerouterx_id: novita
-notes: No free credit or trial is listed on novita.ai/pricing (checked 2026-12-16); docs only publish the API base URL.
+notes: No free credit amount is published; the pricing FAQ says eligible trial credits can cover usage. Docs publish the API base URL (checked 2026-12-17).
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-17'
 added: '2026-12-16'
 evidence:
 - url: https://docs.novita.ai/guides/quickstart
   quote: https://api.novita.ai/openai/v1/chat/completions
   checked: '2026-12-16'
 - url: https://novita.ai/pricing
-  note: Paid per-token pricing only; no free credit or trial listed (checked 2026-12-16)
-  checked: '2026-12-16'
+  quote: "If your account has eligible trial credits, they can cover usage according to the offer terms."
+  checked: '2026-12-17'
+- url: https://novita.ai/
+  quote: "Free to start, scales as you grow."
+  checked: '2026-12-17'

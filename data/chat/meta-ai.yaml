@@ -11,13 +11,19 @@ requires:
   account: true
   credit_card: null
   phone: null
-limits: null
+limits: Everyday use free; usage limits on some compute-intensive features; paid subscription for more
 tos: ok
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-17'
 added: '2026-12-16'
 evidence:
 - url: https://www.meta.ai/
-  note: Retry 2026-12-16 returned HTTP 403 and no free terms; meta.ai/learn has no pricing or free statement
-  checked: '2026-12-16'
+  note: Official product page; rendered empty without login from this network on 2026-12-17, so free terms were read on ai.meta.com/meta-ai/.
+  checked: '2026-12-17'
+- url: https://ai.meta.com/meta-ai/
+  quote: "Meta AI is free to use for everyday use."
+  checked: '2026-12-17'
+- url: https://ai.meta.com/meta-ai/
+  quote: "When people hit their daily / monthly limit, they’ll have the option to purchase a subscription to unlock more usage before their free limit resets."
+  checked: '2026-12-17'

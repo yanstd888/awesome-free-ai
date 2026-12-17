@@ -15,8 +15,8 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-16'
-notes: perchance.org was blocked by Cloudflare on 2026-12-16; free access could not be confirmed.
+notes: perchance.org was blocked by Cloudflare on 2026-12-17; free access could not be confirmed.
 evidence:
 - url: https://perchance.org/ai-image-generator
-  note: Official site; blocked by Cloudflare on 2026-12-16.
-  checked: '2026-12-16'
+  note: Official site; Cloudflare challenge on retry 2026-12-17.
+  checked: '2026-12-17'

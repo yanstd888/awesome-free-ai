@@ -7,7 +7,7 @@
   "bot_checked_at": "2026-12-17T07:16:58.963Z",
   "counts": {
     "total": 166,
-    "verified": 155,
+    "verified": 160,
     "by_category": {
       "llm-api": 40,
       "chat": 18,
@@ -1397,6 +1397,55 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nebius/"
     },
     {
+      "id": "novita",
+      "name": "Novita AI",
+      "category": "llm-api",
+      "url": "https://novita.ai",
+      "summary": "Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage.",
+      "free_type": "trial",
+      "limits": "Trial credits when eligible; no free amount published",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.novita.ai/openai/v1",
+        "keyless": false
+      },
+      "ninerouterx_id": "novita",
+      "notes": "No free credit amount is published; the pricing FAQ says eligible trial credits can cover usage. Docs publish the API base URL (checked 2026-12-17).",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-17",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://docs.novita.ai/guides/quickstart",
+          "quote": "https://api.novita.ai/openai/v1/chat/completions",
+          "checked": "2026-12-16"
+        },
+        {
+          "url": "https://novita.ai/pricing",
+          "quote": "If your account has eligible trial credits, they can cover usage according to the offer terms.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://novita.ai/",
+          "quote": "Free to start, scales as you grow.",
+          "checked": "2026-12-17"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-17T07:16:39.192Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/"
+    },
+    {
       "id": "nvidia-nim",
       "name": "NVIDIA NIM",
       "category": "llm-api",
@@ -2224,50 +2273,6 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supertoken/"
     },
     {
-      "id": "novita",
-      "name": "Novita AI",
-      "category": "llm-api",
-      "url": "https://novita.ai",
-      "summary": "Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage.",
-      "free_type": "trial",
-      "limits": null,
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.novita.ai/openai/v1",
-        "keyless": false
-      },
-      "ninerouterx_id": "novita",
-      "notes": "No free credit or trial is listed on novita.ai/pricing (checked 2026-12-16); docs only publish the API base URL.",
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://docs.novita.ai/guides/quickstart",
-          "quote": "https://api.novita.ai/openai/v1/chat/completions",
-          "checked": "2026-12-16"
-        },
-        {
-          "url": "https://novita.ai/pricing",
-          "note": "Paid per-token pricing only; no free credit or trial listed (checked 2026-12-16)",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-17T07:16:39.192Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/"
-    },
-    {
       "id": "chatgpt",
       "name": "ChatGPT",
       "category": "chat",
@@ -2364,6 +2369,39 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-17T07:16:32.957Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/claude/"
+    },
+    {
+      "id": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "category": "chat",
+      "url": "https://chat.deepseek.com",
+      "summary": "Web and app chat with DeepSeek's latest models, including reasoning mode.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "limits": "Not published",
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-17",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.deepseek.com/en/download/",
+          "quote": "The official AI assistant from DeepSeek. Chat with leading AI models for free.",
+          "checked": "2026-12-17"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-17T07:16:32.964Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/"
     },
     {
       "id": "duck-ai",
@@ -2510,6 +2548,56 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/grok/"
     },
     {
+      "id": "jivam-ai",
+      "name": "Jivam AI",
+      "category": "chat",
+      "url": "https://jivamai.com",
+      "signup_url": "https://jivamai.com/download/",
+      "summary": "Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key.",
+      "free_type": "permanent",
+      "access": [
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null,
+        "other": "Sarvam AI or Krutrim Cloud key for BYOK; Jivam account for managed plan"
+      },
+      "limits": "50 messages/day on managed free plan; BYOK has no app limit (provider limits apply)",
+      "tos": "ok",
+      "data_use": "BYOK key stays on your computer and API calls go directly to the provider; managed-plan conversations are stored locally by default and not used for training without consent.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-17",
+      "added": "2026-12-17",
+      "evidence": [
+        {
+          "url": "https://jivamai.com/pricing/",
+          "quote": "Yes, completely free, no credit card required. You get 50 messages per day with Sarvam-105B in Conversation Mode. No trial period, no expiry. You can also use the app for free with no message limits by connecting your own Sarvam AI or Krutrim Cloud API key.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://jivamai.com/download/",
+          "quote": "Jivam is an AI app that works with a Sarvam API key or a Krutrim Cloud key, and the full app is free: no subscription, no message limits, no credit card.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://jivamai.com/download/",
+          "quote": "Prefer not to set up a key? The managed plans handle API access for you, starting free with 50 messages a day.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://jivamai.com/pricing/",
+          "quote": "Conversations are stored locally on your device by default. For cloud sync across devices, you'll need to enable it in settings. We never train on your data without explicit consent.",
+          "checked": "2026-12-17"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/"
+    },
+    {
       "id": "kimi",
       "name": "Kimi",
       "category": "chat",
@@ -2545,6 +2633,56 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kimi/"
     },
     {
+      "id": "lille",
+      "name": "Lille",
+      "category": "chat",
+      "url": "https://github.com/Townsvilledh/free-agent",
+      "summary": "Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy.",
+      "free_type": "open-source",
+      "signup_url": "https://bitcoin-or-nothing.pages.dev/invite",
+      "access": [
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "limits": "Not published",
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/Townsvilledh/free-agent"
+      },
+      "tos": "caution",
+      "data_use": "Lille's brain runs on free public keyless model routes, so prompts are sent to those third-party endpoints and each route's own data terms apply; that is the reason for tos caution.",
+      "notes": "Sign-in with a Fluid username via WalletConnect. APK only from the invite page; no GitHub Releases. Broad agent surface includes microphone, calendar, notification listener, boot receiver, runtime-downloaded native engine. Contributor is Lille's developer.",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-17",
+      "added": "2026-12-17",
+      "evidence": [
+        {
+          "url": "https://bitcoin-or-nothing.pages.dev/invite",
+          "quote": "Download Lille for Android",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://bitcoin-or-nothing.pages.dev/invite",
+          "quote": "Lille is free forever, for everyone.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://github.com/Townsvilledh/free-agent",
+          "quote": "free, open-source autonomous AI agent for Android",
+          "note": "No numeric free limit is published, so limits uses the documented \"Not published\" form.",
+          "checked": "2026-12-17"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lille/"
+    },
+    {
       "id": "lmarena",
       "name": "LMArena",
       "category": "chat",
@@ -2577,6 +2715,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-17T07:16:33.240Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lmarena/"
+    },
+    {
+      "id": "meta-ai",
+      "name": "Meta AI",
+      "category": "chat",
+      "url": "https://www.meta.ai",
+      "summary": "Assistant on web and Meta apps, including image generation.",
+      "free_type": "permanent",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "limits": "Everyday use free; usage limits on some compute-intensive features; paid subscription for more",
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "last_verified": "2026-12-17",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://www.meta.ai/",
+          "note": "Official product page; rendered empty without login from this network on 2026-12-17, so free terms were read on ai.meta.com/meta-ai/.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://ai.meta.com/meta-ai/",
+          "quote": "Meta AI is free to use for everyday use.",
+          "checked": "2026-12-17"
+        },
+        {
+          "url": "https://ai.meta.com/meta-ai/",
+          "quote": "When people hit their daily / monthly limit, they’ll have the option to purchase a subscription to unlock more usage before their free limit resets.",
+          "checked": "2026-12-17"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-17T07:16:33.242Z",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-ai/"
     },
     {
       "id": "microsoft-copilot",
@@ -2809,167 +2990,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-17T07:16:33.479Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/"
-    },
-    {
-      "id": "deepseek-chat",
-      "name": "DeepSeek Chat",
-      "category": "chat",
-      "url": "https://chat.deepseek.com",
-      "summary": "Web and app chat with DeepSeek's latest models, including reasoning mode.",
-      "free_type": "permanent",
-      "access": [
-        "web",
-        "app"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "limits": null,
-      "tos": "caution",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://chat.deepseek.com",
-          "note": "Retry 2026-12-16 still HTTP 403 CloudFront; www.deepseek.com/en and the Terms of Use state no free tier",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-17T07:16:32.964Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/"
-    },
-    {
-      "id": "jivam-ai",
-      "name": "Jivam AI",
-      "category": "chat",
-      "url": "https://jivamai.com",
-      "signup_url": "https://jivamai.com/download/",
-      "summary": "Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key.",
-      "free_type": "permanent",
-      "access": [
-        "app"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null,
-        "other": "Sarvam AI or Krutrim Cloud key for BYOK; Jivam account for managed plan"
-      },
-      "limits": "50 messages/day on managed free plan; BYOK has no app limit (provider limits apply)",
-      "tos": "ok",
-      "data_use": "BYOK key stays on your computer and API calls go directly to the provider; managed-plan conversations are stored locally by default and not used for training without consent.",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-17",
-      "evidence": [
-        {
-          "url": "https://jivamai.com/pricing/",
-          "quote": "Yes, completely free, no credit card required. You get 50 messages per day with Sarvam-105B in Conversation Mode. No trial period, no expiry. You can also use the app for free with no message limits by connecting your own Sarvam AI or Krutrim Cloud API key.",
-          "checked": "2026-12-17"
-        },
-        {
-          "url": "https://jivamai.com/download/",
-          "quote": "Jivam is an AI app that works with a Sarvam API key or a Krutrim Cloud key, and the full app is free: no subscription, no message limits, no credit card.",
-          "checked": "2026-12-17"
-        },
-        {
-          "url": "https://jivamai.com/download/",
-          "quote": "Prefer not to set up a key? The managed plans handle API access for you, starting free with 50 messages a day.",
-          "checked": "2026-12-17"
-        },
-        {
-          "url": "https://jivamai.com/pricing/",
-          "quote": "Conversations are stored locally on your device by default. For cloud sync across devices, you'll need to enable it in settings. We never train on your data without explicit consent.",
-          "checked": "2026-12-17"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": null,
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/"
-    },
-    {
-      "id": "lille",
-      "name": "Lille",
-      "category": "chat",
-      "url": "https://github.com/Townsvilledh/free-agent",
-      "summary": "Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy.",
-      "free_type": "open-source",
-      "signup_url": "https://bitcoin-or-nothing.pages.dev/invite",
-      "access": [
-        "app"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "limits": "Not published",
-      "open_source": {
-        "license": "MIT",
-        "repo": "https://github.com/Townsvilledh/free-agent"
-      },
-      "tos": "caution",
-      "data_use": "Lille's brain runs on free public keyless model routes, so prompts are sent to those third-party endpoints and each route's own data terms apply; that is the reason for tos caution.",
-      "notes": "Sign-in with a Fluid username via WalletConnect. APK only from the invite page; no GitHub Releases. Broad agent surface includes microphone, calendar, notification listener, boot receiver, runtime-downloaded native engine. Contributor is Lille's developer.",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-17",
-      "evidence": [
-        {
-          "url": "https://bitcoin-or-nothing.pages.dev/invite",
-          "quote": "Download Lille for Android",
-          "checked": "2026-12-17"
-        },
-        {
-          "url": "https://github.com/Townsvilledh/free-agent",
-          "quote": "free, open-source autonomous AI agent for Android",
-          "note": "No numeric free limit is published, so limits uses the documented \"Not published\" form.",
-          "checked": "2026-12-17"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": null,
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/lille/"
-    },
-    {
-      "id": "meta-ai",
-      "name": "Meta AI",
-      "category": "chat",
-      "url": "https://www.meta.ai",
-      "summary": "Assistant on web and Meta apps, including image generation.",
-      "free_type": "permanent",
-      "access": [
-        "web",
-        "app"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "limits": null,
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://www.meta.ai/",
-          "note": "Retry 2026-12-16 returned HTTP 403 and no free terms; meta.ai/learn has no pricing or free statement",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-17T07:16:33.242Z",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/meta-ai/"
     },
     {
       "id": "gemini-app",
@@ -4250,12 +4270,12 @@
       "status": "unverified",
       "last_verified": null,
       "added": "2026-12-16",
-      "notes": "perchance.org was blocked by Cloudflare on 2026-12-16; free access could not be confirmed.",
+      "notes": "perchance.org was blocked by Cloudflare on 2026-12-17; free access could not be confirmed.",
       "evidence": [
         {
           "url": "https://perchance.org/ai-image-generator",
-          "note": "Official site; blocked by Cloudflare on 2026-12-16.",
-          "checked": "2026-12-16"
+          "note": "Official site; Cloudflare challenge on retry 2026-12-17.",
+          "checked": "2026-12-17"
         }
       ],
       "display_status": "unverified",

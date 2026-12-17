@@ -11,13 +11,13 @@ requires:
   account: true
   credit_card: null
   phone: null
-limits: null
+limits: Not published
 tos: caution
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-17'
 added: '2026-12-16'
 evidence:
-- url: https://chat.deepseek.com
-  note: Retry 2026-12-16 still HTTP 403 CloudFront; www.deepseek.com/en and the Terms of Use state no free tier
-  checked: '2026-12-16'
+- url: https://www.deepseek.com/en/download/
+  quote: "The official AI assistant from DeepSeek. Chat with leading AI models for free."
+  checked: '2026-12-17'

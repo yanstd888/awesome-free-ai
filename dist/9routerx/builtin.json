@@ -139,6 +139,14 @@
       "status": "active"
     },
     {
+      "id": "novita",
+      "name": "Novita AI",
+      "ninerouterx_id": "novita",
+      "signup_url": "https://novita.ai",
+      "limits": "Trial credits when eligible; no free amount published",
+      "status": "active"
+    },
+    {
       "id": "nvidia-nim",
       "name": "NVIDIA NIM",
       "ninerouterx_id": "nvidia",
@@ -233,14 +241,6 @@
       "signup_url": "https://open.bigmodel.cn/usercenter/apikeys",
       "limits": "GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache",
       "status": "active"
-    },
-    {
-      "id": "novita",
-      "name": "Novita AI",
-      "ninerouterx_id": "novita",
-      "signup_url": "https://novita.ai",
-      "limits": null,
-      "status": "unverified"
     }
   ]
 }

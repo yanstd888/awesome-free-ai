@@ -19,12 +19,15 @@ tos: caution
 data_use: Lille's brain runs on free public keyless model routes, so prompts are sent to those third-party endpoints and each route's own data terms apply; that is the reason for tos caution.
 notes: Sign-in with a Fluid username via WalletConnect. APK only from the invite page; no GitHub Releases. Broad agent surface includes microphone, calendar, notification listener, boot receiver, runtime-downloaded native engine. Contributor is Lille's developer.
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-17'
 added: '2026-12-17'
 evidence:
 - url: https://bitcoin-or-nothing.pages.dev/invite
   quote: "Download Lille for Android"
+  checked: '2026-12-17'
+- url: https://bitcoin-or-nothing.pages.dev/invite
+  quote: "Lille is free forever, for everyone."
   checked: '2026-12-17'
 - url: https://github.com/Townsvilledh/free-agent
   quote: "free, open-source autonomous AI agent for Android"

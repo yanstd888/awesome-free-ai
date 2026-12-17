@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-17
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
 166  layanan, semuanya bersumber
-155  diverifikasi manusia
+160  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -89,7 +89,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 40 layanan. 30 bawaan 9RouterX. 38 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 40 layanan. 30 bawaan 9RouterX. 39 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -116,6 +116,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [KiosAPI](https://yanstd888.github.io/awesome-free-ai/s/kiosapi/) | OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. | 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [ModelScope API-Inference](https://yanstd888.github.io/awesome-free-ai/s/modelscope/) | Inferensi API gratis untuk pengguna terdaftar pada model terbuka pilihan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Nebius Token Factory](https://yanstd888.github.io/awesome-free-ai/s/nebius/) | Nebius Token Factory melayani model terbuka; kredit AI Cloud tersedia lewat AI Builder Program. | $25 in AI Cloud credits via the AI Builder Program | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
+| [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | Trial credits when eligible; no free amount published | belum diketahui | format OpenAI | bawaan | 2026-12-17 |
 | [NVIDIA NIM](https://yanstd888.github.io/awesome-free-ai/s/nvidia-nim/) | Endpoint API serverless gratis untuk model ter-host, ditujukan untuk pengembangan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [OpenCode Zen](https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/) | API model coding dengan paket gratis bergilir, hanya bisa dipakai lewat klien OpenCode. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/) | Varian gratis dari banyak model, ditandai akhiran :free. | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
@@ -132,33 +133,32 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Vercel AI Gateway](https://yanstd888.github.io/awesome-free-ai/s/vercel-ai-gateway/) | Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis. | $5/month credit, free-tier models only | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/) | GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SuperToken](https://yanstd888.github.io/awesome-free-ai/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | tidak dipublikasikan | tanpa daftar | format OpenAI | file impor | 2026-12-16 |
-| [Novita AI](https://yanstd888.github.io/awesome-free-ai/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | belum |
 
 <a id="chat"></a>
 
 ## Aplikasi chat
 
-Asisten AI gratis di browser atau ponsel. 18 layanan. 13 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
+Asisten AI gratis di browser atau ponsel. 18 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
 | [ChatGPT](https://yanstd888.github.io/awesome-free-ai/s/chatgpt/) | Paket gratis dengan chat teks tanpa batas di GPT-6 dan batas untuk unggahan, pembuatan gambar, suara, dan riset mendalam. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | belum diketahui | 2026-12-16 |
 | [Claude](https://yanstd888.github.io/awesome-free-ai/s/claude/) | Paket gratis dengan pemakaian terbatas setiap 5 jam dan setiap minggu di Claude. | Limited usage every 5 hours and every week | belum diketahui | 2026-12-16 |
+| [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | belum diketahui | 2026-12-17 |
 | [Duck.ai](https://yanstd888.github.io/awesome-free-ai/s/duck-ai/) | Private free chat with several third-party models, anonymized by DuckDuckGo. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Freebuff](https://yanstd888.github.io/awesome-free-ai/s/freebuff/) | Free unlimited AI chat, assistant and coding agent paid for by ads, on web, desktop and CLI. | Unlimited free use; one ad banner; one account per person | belum diketahui | 2026-12-17 |
 | [Grok](https://yanstd888.github.io/awesome-free-ai/s/grok/) | Free plan with limited AI usage and chat requests on Grok. | Limited AI usage and limited chat requests | belum diketahui | 2026-12-16 |
+| [Jivam AI](https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/) | Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. | 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply) | tanpa kartu | 2026-12-17 |
 | [Kimi](https://yanstd888.github.io/awesome-free-ai/s/kimi/) | Chat with Moonshot's Kimi models and long-context document reading. | Free plan: $0; 1 agent concurrent task | belum diketahui | 2026-12-16 |
+| [Lille](https://yanstd888.github.io/awesome-free-ai/s/lille/) | Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy. | Not published |  | 2026-12-17 |
 | [LMArena](https://yanstd888.github.io/awesome-free-ai/s/lmarena/) | Free side-by-side chat with many frontier and open models, no subscription required. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
+| [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | Everyday use free; usage limits on some compute-intensive features; paid subscription for more | belum diketahui | 2026-12-17 |
 | [Microsoft Copilot](https://yanstd888.github.io/awesome-free-ai/s/microsoft-copilot/) | Asisten Copilot gratis dengan akun Microsoft; sebagian kemampuan dibatasi kuota. | Some capabilities subject to usage limits | belum diketahui | 2026-12-16 |
 | [Mistral Le Chat](https://yanstd888.github.io/awesome-free-ai/s/le-chat/) | Paket Mistral gratis dengan pesan, pencarian web, dan sesi coding terbatas. | Limited messages and web searches; limited coding sessions | belum diketahui | 2026-12-16 |
 | [Perplexity](https://yanstd888.github.io/awesome-free-ai/s/perplexity/) | Pencarian AI gratis dengan jawaban bersumber; paket Pro dan Max menambah model dan kuota. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Poe](https://yanstd888.github.io/awesome-free-ai/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | belum diketahui | 2026-12-16 |
 | [Qwen Chat](https://yanstd888.github.io/awesome-free-ai/s/qwen-chat/) | Asisten Qwen gratis dengan chat, pencarian, pembuatan gambar dan video. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | tanpa daftar | 2026-12-16 |
-| [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | tidak dipublikasikan | belum diketahui | belum |
-| [Jivam AI](https://yanstd888.github.io/awesome-free-ai/s/jivam-ai/) | Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. | 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply) | tanpa kartu | belum |
-| [Lille](https://yanstd888.github.io/awesome-free-ai/s/lille/) | Free open-source autonomous AI agent app for Android with persistent chats and a visible browser panel; no API key to buy. | Not published |  | belum |
-| [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | tidak dipublikasikan | belum diketahui | belum |
 | [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/) | Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB. | Your limit refreshes every 5 hours until you reach your weekly limit. | belum diketahui | down |
 
 <a id="coding"></a>

@@ -514,6 +514,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "novita",
+      "name": "Novita AI",
+      "url": "https://novita.ai",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/",
+      "signup_url": null,
+      "base_url": "https://api.novita.ai/openai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": "novita",
+      "free_type": "trial",
+      "limits": "Trial credits when eligible; no free amount published",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-17"
+    },
+    {
       "id": "nvidia-nim",
       "name": "NVIDIA NIM",
       "url": "https://build.nvidia.com",
@@ -859,28 +881,6 @@
       "data_use": null,
       "status": "changed",
       "last_verified": "2026-12-16"
-    },
-    {
-      "id": "novita",
-      "name": "Novita AI",
-      "url": "https://novita.ai",
-      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novita/",
-      "signup_url": null,
-      "base_url": "https://api.novita.ai/openai/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": "novita",
-      "free_type": "trial",
-      "limits": null,
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "ok",
-      "data_use": null,
-      "status": "unverified",
-      "last_verified": null
     }
   ]
 }

@@ -16,8 +16,8 @@ limits: 50 messages/day on managed free plan; BYOK has no app limit (provider li
 tos: ok
 data_use: BYOK key stays on your computer and API calls go directly to the provider; managed-plan conversations are stored locally by default and not used for training without consent.
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-17'
 added: '2026-12-17'
 evidence:
 - url: https://jivamai.com/pricing/

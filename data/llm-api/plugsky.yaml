@@ -3,9 +3,9 @@ name: Plugsky
 category: llm-api
 url: https://plugsky.com
 signup_url: https://plugsky.com/
-summary: Free API tier for the micro and lite models with daily request and token caps.
+summary: Free API tier for the micro and lite models with a rolling 5-hour request and token window.
 free_type: permanent
-limits: 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys
+limits: "Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request"
 access: [api]
 requires:
   account: true
@@ -23,17 +23,17 @@ ninerouterx_id: null
 affiliation: none
 watch:
   url: https://plugsky.com/docs
-  contains: ["100 requests and 50K tokens/day"]
+  contains: ["rolling 5-hour window", "21 requests / 10,417 tokens"]
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-17'
 added: '2026-12-16'
 evidence:
   - url: https://plugsky.com/docs
-    quote: "The free tier includes 100 requests and 50K tokens/day for accounts created from 2 November 2026, or 500 requests and 250K tokens/day for older accounts until migration"
-    checked: '2026-12-16'
+    quote: "The Free plan uses a **rolling 5-hour window**, not a fixed midnight reset."
+    checked: '2026-12-17'
   - url: https://plugsky.com/docs
-    quote: "plus 1 concurrent request for those new accounts (2 for legacy accounts), 30 req/min, 2 API keys and no agents."
-    checked: '2026-12-16'
+    quote: "1 concurrent, 30 RPM, 32K input / 2K output, no agents."
+    checked: '2026-12-17'
   - url: https://plugsky.com/docs
     quote: "https://api.plugsky.com/v1"
     checked: '2026-12-16'

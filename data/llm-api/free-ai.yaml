@@ -18,17 +18,17 @@ api:
   keyless: false
 watch:
   url: "https://free.ai/pricing/"
-  contains: ["30K/day"]
+  contains: ["30,000 free tokens per day"]
 tos: ok
 affiliation: none
 status: active
 status_since: '2026-12-16'
-last_verified: '2026-12-16'
+last_verified: '2026-12-17'
 added: '2026-12-16'
 evidence:
 - url: https://free.ai/pricing/
-  quote: "Sign up: 30K/day"
-  checked: '2026-12-16'
+  quote: "Confirmed accounts get 30,000 free tokens per day that reset every 24 hours."
+  checked: '2026-12-17'
 - url: https://free.ai/api/
   quote: Covered by your free daily token pool.
   checked: '2026-12-16'

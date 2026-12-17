@@ -3,7 +3,7 @@
   "version": 1,
   "repo": "https://github.com/yanstd888/awesome-free-ai",
   "site": "https://yanstd888.github.io/awesome-free-ai",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "bot_checked_at": "2026-12-16T21:11:36.334Z",
   "counts": {
     "total": 162,
@@ -722,20 +722,20 @@
       "watch": {
         "url": "https://free.ai/pricing/",
         "contains": [
-          "30K/day"
+          "30,000 free tokens per day"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-17",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://free.ai/pricing/",
-          "quote": "Sign up: 30K/day",
-          "checked": "2026-12-16"
+          "quote": "Confirmed accounts get 30,000 free tokens per day that reset every 24 hours.",
+          "checked": "2026-12-17"
         },
         {
           "url": "https://free.ai/api/",
@@ -1660,9 +1660,9 @@
       "category": "llm-api",
       "url": "https://plugsky.com",
       "signup_url": "https://plugsky.com/",
-      "summary": "Free API tier for the micro and lite models with daily request and token caps.",
+      "summary": "Free API tier for the micro and lite models with a rolling 5-hour request and token window.",
       "free_type": "permanent",
-      "limits": "100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys",
+      "limits": "Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request",
       "access": [
         "api"
       ],
@@ -1685,22 +1685,23 @@
       "watch": {
         "url": "https://plugsky.com/docs",
         "contains": [
-          "100 requests and 50K tokens/day"
+          "rolling 5-hour window",
+          "21 requests / 10,417 tokens"
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-17",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://plugsky.com/docs",
-          "quote": "The free tier includes 100 requests and 50K tokens/day for accounts created from 2 November 2026, or 500 requests and 250K tokens/day for older accounts until migration",
-          "checked": "2026-12-16"
+          "quote": "The Free plan uses a **rolling 5-hour window**, not a fixed midnight reset.",
+          "checked": "2026-12-17"
         },
         {
           "url": "https://plugsky.com/docs",
-          "quote": "plus 1 concurrent request for those new accounts (2 for legacy accounts), 30 req/min, 2 API keys and no agents.",
-          "checked": "2026-12-16"
+          "quote": "1 concurrent, 30 RPM, 32K input / 2K output, no agents.",
+          "checked": "2026-12-17"
         },
         {
           "url": "https://plugsky.com/docs",
@@ -1774,7 +1775,7 @@
         "zh-CN": "免费套餐 API 访问开源模型，有每日速度限制。"
       },
       "free_type": "permanent",
-      "limits": "20 RPM, 20 RPD, 200K TPD per model (Free Tier)",
+      "limits": "60 RPM, 12,000 RPD per model (Free Tier)",
       "access": [
         "api"
       ],
@@ -1797,21 +1798,21 @@
       },
       "tos": "ok",
       "affiliation": "none",
-      "notes": "Free Tier applies when no payment method is linked; limits are per model. No $5 signup credit is stated.",
+      "notes": "Free Tier applies when no payment method is linked; limits are per model. SambaCloud models are preview-only.",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-17",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
-          "quote": "Free Tier: Applied when there is no payment method linked with your account",
-          "checked": "2026-12-16"
+          "quote": "Applied when there is no payment method linked with your account",
+          "checked": "2026-12-17"
         },
         {
           "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
-          "quote": "TPD: Tokens per day (Free tier only)",
-          "note": "Free Tier table lists 20 RPM, 20 RPD and 200000 TPD for gpt-oss-120b and gemma-4-31B-it",
-          "checked": "2026-12-16"
+          "quote": "All SambaCloud models are Preview models: they are intended for evaluation purposes and developer experimentation only, and should not be used in production environments.",
+          "note": "Free Tier table lists 60 RPM and 12000 RPD for gpt-oss-120b and gemma-4-31B-it; Developer Tier table lists 20 RPM, 20 RPD and 200000 TPD.",
+          "checked": "2026-12-17"
         }
       ],
       "display_status": "active",

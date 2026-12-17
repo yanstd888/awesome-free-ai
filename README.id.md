@@ -22,7 +22,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ## Struknya
 
 ```text
-AWESOME FREE AI                           2026-12-16
+AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  API LLM                                   $0.00
  15  Aplikasi chat                             $0.00
@@ -105,7 +105,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/) | API inferensi dengan kredit uji coba gratis $5 dan batas laju berbasis token. | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/) | Jatah neuron gratis harian untuk model teks, gambar, dan suara di Workers AI. | 10,000 Neurons/day | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | API key uji coba untuk model Command, Embed, dan Rerank. | 1,000 API calls/month | belum diketahui | format sendiri | bawaan | 2026-12-16 |
-| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | API kompatibel OpenAI dengan kumpulan token gratis harian untuk model yang di-host sendiri. | Free: 30K tokens/day; monthly request cap depends on plan | belum diketahui | format OpenAI | file impor | 2026-12-16 |
+| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | API kompatibel OpenAI dengan kumpulan token gratis harian untuk model yang di-host sendiri. | Free: 30K tokens/day; monthly request cap depends on plan | belum diketahui | format OpenAI | file impor | 2026-12-17 |
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | Paket gratis bulanan minimal 1 juta token untuk berbagai model terbuka, diperbarui tiap bulan kalender. | At least 1M tokens/month, renewed monthly | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | Paket gratis untuk banyak model Gemini; token input dan output gratis dengan batas laju per model. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
@@ -122,9 +122,9 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/) | Varian gratis dari banyak model, ditandai akhiran :free. | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [OrcaRouter](https://yanstd888.github.io/awesome-free-ai/s/orcarouter/) | Router kompatibel OpenAI dengan model terbuka yang selalu gratis. | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | Akses gratis anonim ke model terbuka yang di-host di UE, tanpa API key. | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | tanpa daftar | format OpenAI | bawaan | 2026-12-16 |
-| [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/) | Free API tier for the micro and lite models with daily request and token caps. | 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
+| [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | tanpa kartu | format OpenAI | file impor | 2026-12-17 |
 | [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
-| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 20 RPM, 20 RPD, 200K TPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
+| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-17 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Jatah token gratis untuk model terbuka ter-host di Eropa. | 1,000,000 tokens for new customers | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
@@ -411,4 +411,4 @@ Jangan menyalahgunakan free tier, nanti provider menghapusnya. Batas sering beru
 
 Data: [CC0-1.0](data/LICENSE). Kode: [MIT](LICENSE).
 
-<sub>Diperbarui: 2026-12-16</sub>
+<sub>Diperbarui: 2026-12-17</sub>

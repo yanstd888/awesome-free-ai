@@ -183,7 +183,7 @@
       "name": "SambaNova Cloud",
       "ninerouterx_id": "sambanova",
       "signup_url": "https://cloud.sambanova.ai",
-      "limits": "20 RPM, 20 RPD, 200K TPD per model (Free Tier)",
+      "limits": "60 RPM, 12,000 RPD per model (Free Tier)",
       "status": "active"
     },
     {

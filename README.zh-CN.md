@@ -22,7 +22,7 @@
 ## 收据
 
 ```text
-AWESOME FREE AI                           2026-12-16
+AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  LLM APIs                                  $0.00
  15  Chat apps                                 $0.00
@@ -105,7 +105,7 @@ npm install -g 9routerx && 9routerx
 | [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/) | 推理 API，提供 5 美元试用额度，并按 token 限速。 | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/) | Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。 | 10,000 Neurons/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | Command、Embed 和 Rerank 模型提供试用 API 密钥。 | 1,000 API calls/month | 未说明 | 自有格式 | 已内置 | 2026-12-16 |
-| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | 兼容 OpenAI 的 API，自托管模型每天提供免费 token 池。 | Free: 30K tokens/day; monthly request cap depends on plan | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | 兼容 OpenAI 的 API，自托管模型每天提供免费 token 池。 | Free: 30K tokens/day; monthly request cap depends on plan | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-17 |
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | 每月免费套餐，跨开源模型至少 100 万 token，按自然月更新。 | At least 1M tokens/month, renewed monthly | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | 多个 Gemini 模型提供免费套餐；输入和输出 token 免费，但有按模型的速度限制。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
@@ -122,9 +122,9 @@ npm install -g 9routerx && 9routerx
 | [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/) | 许多模型的免费版本，以 :free 后缀标识。 | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [OrcaRouter](https://yanstd888.github.io/awesome-free-ai/s/orcarouter/) | 兼容 OpenAI 的路由器，提供永久免费的开源权重模型。 | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | 匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。 | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | 无需注册 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/) | Free API tier for the micro and lite models with daily request and token caps. | 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
+| [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-17 |
 | [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
-| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 20 RPM, 20 RPD, 200K TPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 60 RPM, 12,000 RPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-17 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | 欧洲托管的开源模型提供免费 token 额度。 | 1,000,000 tokens for new customers | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | 在 100 多个模型、以付费为主的目录中提供永久免费模型。 | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Together AI](https://yanstd888.github.io/awesome-free-ai/s/together-ai/) | Ternary Bonsai 27B 一个模型在价格页标为免费；未公布限额。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
@@ -411,4 +411,4 @@ npm install -g 9routerx && 9routerx
 
 数据：[CC0-1.0](data/LICENSE)。代码：[MIT](LICENSE)。
 
-<sub>更新于: 2026-12-16</sub>
+<sub>更新于: 2026-12-17</sub>

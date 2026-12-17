@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Free LLM API providers. ninerouterx_id is set when 9RouterX has the provider built in.",
   "providers": [
     {
@@ -267,7 +267,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "freepi",
@@ -635,7 +635,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys",
+      "limits": "Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -644,7 +644,7 @@
       "tos": "ok",
       "data_use": "Plugsky does not use prompts, completions, or RAG documents to train models; free-tier failover providers may keep short-lived abuse logs.",
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "pollinations-text",
@@ -679,7 +679,7 @@
       "keyless": false,
       "ninerouterx_id": "sambanova",
       "free_type": "permanent",
-      "limits": "20 RPM, 20 RPD, 200K TPD per model (Free Tier)",
+      "limits": "60 RPM, 12,000 RPD per model (Free Tier)",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -688,7 +688,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "scaleway-generative-apis",

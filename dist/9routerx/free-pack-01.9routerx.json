@@ -93,7 +93,7 @@
       "models": "free",
       "prefix": "plugsky",
       "name": "Plugsky",
-      "note": "Free API tier for the micro and lite models with daily request and token caps. Limits: 100 requests/day and 50K tokens/day (new accounts; 500/250K legacy), 30 req/min, 2 concurrent, 2 API keys. Signup",
+      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
       "type": "openai-compatible",
       "apiType": "chat"
     }

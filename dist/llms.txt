@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 164 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-17.
+> Curated, machine-readable list of free AI services: 165 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-17.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -54,6 +54,7 @@
 - [ChatGPT](https://yanstd888.github.io/awesome-free-ai/s/chatgpt/): Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. Limits: Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research. Verified 2026-12-16.
 - [Claude](https://yanstd888.github.io/awesome-free-ai/s/claude/): Free plan with limited usage every 5 hours and every week on Claude. Limits: Limited usage every 5 hours and every week. Verified 2026-12-16.
 - [Duck.ai](https://yanstd888.github.io/awesome-free-ai/s/duck-ai/): Private free chat with several third-party models, anonymized by DuckDuckGo. Verified 2026-12-16.
+- [Freebuff](https://yanstd888.github.io/awesome-free-ai/s/freebuff/): Free unlimited AI chat, assistant and coding agent paid for by ads, on web, desktop and CLI. Limits: Unlimited free use; one ad banner; one account per person. Verified 2026-12-17.
 - [Grok](https://yanstd888.github.io/awesome-free-ai/s/grok/): Free plan with limited AI usage and chat requests on Grok. Limits: Limited AI usage and limited chat requests. Verified 2026-12-16.
 - [Kimi](https://yanstd888.github.io/awesome-free-ai/s/kimi/): Chat with Moonshot's Kimi models and long-context document reading. Limits: Free plan: $0; 1 agent concurrent task. Verified 2026-12-16.
 - [LMArena](https://yanstd888.github.io/awesome-free-ai/s/lmarena/): Free side-by-side chat with many frontier and open models, no subscription required. Verified 2026-12-16.

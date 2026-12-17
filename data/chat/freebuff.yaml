@@ -1,0 +1,40 @@
+id: freebuff
+name: Freebuff
+category: chat
+url: https://freebuff.com/?ref=ref-54594b40-dc5d-4504-a022-1506c5601c50&via=rewards_link
+signup_url: https://freebuff.com/?ref=ref-54594b40-dc5d-4504-a022-1506c5601c50&via=rewards_link
+summary: Free unlimited AI chat, assistant and coding agent paid for by ads, on web, desktop and CLI.
+free_type: permanent
+limits: Unlimited free use; one ad banner; one account per person
+access:
+- web
+- app
+- cli
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: Prompts and agent traces may be used for AI training; training data may be licensed or sold.
+affiliation: none
+watch:
+  url: https://freebuff.com/free
+  contains: ["Ads pay for it", "Unlimited on every device"]
+status: active
+status_since: '2026-12-17'
+last_verified: '2026-12-17'
+added: '2026-12-17'
+evidence:
+- url: https://freebuff.com/
+  quote: "Free and unlimited. On every device you own."
+  checked: '2026-12-17'
+- url: https://freebuff.com/free
+  quote: "Yes. Ads pay for it, so you don’t. Use it as much as you like."
+  checked: '2026-12-17'
+- url: https://freebuff.com/privacy-policy
+  quote: "Some models and features collect Prompt and Project Data, including agent traces, for AI training."
+  checked: '2026-12-17'
+- url: https://freebuff.com/terms-of-service
+  quote: "Our free usage limits and model eligibility are intended to apply to each person, not to each account."
+  checked: '2026-12-17'

@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2026-12-17
 ----------------------------------------------------
  40  LLM APIs                                  $0.00
- 17  Chat apps                                 $0.00
+ 18  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
  13  Video generation                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-17
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-164  项服务，均有来源
-154  已人工核验
+165  项服务，均有来源
+155  已人工核验
 合计                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-17
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 164 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 165 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -138,13 +138,14 @@ npm install -g 9routerx && 9routerx
 
 ## 聊天应用
 
-可在浏览器或手机上免费使用的 AI 助手。 17 项服务，12 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/chat/).
+可在浏览器或手机上免费使用的 AI 助手。 18 项服务，13 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/chat/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
 | [ChatGPT](https://yanstd888.github.io/awesome-free-ai/s/chatgpt/) | 免费套餐：GPT-6 文本对话不限量，上传、图像生成、语音和深度研究有额度限制。 | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | 未说明 | 2026-12-16 |
 | [Claude](https://yanstd888.github.io/awesome-free-ai/s/claude/) | 免费套餐：Claude 每 5 小时及每周的使用额度有限。 | Limited usage every 5 hours and every week | 未说明 | 2026-12-16 |
 | [Duck.ai](https://yanstd888.github.io/awesome-free-ai/s/duck-ai/) | Private free chat with several third-party models, anonymized by DuckDuckGo. | 未公布 | 未说明 | 2026-12-16 |
+| [Freebuff](https://yanstd888.github.io/awesome-free-ai/s/freebuff/) | Free unlimited AI chat, assistant and coding agent paid for by ads, on web, desktop and CLI. | Unlimited free use; one ad banner; one account per person | 未说明 | 2026-12-17 |
 | [Grok](https://yanstd888.github.io/awesome-free-ai/s/grok/) | Free plan with limited AI usage and chat requests on Grok. | Limited AI usage and limited chat requests | 未说明 | 2026-12-16 |
 | [Kimi](https://yanstd888.github.io/awesome-free-ai/s/kimi/) | Chat with Moonshot's Kimi models and long-context document reading. | Free plan: $0; 1 agent concurrent task | 未说明 | 2026-12-16 |
 | [LMArena](https://yanstd888.github.io/awesome-free-ai/s/lmarena/) | Free side-by-side chat with many frontier and open models, no subscription required. | 未公布 | 未说明 | 2026-12-16 |

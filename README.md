@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-17
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
 162  services, each with a source
-156  verified by a person
+154  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -63,7 +63,6 @@ Verified picks for the most common jobs.
 | --- | --- | --- |
 | Free LLM API | [Google AI Studio (Gemini API)](https://yanstd888.github.io/awesome-free-ai/s/google-ai-studio/) | Daily free requests on Gemini Flash models |
 | Fastest free API | [Groq](https://yanstd888.github.io/awesome-free-ai/s/groq/) | LPU inference with a daily free allowance |
-| Image generation | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Generate and edit images in the free Gemini app |
 | Video generation | [Kling AI](https://yanstd888.github.io/awesome-free-ai/s/kling/) | Daily free credits for short clips |
 | Text-to-speech | [ElevenLabs](https://yanstd888.github.io/awesome-free-ai/s/elevenlabs/) | Monthly free credits for personal projects |
 | Free GPU | [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | Predictable weekly GPU quota |
@@ -139,14 +138,13 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 
 ## Chat apps
 
-Free AI assistants you use in the browser or on your phone. 15 services. 13 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
+Free AI assistants you use in the browser or on your phone. 15 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/chat/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
 | [ChatGPT](https://yanstd888.github.io/awesome-free-ai/s/chatgpt/) | Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | not stated | 2026-12-16 |
 | [Claude](https://yanstd888.github.io/awesome-free-ai/s/claude/) | Free plan with limited usage every 5 hours and every week on Claude. | Limited usage every 5 hours and every week | not stated | 2026-12-16 |
 | [Duck.ai](https://yanstd888.github.io/awesome-free-ai/s/duck-ai/) | Private free chat with several third-party models, anonymized by DuckDuckGo. | not published | not stated | 2026-12-16 |
-| [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | not stated | 2026-12-16 |
 | [Grok](https://yanstd888.github.io/awesome-free-ai/s/grok/) | Free plan with limited AI usage and chat requests on Grok. | Limited AI usage and limited chat requests | not stated | 2026-12-16 |
 | [Kimi](https://yanstd888.github.io/awesome-free-ai/s/kimi/) | Chat with Moonshot's Kimi models and long-context document reading. | Free plan: $0; 1 agent concurrent task | not stated | 2026-12-16 |
 | [LMArena](https://yanstd888.github.io/awesome-free-ai/s/lmarena/) | Free side-by-side chat with many frontier and open models, no subscription required. | not published | not stated | 2026-12-16 |
@@ -158,6 +156,7 @@ Free AI assistants you use in the browser or on your phone. 15 services. 13 veri
 | [Z.ai Chat](https://yanstd888.github.io/awesome-free-ai/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | no signup | 2026-12-16 |
 | [DeepSeek Chat](https://yanstd888.github.io/awesome-free-ai/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | not published | not stated | not yet |
 | [Meta AI](https://yanstd888.github.io/awesome-free-ai/s/meta-ai/) | Assistant on web and Meta apps, including image generation. | not published | not stated | not yet |
+| [Gemini app](https://yanstd888.github.io/awesome-free-ai/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | not stated | down |
 
 <a id="coding"></a>
 
@@ -192,7 +191,7 @@ Editors, terminal agents and app builders with a free plan or bring-your-own-key
 
 ## Image generation
 
-Make and edit images for free, in the browser, through an API or on your own GPU. 14 services. 13 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/image/).
+Make and edit images for free, in the browser, through an API or on your own GPU. 14 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -203,13 +202,13 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 | [Craiyon](https://yanstd888.github.io/awesome-free-ai/s/craiyon/) | No-signup image generator with a free, watermarked tier and paid plans. | Free images with a watermark; paid plans add credits | no signup | 2026-12-16 |
 | [Dreamina image](https://yanstd888.github.io/awesome-free-ai/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | not stated | 2026-12-16 |
 | [FLUX open models](https://yanstd888.github.io/awesome-free-ai/s/flux-open/) | Open-weight image models to run locally; check each model's license. | not published |  | 2026-12-16 |
-| [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | not stated | 2026-12-16 |
 | [Krea](https://yanstd888.github.io/awesome-free-ai/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | not stated | 2026-12-16 |
 | [Leonardo.Ai](https://yanstd888.github.io/awesome-free-ai/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | not stated | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://yanstd888.github.io/awesome-free-ai/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | not stated | 2026-12-16 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | not stated | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | not published |  | 2026-12-16 |
 | [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-signup image generator built on Stable Diffusion variants. | not published | not stated | not yet |
+| [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | not stated | down |
 
 <a id="video"></a>
 

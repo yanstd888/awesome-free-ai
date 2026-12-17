@@ -28,7 +28,7 @@ AWESOME FREE AI                           2026-12-16
  15  Chat apps                                 $0.00
  20  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
- 12  Video generation                          $0.00
+ 13  Video generation                          $0.00
  11  Audio                                     $0.00
  10  Embeddings and RAG                        $0.00
   5  GPUs and notebooks                        $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-16
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-161  services, each with a source
+162  services, each with a source
 156  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://yanstd888.github.io/awesome-free-ai/) has all 161 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://yanstd888.github.io/awesome-free-ai/) has all 162 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -215,7 +215,7 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 
 ## Video generation
 
-Daily or monthly free video credits, one-time trials, and open models. 12 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/video/).
+Daily or monthly free video credits, one-time trials, and open models. 13 services. 12 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/video/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -231,6 +231,7 @@ Daily or monthly free video credits, one-time trials, and open models. 12 servic
 | [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | no card | 2026-12-16 |
 | [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | not stated | 2026-12-16 |
 | [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | not published |  | 2026-12-16 |
+| [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | 4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap | no signup | not yet |
 
 <a id="audio"></a>
 

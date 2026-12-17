@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 161 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-16.
+> Curated, machine-readable list of free AI services: 162 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-16.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -121,6 +121,7 @@
 - [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/): One-time 125 free credits that do not expire; no credit card required. Limits: 125 one-time credits. Verified 2026-12-16.
 - [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/): Free plan plus credit-based AI video generation. Limits: Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec. Verified 2026-12-16.
 - [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/): Open-weight video model; free to self-host on a capable GPU. Verified 2026-12-16.
+- [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/): Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. Limits: 4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap. Not verified yet.
 
 ## Free AI voice, speech and music tools
 

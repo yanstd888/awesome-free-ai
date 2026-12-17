@@ -28,7 +28,7 @@ AWESOME FREE AI                           2026-12-16
  15  Aplikasi chat                             $0.00
  20  Agent coding dan IDE                      $0.00
  14  Pembuatan gambar                          $0.00
- 12  Pembuatan video                           $0.00
+ 13  Pembuatan video                           $0.00
  11  Audio                                     $0.00
  10  Embeddings dan RAG                        $0.00
   5  GPU dan notebook                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-16
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-161  layanan, semuanya bersumber
+162  layanan, semuanya bersumber
 156  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 161 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 162 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -215,7 +215,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 1
 
 ## Pembuatan video
 
-Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 12 layanan. 12 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/video/).
+Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 13 layanan. 12 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/video/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -231,6 +231,7 @@ Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 
 | [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | tanpa kartu | 2026-12-16 |
 | [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | belum diketahui | 2026-12-16 |
 | [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | tidak dipublikasikan |  | 2026-12-16 |
+| [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | 4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap | tanpa daftar | belum |
 
 <a id="audio"></a>
 

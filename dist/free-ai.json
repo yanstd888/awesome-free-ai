@@ -757,7 +757,7 @@
       "id": "freepi",
       "name": "Freepi",
       "category": "llm-api",
-      "url": "https://freepi.ai",
+      "url": "https://freepi.ai/?ref=5rzftnzg",
       "signup_url": "https://freepi.ai/?ref=5rzftnzg",
       "summary": "Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published.",
       "free_type": "permanent",
@@ -792,7 +792,7 @@
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://freepi.ai/",
+          "url": "https://freepi.ai/?ref=5rzftnzg",
           "quote": "Free to start, no card.",
           "checked": "2026-12-16"
         },

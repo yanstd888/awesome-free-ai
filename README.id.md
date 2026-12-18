@@ -24,7 +24,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ```text
 AWESOME FREE AI                           2026-12-18
 ----------------------------------------------------
- 40  API LLM                                   $0.00
+ 41  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  21  Agent coding dan IDE                      $0.00
  14  Pembuatan gambar                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-18
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-166  layanan, semuanya bersumber
-162  diverifikasi manusia
+167  layanan, semuanya bersumber
+163  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 166 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 167 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -89,10 +89,11 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 40 layanan. 30 bawaan 9RouterX. 40 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 41 layanan. 30 bawaan 9RouterX. 41 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
+| [100milionseek](https://yanstd888.github.io/awesome-free-ai/s/100milionseek/) | OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. | 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output | tanpa kartu | format OpenAI | file impor | 2026-12-17 |
 | [AI21 Studio](https://yanstd888.github.io/awesome-free-ai/s/ai21/) | Kredit uji coba gratis untuk model dasar AI21, tanpa kartu kredit. | $10 credit, valid for 7 days | tanpa kartu |  | bawaan | 2026-12-16 |
 | [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/) | Paket gratis dengan jatah kredit harian untuk API, tugas agent, dan chat browser. | 15 RPM, 20K tokens/minute, 20K tokens/day | kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/) | Kuota token gratis per model Qwen untuk akun baru. | 1M tokens per model, valid 90 days | belum diketahui | format OpenAI | bawaan | 2026-12-16 |

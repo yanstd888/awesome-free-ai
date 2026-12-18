@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-100milionseek",
+      "url": "https://100milionseek.top/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "100milionseek",
+      "name": "100milionseek",
+      "note": "OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. Limits: 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output. Signup: https://100milionseek.t",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-anyapi",
       "url": "https://api.anyapi.ai/v1",
       "api": [],
@@ -82,18 +94,6 @@
       "prefix": "orcarouter",
       "name": "OrcaRouter",
       "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-plugsky",
-      "url": "https://api.plugsky.com/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "plugsky",
-      "name": "Plugsky",
-      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
       "type": "openai-compatible",
       "apiType": "chat"
     }

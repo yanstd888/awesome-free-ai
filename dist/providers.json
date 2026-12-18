@@ -4,6 +4,28 @@
   "note": "Free LLM API providers. ninerouterx_id is set when 9RouterX has the provider built in.",
   "providers": [
     {
+      "id": "100milionseek",
+      "name": "100milionseek",
+      "url": "https://100milionseek.top/?ref=eoz5q4zs",
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/100milionseek/",
+      "signup_url": "https://100milionseek.top/signup?ref=eoz5q4zs",
+      "base_url": "https://100milionseek.top/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Prompts and responses may be used to improve the service and build AI training datasets, shared with third parties after identifiers are removed; kept up to 90 days.",
+      "status": "active",
+      "last_verified": "2026-12-17"
+    },
+    {
       "id": "ai21",
       "name": "AI21 Studio",
       "url": "https://studio.ai21.com",

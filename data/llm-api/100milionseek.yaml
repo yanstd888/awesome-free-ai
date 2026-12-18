@@ -1,0 +1,54 @@
+id: 100milionseek
+name: 100milionseek
+category: llm-api
+url: https://100milionseek.top/?ref=eoz5q4zs
+signup_url: https://100milionseek.top/signup?ref=eoz5q4zs
+summary: OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up.
+free_type: trial
+limits: 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output
+access: [api]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://100milionseek.top/v1
+  keyless: false
+  models_endpoint_public: false
+affiliation: none
+tos: caution
+data_use: Prompts and responses may be used to improve the service and build AI training datasets, shared with third parties after identifiers are removed; kept up to 90 days.
+notes: Email sign-up plus Cloudflare Turnstile; one account per person; the 100M free allowance is one-time and does not refill. Referral signup gives the referrer bonus tokens; the invitee allowance is unchanged.
+watch:
+  url: https://100milionseek.top/docs
+  contains: ["100,000,000 tokens once"]
+status: active
+status_since: '2026-12-17'
+last_verified: '2026-12-17'
+added: '2026-12-17'
+evidence:
+- url: https://100milionseek.top/?ref=eoz5q4zs
+  quote: "Get 100M free tokens to start. No card."
+  checked: '2026-12-17'
+- url: https://100milionseek.top/docs
+  quote: "A free account gets 100,000,000 tokens once, at sign-up; they do not refill."
+  checked: '2026-12-17'
+- url: https://100milionseek.top/docs
+  quote: "Up to 5 requests per account can run at the same time."
+  checked: '2026-12-17'
+- url: https://100milionseek.top/docs
+  quote: "https://100milionseek.top/v1"
+  checked: '2026-12-17'
+- url: https://100milionseek.top/privacy
+  quote: "Abuse and security investigations, improving the service, and building datasets for training AI models."
+  checked: '2026-12-17'
+- url: https://100milionseek.top/privacy
+  quote: "Datasets may be shared with third parties, including companies outside your country, after keys, credentials and direct identifiers are removed."
+  checked: '2026-12-17'
+- url: https://100milionseek.top/signup?ref=eoz5q4zs
+  quote: "You were invited: signing up through this link gives your friend bonus tokens. Your own allowance is the same."
+  checked: '2026-12-17'
+- url: https://100milionseek.top/terms
+  quote: "Every account gets a one-time free allowance of 100,000,000 tokens."
+  checked: '2026-12-17'

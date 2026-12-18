@@ -24,7 +24,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ```text
 AWESOME FREE AI                           2026-12-18
 ----------------------------------------------------
- 40  LLM APIs                                  $0.00
+ 41  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  21  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-18
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-166  services, each with a source
-162  verified by a person
+167  services, each with a source
+163  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://yanstd888.github.io/awesome-free-ai/) has all 166 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://yanstd888.github.io/awesome-free-ai/) has all 167 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -89,10 +89,11 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 40 services. 30 built into 9RouterX. 40 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 41 services. 30 built into 9RouterX. 41 verified by a person. [Compare them on the website](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
+| [100milionseek](https://yanstd888.github.io/awesome-free-ai/s/100milionseek/) | OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. | 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output | no card | OpenAI format | import file | 2026-12-17 |
 | [AI21 Studio](https://yanstd888.github.io/awesome-free-ai/s/ai21/) | Free trial credit for AI21 foundation models, with no credit card required. | $10 credit, valid for 7 days | no card |  | built in | 2026-12-16 |
 | [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/) | Free tier with a daily credit allowance for the API, agent jobs and browser chat. | 15 RPM, 20K tokens/minute, 20K tokens/day | card | OpenAI format | built in | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/) | Free token quota per Qwen model for new accounts. | 1M tokens per model, valid 90 days | not stated | OpenAI format | built in | 2026-12-16 |

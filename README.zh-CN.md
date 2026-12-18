@@ -24,7 +24,7 @@
 ```text
 AWESOME FREE AI                           2026-12-18
 ----------------------------------------------------
- 40  LLM APIs                                  $0.00
+ 41  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  21  Coding agents and IDEs                    $0.00
  14  Image generation                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-18
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-166  项服务，均有来源
-162  已人工核验
+167  项服务，均有来源
+163  已人工核验
 合计                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-18
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 166 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 167 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -89,10 +89,11 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 40 项服务，30 项已内置于 9RouterX，40 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 41 项服务，30 项已内置于 9RouterX，41 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [100milionseek](https://yanstd888.github.io/awesome-free-ai/s/100milionseek/) | OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. | 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-17 |
 | [AI21 Studio](https://yanstd888.github.io/awesome-free-ai/s/ai21/) | AI21 基础模型提供免费试用额度，无需信用卡。 | $10 credit, valid for 7 days | 无需银行卡 |  | 已内置 | 2026-12-16 |
 | [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/) | 免费套餐每日提供额度，可用于 API、Agent 任务和浏览器对话。 | 15 RPM, 20K tokens/minute, 20K tokens/day | 需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/) | 新账户可获得每个 Qwen 模型的免费 token 配额。 | 1M tokens per model, valid 90 days | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |

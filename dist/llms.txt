@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 166 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-18.
+> Curated, machine-readable list of free AI services: 167 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-18.
 
 - Full data (JSON): https://yanstd888.github.io/awesome-free-ai/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -8,6 +8,7 @@
 
 ## Free LLM APIs
 
+- [100milionseek](https://yanstd888.github.io/awesome-free-ai/s/100milionseek/): OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. Limits: 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output. Base URL: https://100milionseek.top/v1. Verified 2026-12-17.
 - [AI21 Studio](https://yanstd888.github.io/awesome-free-ai/s/ai21/): Free trial credit for AI21 foundation models, with no credit card required. Limits: $10 credit, valid for 7 days. Verified 2026-12-16.
 - [Aion Labs](https://yanstd888.github.io/awesome-free-ai/s/aion-labs/): Free tier with a daily credit allowance for the API, agent jobs and browser chat. Limits: 15 RPM, 20K tokens/minute, 20K tokens/day. Card required. Base URL: https://api.aionlabs.ai/v1. Verified 2026-12-16.
 - [Alibaba Cloud Model Studio](https://yanstd888.github.io/awesome-free-ai/s/alibaba-model-studio/): Free token quota per Qwen model for new accounts. Limits: 1M tokens per model, valid 90 days. Base URL: https://WORKSPACE_ID.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1. Verified 2026-12-16.

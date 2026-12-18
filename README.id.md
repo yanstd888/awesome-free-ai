@@ -27,18 +27,18 @@ AWESOME FREE AI                           2026-12-18
  41  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  21  Agent coding dan IDE                      $0.00
- 14  Pembuatan gambar                          $0.00
+ 15  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
  11  Audio                                     $0.00
  10  Embeddings dan RAG                        $0.00
   5  GPU dan notebook                          $0.00
   6  Program kredit                            $0.00
  10  Jalankan model lokal                      $0.00
-  6  Agent dan otomasi                         $0.00
+  7  Agent dan otomasi                         $0.00
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-167  layanan, semuanya bersumber
+169  layanan, semuanya bersumber
 163  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 167 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 169 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -101,7 +101,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [API Airforce](https://yanstd888.github.io/awesome-free-ai/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [AxForge](https://yanstd888.github.io/awesome-free-ai/s/axforge/) | Jatah token gratis bulanan untuk model chat terbuka yang di-host di UE. | 3M free tokens every 30 days, shared across 10 models | kartu | format OpenAI | file impor | 2026-12-16 |
 | [Baseten](https://yanstd888.github.io/awesome-free-ai/s/baseten/) | Workspace baru mendapat kredit uji dan deployment; tidak ada paket gratis permanen. | tidak dipublikasikan | belum diketahui |  | bawaan | 2026-12-16 |
-| [BazaarLink](https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
+| [BazaarLink](https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models | tanpa kartu | format OpenAI | bawaan | 2026-12-18 |
 | [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/) | API inferensi dengan kredit uji coba gratis $5 dan batas laju berbasis token. | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/) | Jatah neuron gratis harian untuk model teks, gambar, dan suara di Workers AI. | 10,000 Neurons/day | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | API key uji coba untuk model Command, Embed, dan Rerank. | 1,000 API calls/month | belum diketahui | format sendiri | bawaan | 2026-12-16 |
@@ -122,7 +122,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [OpenCode Zen](https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/) | API model coding dengan paket gratis bergilir, hanya bisa dipakai lewat klien OpenCode. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/) | Varian gratis dari banyak model, ditandai akhiran :free. | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [OrcaRouter](https://yanstd888.github.io/awesome-free-ai/s/orcarouter/) | Router kompatibel OpenAI dengan model terbuka yang selalu gratis. | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
-| [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | Akses gratis anonim ke model terbuka yang di-host di UE, tanpa API key. | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | tanpa daftar | format OpenAI | bawaan | 2026-12-16 |
+| [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | Akses gratis anonim ke model terbuka yang di-host di UE, tanpa API key. | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | tanpa daftar | format OpenAI | bawaan | 2026-12-18 |
 | [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | tanpa kartu | format OpenAI | file impor | 2026-12-17 |
 | [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-17 |
@@ -196,7 +196,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 13 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 15 layanan. 13 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -213,6 +213,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 14 layanan. 1
 | [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | tanpa daftar | 2026-12-17 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | belum diketahui | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
+| [Images Upscale](https://yanstd888.github.io/awesome-free-ai/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | tanpa daftar | belum |
 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | down |
 
 <a id="video"></a>
@@ -328,7 +329,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 10 layanan. 10 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 6 layanan. 6 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 7 layanan. 6 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -338,6 +339,7 @@ Builder open-source untuk agent dan alur kerja AI. 6 layanan. 6 diverifikasi man
 | [Dify](https://yanstd888.github.io/awesome-free-ai/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Dify Open Source License | 2026-12-16 |
 | [Langflow](https://yanstd888.github.io/awesome-free-ai/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [n8n](https://yanstd888.github.io/awesome-free-ai/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
+| [Orkas](https://yanstd888.github.io/awesome-free-ai/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | belum |
 
 <a id="hosting"></a>
 

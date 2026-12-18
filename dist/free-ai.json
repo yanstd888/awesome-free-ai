@@ -6,20 +6,20 @@
   "updated": "2026-12-18",
   "bot_checked_at": "2026-12-18T06:33:26.292Z",
   "counts": {
-    "total": 167,
+    "total": 169,
     "verified": 163,
     "by_category": {
       "llm-api": 41,
       "chat": 18,
       "coding": 21,
-      "image": 14,
+      "image": 15,
       "video": 13,
       "audio": 11,
       "embeddings-rag": 10,
       "gpu-notebooks": 5,
       "credits": 6,
       "local": 10,
-      "agents": 6,
+      "agents": 7,
       "hosting": 6,
       "gateways": 6
     }
@@ -588,22 +588,22 @@
       "watch": {
         "url": "https://bazaarlink.ai/free",
         "contains": [
-          "Free LLM API Start with free models"
+          "No credit: 10 RPM and 60 weighted units/day."
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-18",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://bazaarlink.ai/free",
-          "quote": "Free LLM API Start with free models · Shared limits apply Try 6 enabled free models.",
-          "checked": "2026-12-16"
+          "quote": "Free LLM API  Start with free models · Shared limits apply",
+          "checked": "2026-12-18"
         },
         {
           "url": "https://bazaarlink.ai/free",
           "quote": "No credit: 10 RPM and 60 weighted units/day.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-18"
         },
         {
           "url": "https://bazaarlink.ai/docs",
@@ -1769,19 +1769,19 @@
       "watch": {
         "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
         "contains": [
-          "Anonymous : 2 requests per minute"
+          "2 requests per minute, per IP and per model"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-18",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities",
           "quote": "Anonymous: 2 requests per minute, per IP and per model.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-18"
         },
         {
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
@@ -4379,6 +4379,66 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/z-image/"
     },
     {
+      "id": "images-upscale",
+      "name": "Images Upscale",
+      "category": "image",
+      "url": "https://www.images-upscale.com/en/image-upscaler",
+      "summary": "Browser AI image upscaler and enhancer with 2 free daily credits and no account required.",
+      "summary_i18n": {
+        "zh-CN": "在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。"
+      },
+      "free_type": "permanent",
+      "limits": "2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file)",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "models": [
+        "Real-ESRGAN",
+        "SeedVR2",
+        "BiRefNet v2"
+      ],
+      "tags": [
+        "image-upscaler",
+        "photo-enhancer",
+        "unblur",
+        "transparent-png"
+      ],
+      "tos": "ok",
+      "affiliation": "none",
+      "watch": {
+        "url": "https://www.images-upscale.com/en/image-upscaler-pricing",
+        "contains": [
+          "Free"
+        ]
+      },
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-18",
+      "notes": "Preserves 32-bit RGBA PNG transparency during 2x/4x GPU super-resolution; also includes 100% free local browser image utilities (lossless 300/600 DPI header writer, compressor, splitter).",
+      "evidence": [
+        {
+          "url": "https://www.images-upscale.com/llms.txt",
+          "quote": "Every visitor receives 2 free credits per day directly in the browser with no account sign-up and zero watermarks.",
+          "note": "Official machine-readable specification and free-tier terms.",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://www.images-upscale.com/en/image-upscaler-pricing",
+          "quote": "2 free credits every day",
+          "note": "Official pricing page confirming daily renewing free browser credits without subscription.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/images-upscale/"
+    },
+    {
       "id": "gemini-image",
       "name": "Gemini image generation",
       "category": "image",
@@ -6516,6 +6576,42 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.578Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/n8n/"
+    },
+    {
+      "id": "orkas",
+      "name": "Orkas",
+      "category": "agents",
+      "url": "https://orkas.ai/?source=gh_yanstd_free",
+      "summary": "MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider.",
+      "free_type": "open-source",
+      "access": [
+        "app"
+      ],
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/Orkas-AI/Orkas"
+      },
+      "tos": "caution",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://github.com/Orkas-AI/Orkas",
+          "note": "MIT-licensed desktop source and releases.",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://orkas.ai/",
+          "note": "Official documentation for project-based agent coordination and supported model setup.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "notes": "The open-source desktop edition is free. Model access and usage charges depend on the configured provider.",
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/orkas/"
     },
     {
       "id": "cloudflare-workers",

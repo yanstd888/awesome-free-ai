@@ -27,18 +27,18 @@ AWESOME FREE AI                           2026-12-18
  41  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  21  Coding agents and IDEs                    $0.00
- 14  Image generation                          $0.00
+ 15  Image generation                          $0.00
  13  Video generation                          $0.00
  11  Audio                                     $0.00
  10  Embeddings and RAG                        $0.00
   5  GPUs and notebooks                        $0.00
   6  Credit programs                           $0.00
  10  Run models locally                        $0.00
-  6  Agents and automation                     $0.00
+  7  Agents and automation                     $0.00
   6  Host AI apps                              $0.00
   6  Gateways and routers                      $0.00
 ----------------------------------------------------
-167  项服务，均有来源
+169  项服务，均有来源
 163  已人工核验
 合计                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-18
 
 ## 在网站上搜索
 
-[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 167 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://yanstd888.github.io/awesome-free-ai/)把全部 169 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -101,7 +101,7 @@ npm install -g 9routerx && 9routerx
 | [API Airforce](https://yanstd888.github.io/awesome-free-ai/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [AxForge](https://yanstd888.github.io/awesome-free-ai/s/axforge/) | 每月免费 token 额度，适用于托管在欧盟的开源对话模型。 | 3M free tokens every 30 days, shared across 10 models | 需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [Baseten](https://yanstd888.github.io/awesome-free-ai/s/baseten/) | 新工作区可获得测试和部署额度；没有永久免费套餐。 | 未公布 | 未说明 |  | 已内置 | 2026-12-16 |
-| [BazaarLink](https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [BazaarLink](https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-18 |
 | [Cerebras Inference](https://yanstd888.github.io/awesome-free-ai/s/cerebras/) | 推理 API，提供 5 美元试用额度，并按 token 限速。 | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Cloudflare Workers AI](https://yanstd888.github.io/awesome-free-ai/s/cloudflare-workers-ai/) | Workers AI 每天提供免费 neuron 额度，用于文本、图像和语音模型。 | 10,000 Neurons/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | Command、Embed 和 Rerank 模型提供试用 API 密钥。 | 1,000 API calls/month | 未说明 | 自有格式 | 已内置 | 2026-12-16 |
@@ -122,7 +122,7 @@ npm install -g 9routerx && 9routerx
 | [OpenCode Zen](https://yanstd888.github.io/awesome-free-ai/s/opencode-zen/) | 编程模型 API，提供轮换的免费套餐，仅能通过 OpenCode 客户端使用。 | 未公布 | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [OpenRouter (:free models)](https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/) | 许多模型的免费版本，以 :free 后缀标识。 | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [OrcaRouter](https://yanstd888.github.io/awesome-free-ai/s/orcarouter/) | 兼容 OpenAI 的路由器，提供永久免费的开源权重模型。 | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
-| [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | 匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。 | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | 无需注册 | OpenAI 格式 | 已内置 | 2026-12-16 |
+| [OVHcloud AI Endpoints](https://yanstd888.github.io/awesome-free-ai/s/ovhcloud-ai-endpoints/) | 匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。 | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | 无需注册 | OpenAI 格式 | 已内置 | 2026-12-18 |
 | [Plugsky](https://yanstd888.github.io/awesome-free-ai/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-17 |
 | [Pollinations (text)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | 免费套餐 API 访问开源模型，有每日速度限制。 | 60 RPM, 12,000 RPD per model (Free Tier) | 无需银行卡 | OpenAI 格式 | 已内置 | 2026-12-17 |
@@ -196,7 +196,7 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 14 项服务，13 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 15 项服务，13 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -213,6 +213,7 @@ npm install -g 9routerx && 9routerx
 | [Perchance AI image generator](https://yanstd888.github.io/awesome-free-ai/s/perchance/) | No-login AI image generator with no daily credit limits. | Unlimited images; no daily credit limits or restrictions | 无需注册 | 2026-12-17 |
 | [Pollinations (image)](https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | 未说明 | 2026-12-16 |
 | [Z-Image](https://yanstd888.github.io/awesome-free-ai/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
+| [Images Upscale](https://yanstd888.github.io/awesome-free-ai/s/images-upscale/) | 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。 | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | 无需注册 | 尚未 |
 | [Gemini image generation](https://yanstd888.github.io/awesome-free-ai/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
 
 <a id="video"></a>
@@ -328,7 +329,7 @@ npm install -g 9routerx && 9routerx
 
 ## 智能体与自动化
 
-用于构建智能体和 AI 工作流的开源工具。 6 项服务，6 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/agents/).
+用于构建智能体和 AI 工作流的开源工具。 7 项服务，6 项已人工核验。 [在网站上比较](https://yanstd888.github.io/awesome-free-ai/c/agents/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
@@ -338,6 +339,7 @@ npm install -g 9routerx && 9routerx
 | [Dify](https://yanstd888.github.io/awesome-free-ai/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Dify Open Source License | 2026-12-16 |
 | [Langflow](https://yanstd888.github.io/awesome-free-ai/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [n8n](https://yanstd888.github.io/awesome-free-ai/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
+| [Orkas](https://yanstd888.github.io/awesome-free-ai/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 尚未 |
 
 <a id="hosting"></a>
 

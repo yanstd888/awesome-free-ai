@@ -21,15 +21,15 @@ api:
 ninerouterx_id: ovh
 watch:
   url: "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities"
-  contains: ["Anonymous : 2 requests per minute"]
+  contains: ["2 requests per minute, per IP and per model"]
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-18'
 added: '2026-12-16'
 evidence:
 - url: https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities
   quote: 'Anonymous: 2 requests per minute, per IP and per model.'
-  checked: '2026-12-16'
+  checked: '2026-12-18'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

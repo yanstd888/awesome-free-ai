@@ -201,7 +201,7 @@
       "tos": "caution",
       "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-18"
     },
     {
       "id": "cerebras",
@@ -666,7 +666,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-18"
     },
     {
       "id": "plugsky",

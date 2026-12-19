@@ -20,19 +20,19 @@ api:
   keyless: false
 ninerouterx_id: sambanova
 watch:
-  url: "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits"
+  url: "https://docs.sambanova.ai/docs/en/models/rate-limits"
   contains: ["Free Tier"]
 tos: ok
 affiliation: none
 notes: Free Tier applies when no payment method is linked; limits are per model. SambaCloud models are preview-only.
 status: active
-last_verified: '2026-12-17'
+last_verified: '2026-12-19'
 added: '2026-12-16'
 evidence:
-- url: https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits
+- url: https://docs.sambanova.ai/docs/en/models/rate-limits
   quote: Applied when there is no payment method linked with your account
-  checked: '2026-12-17'
-- url: https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits
+  checked: '2026-12-19'
+- url: https://docs.sambanova.ai/docs/en/models/rate-limits
   quote: "All SambaCloud models are Preview models: they are intended for evaluation purposes and developer experimentation only, and should not be used in production environments."
   note: Free Tier table lists 60 RPM and 12000 RPD for gpt-oss-120b and gemma-4-31B-it; Developer Tier table lists 20 RPM, 20 RPD and 200000 TPD.
-  checked: '2026-12-17'
+  checked: '2026-12-19'

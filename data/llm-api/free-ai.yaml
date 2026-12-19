@@ -10,25 +10,25 @@ free_type: permanent
 limits: "Free: 30K tokens/day; monthly request cap depends on plan"
 requires:
   account: true
-  credit_card: null
+  credit_card: false
   phone: null
 api:
   openai_compatible: true
   base_url: https://api.free.ai/v1
   keyless: false
 watch:
-  url: "https://free.ai/pricing/"
-  contains: ["30,000 free tokens per day"]
+  url: "https://free.ai/"
+  contains: ["30,000 tokens/day"]
 tos: ok
 affiliation: none
 status: active
 status_since: '2026-12-16'
-last_verified: '2026-12-17'
+last_verified: '2026-12-19'
 added: '2026-12-16'
 evidence:
-- url: https://free.ai/pricing/
-  quote: "Confirmed accounts get 30,000 free tokens per day that reset every 24 hours."
-  checked: '2026-12-17'
+- url: https://free.ai/
+  quote: "30,000 tokens/day, free forever"
+  checked: '2026-12-19'
 - url: https://free.ai/api/
   quote: Covered by your free daily token pool.
   checked: '2026-12-16'

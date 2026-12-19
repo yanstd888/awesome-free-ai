@@ -4,21 +4,24 @@ category: gpu-notebooks
 url: https://modal.com
 summary: Monthly free credits for serverless GPU compute.
 free_type: credits
-limits: $30/month free credits; 1 TiB/month free network egress
+limits: $30/month included compute on Starter; volumes up to 1 TiB free
 access:
 - web
 requires:
   account: true
 watch:
   url: "https://modal.com/pricing"
-  contains: ["$30 / month free credits"]
+  contains: ["$30 of compute", "1 TiB free"]
 tos: ok
 affiliation: none
 status: active
 status_since: '2026-12-16'
-last_verified: '2026-12-16'
+last_verified: '2026-12-19'
 added: '2026-12-16'
 evidence:
 - url: https://modal.com/pricing
-  quote: $30 / month free credits
-  checked: '2026-12-16'
+  quote: Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.
+  checked: '2026-12-19'
+- url: https://modal.com/pricing
+  quote: Volumes include up to 1 TiB free.
+  checked: '2026-12-19'

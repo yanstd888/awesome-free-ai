@@ -437,13 +437,13 @@
       "limits": "Free: 30K tokens/day; monthly request cap depends on plan",
       "requires": {
         "account": true,
-        "credit_card": null,
+        "credit_card": false,
         "phone": null
       },
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "freeinference",
@@ -1172,7 +1172,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "scaleway-generative-apis",

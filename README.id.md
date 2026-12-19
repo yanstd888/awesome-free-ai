@@ -26,7 +26,7 @@ AWESOME FREE AI                           2026-12-19
 ----------------------------------------------------
  63  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
- 21  Agent coding dan IDE                      $0.00
+ 22  Agent coding dan IDE                      $0.00
  17  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
  16  Audio                                     $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2026-12-19
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-209  layanan, semuanya bersumber
+210  layanan, semuanya bersumber
 203  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 209 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://yanstd888.github.io/awesome-free-ai/) memuat semua 210 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://yanstd888.github.io/awesome-free-ai/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -112,7 +112,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Cohere](https://yanstd888.github.io/awesome-free-ai/s/cohere/) | API key uji coba untuk model Command, Embed, dan Rerank. | 1,000 API calls/month | belum diketahui | format sendiri | bawaan | 2026-12-16 |
 | [Dahl Inference](https://yanstd888.github.io/awesome-free-ai/s/dahl-inference/) | 100 juta token pertama gratis tanpa kartu; setelah itu berbayar. | 100M tokens one-time; no card | tanpa kartu | format OpenAI | file impor | 2026-12-18 |
 | [Fireworks AI](https://yanstd888.github.io/awesome-free-ai/s/fireworks-ai/) | Akun baru dapat kredit awal $1 sekali; butuh metode pembayaran setelah habis. | $1 one-time starter credit | belum diketahui |  |  | 2026-12-18 |
-| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | API kompatibel OpenAI dengan kumpulan token gratis harian untuk model yang di-host sendiri. | Free: 30K tokens/day; monthly request cap depends on plan | belum diketahui | format OpenAI | file impor | 2026-12-17 |
+| [Free.ai](https://yanstd888.github.io/awesome-free-ai/s/free-ai/) | API kompatibel OpenAI dengan kumpulan token gratis harian untuk model yang di-host sendiri. | Free: 30K tokens/day; monthly request cap depends on plan | tanpa kartu | format OpenAI | file impor | 2026-12-19 |
 | [FreeInference](https://yanstd888.github.io/awesome-free-ai/s/freeinference/) | API kompatibel OpenAI/Anthropic gratis untuk riset dan edukasi, tanpa kartu. | Not published; generous quota for research and prototyping | tanpa kartu | format OpenAI | file impor | 2026-12-18 |
 | [Freepi](https://yanstd888.github.io/awesome-free-ai/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Gonka Broker](https://yanstd888.github.io/awesome-free-ai/s/gonka-broker/) | Paket gratis bulanan minimal 1 juta token untuk berbagai model terbuka, diperbarui tiap bulan kalender. | At least 1M tokens/month, renewed monthly | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
@@ -145,7 +145,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Regolo.ai](https://yanstd888.github.io/awesome-free-ai/s/regolo-ai/) | Trial gratis 30 hari: 1 juta token/hari, semua model core, tanpa kartu kredit. | 30 days; 1M tokens/day; stricter rate limits; no card | tanpa kartu |  |  | 2026-12-18 |
 | [Requesty](https://yanstd888.github.io/awesome-free-ai/s/requesty/) | Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi. | Not published; daily request limit per organization; no token charges | belum diketahui | format OpenAI | file impor | 2026-12-18 |
 | [Routeway](https://yanstd888.github.io/awesome-free-ai/s/routeway/) | Model ':free' gratis $0, dengan batas 20 permintaan/menit dan 200/hari. | 20 requests/minute and 200 requests/day on ':free' models | belum diketahui | format OpenAI | file impor | 2026-12-18 |
-| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-17 |
+| [SambaNova Cloud](https://yanstd888.github.io/awesome-free-ai/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-19 |
 | [Scaleway Generative APIs](https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/) | Jatah token gratis untuk model terbuka ter-host di Eropa. | 1,000,000 tokens for new customers | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SenseNova](https://yanstd888.github.io/awesome-free-ai/s/sensenova/) | Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | belum diketahui |  |  | 2026-12-18 |
 | [SiliconFlow](https://yanstd888.github.io/awesome-free-ai/s/siliconflow/) | Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
@@ -188,7 +188,7 @@ Asisten AI gratis di browser atau ponsel. 18 layanan. 17 diverifikasi manusia. [
 
 ## Agent coding dan IDE
 
-Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendiri. 21 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/coding/).
+Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendiri. 22 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://yanstd888.github.io/awesome-free-ai/c/coding/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -212,6 +212,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 | [v0 by Vercel](https://yanstd888.github.io/awesome-free-ai/s/v0/) | AI UI and app generator with a free plan capped at 7 messages a day. | 7 messages/day on the Free plan | belum diketahui | 2026-12-16 |
 | [Warp](https://yanstd888.github.io/awesome-free-ai/s/warp/) | Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Windsurf Free](https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/) | Free plan with a light quota to code with agents and unlimited Tab completions. | Light quota to code with agents; limited model availability; unlimited inline edits and Tab | belum diketahui | 2026-12-16 |
+| [A7s Builder](https://yanstd888.github.io/awesome-free-ai/s/a7s-builder/) | MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys. | tidak dipublikasikan |  | belum |
 | [Mel](https://yanstd888.github.io/awesome-free-ai/s/mel/) | Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. | 1 parallel agent, 3 images per message, 30-day cross-session memory | tanpa kartu | belum |
 
 <a id="image"></a>
@@ -260,7 +261,7 @@ Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 
 | [Runway](https://yanstd888.github.io/awesome-free-ai/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | tanpa kartu | 2026-12-16 |
 | [Vidu](https://yanstd888.github.io/awesome-free-ai/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | belum diketahui | 2026-12-16 |
 | [Wan 2.2](https://yanstd888.github.io/awesome-free-ai/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | tidak dipublikasikan |  | 2026-12-16 |
-| [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | 4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap | tanpa daftar | belum |
+| [Marly Studio](https://yanstd888.github.io/awesome-free-ai/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap | tanpa daftar | belum |
 
 <a id="audio"></a>
 
@@ -320,7 +321,7 @@ Waktu GPU gratis untuk menjalankan kode sendiri. 5 layanan. 5 diverifikasi manus
 | [Hugging Face ZeroGPU Spaces](https://yanstd888.github.io/awesome-free-ai/s/hf-zerogpu/) | Short GPU bursts for inference demos in Spaces. | Free account: 5 minutes daily GPU quota; up to 2 ZeroGPU Spaces | tanpa kartu | 2026-12-16 |
 | [Kaggle Notebooks](https://yanstd888.github.io/awesome-free-ai/s/kaggle-notebooks/) | Kuota GPU gratis mingguan untuk notebook; akun Kaggle diperlukan. | 30 GPU hours/week (quota resets weekly); 12 hours per session | belum diketahui | 2026-12-16 |
 | [Lightning AI Studio](https://yanstd888.github.io/awesome-free-ai/s/lightning-ai/) | Free Studio with 4-hour restarts; GPUs are pay-as-you-go. | 1 free Studio with 4-hour restarts; 50GB storage; GPUs pay-as-you-go | tanpa kartu | 2026-12-16 |
-| [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month free credits; 1 TiB/month free network egress | belum diketahui | 2026-12-16 |
+| [Modal](https://yanstd888.github.io/awesome-free-ai/s/modal/) | Monthly free credits for serverless GPU compute. | $30/month included compute on Starter; volumes up to 1 TiB free | belum diketahui | 2026-12-19 |
 
 <a id="credits"></a>
 

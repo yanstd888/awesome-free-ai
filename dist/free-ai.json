@@ -6,12 +6,12 @@
   "updated": "2026-12-19",
   "bot_checked_at": "2026-12-19T06:12:23.310Z",
   "counts": {
-    "total": 209,
+    "total": 210,
     "verified": 203,
     "by_category": {
       "llm-api": 63,
       "chat": 18,
-      "coding": 21,
+      "coding": 22,
       "image": 17,
       "video": 13,
       "audio": 16,
@@ -1121,7 +1121,7 @@
       "limits": "Free: 30K tokens/day; monthly request cap depends on plan",
       "requires": {
         "account": true,
-        "credit_card": null,
+        "credit_card": false,
         "phone": null
       },
       "api": {
@@ -1130,22 +1130,22 @@
         "keyless": false
       },
       "watch": {
-        "url": "https://free.ai/pricing/",
+        "url": "https://free.ai/",
         "contains": [
-          "30,000 free tokens per day"
+          "30,000 tokens/day"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://free.ai/pricing/",
-          "quote": "Confirmed accounts get 30,000 free tokens per day that reset every 24 hours.",
-          "checked": "2026-12-17"
+          "url": "https://free.ai/",
+          "quote": "30,000 tokens/day, free forever",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://free.ai/api/",
@@ -2874,7 +2874,7 @@
       },
       "ninerouterx_id": "sambanova",
       "watch": {
-        "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+        "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
         "contains": [
           "Free Tier"
         ]
@@ -2883,19 +2883,19 @@
       "affiliation": "none",
       "notes": "Free Tier applies when no payment method is linked; limits are per model. SambaCloud models are preview-only.",
       "status": "active",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "quote": "Applied when there is no payment method linked with your account",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         },
         {
-          "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "quote": "All SambaCloud models are Preview models: they are intended for evaluation purposes and developer experimentation only, and should not be used in production environments.",
           "note": "Free Tier table lists 60 RPM and 12000 RPD for gpt-oss-120b and gemma-4-31B-it; Developer Tier table lists 20 RPM, 20 RPD and 200000 TPD.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         }
       ],
       "display_status": "active",
@@ -4931,6 +4931,56 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/windsurf-free/"
     },
     {
+      "id": "a7s-builder",
+      "name": "A7s Builder",
+      "category": "coding",
+      "url": "https://builder.a7s.ai/",
+      "summary": "MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys.",
+      "summary_i18n": {
+        "zh-CN": "MIT 开源全栈 AI 应用生成器与 Cloudflare Workers SaaS 脚手架，搭配自有编程智能体与模型密钥免费使用。"
+      },
+      "free_type": "open-source",
+      "limits": null,
+      "access": [
+        "cli",
+        "self-host"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/A7s-AI/a7s-builder"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://github.com/A7s-AI/a7s-builder/blob/main/LICENSE",
+          "quote": "MIT License",
+          "note": "MIT open-source license allowing free commercial and non-commercial use.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://builder.a7s.ai/start.md",
+          "quote": "Self-Contained Encyclopedic Agent Build & Launch Guide",
+          "note": "Official agent build guide for local preview and Cloudflare Workers deployment.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://builder.a7s.ai/",
+          "quote": "A7s Builder · From a wish to a working AI product",
+          "note": "Official A7s Builder overview and login-free interactive product demos.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "notes": "Source code and local preview are free under the MIT license. Third-party Cloudflare hosting, AI model API, and payment processor fees apply separately based on the providers you choose.",
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/a7s-builder/"
+    },
+    {
       "id": "mel",
       "name": "Mel",
       "category": "coding",
@@ -6029,7 +6079,7 @@
       "signup_url": "https://marly.studio/",
       "summary": "Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links.",
       "free_type": "permanent",
-      "limits": "4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap",
+      "limits": "Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap",
       "access": [
         "web"
       ],
@@ -6044,29 +6094,28 @@
       "watch": {
         "url": "https://marly.studio/pricing",
         "contains": [
-          "4 hours",
-          "a week",
-          "10 jobs a week"
+          "1 hour a week",
+          "3 hours a week"
         ]
       },
       "status": "unverified",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://marly.studio/pricing",
-          "quote": "free (guest) $0 no signup · shared weekly network limit 4 hours a week 10 jobs a week · 3 at a time watermarked",
-          "checked": "2026-12-16"
+          "quote": "Free needs no signup: 1 hour a week, with a small watermark on exports. google unlocks 3× the hours",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://marly.studio/pricing",
-          "quote": "free $0 with Google sign-in 4 hours a week 40 jobs a week · 5 at a time watermarked",
-          "checked": "2026-12-16"
+          "quote": "start with 1h/wk and no account, unlock 3h/wk with google",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://marly.studio/pricing",
-          "quote": "Guest jobs share a weekly cap per network; when it is exhausted, Home shows Uploads and Find clips disabled until the guest signs in or tries a different connection.",
-          "checked": "2026-12-16"
+          "quote": "uploads share a weekly network cap",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://marly.studio/legal",
@@ -7177,7 +7226,7 @@
       "url": "https://modal.com",
       "summary": "Monthly free credits for serverless GPU compute.",
       "free_type": "credits",
-      "limits": "$30/month free credits; 1 TiB/month free network egress",
+      "limits": "$30/month included compute on Starter; volumes up to 1 TiB free",
       "access": [
         "web"
       ],
@@ -7187,20 +7236,26 @@
       "watch": {
         "url": "https://modal.com/pricing",
         "contains": [
-          "$30 / month free credits"
+          "$30 of compute",
+          "1 TiB free"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://modal.com/pricing",
-          "quote": "$30 / month free credits",
-          "checked": "2026-12-16"
+          "quote": "Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://modal.com/pricing",
+          "quote": "Volumes include up to 1 TiB free.",
+          "checked": "2026-12-19"
         }
       ],
       "display_status": "active",

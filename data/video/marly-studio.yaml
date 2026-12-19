@@ -5,7 +5,7 @@ url: https://marly.studio
 signup_url: https://marly.studio/
 summary: Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links.
 free_type: permanent
-limits: 4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap
+limits: Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap
 access: [web]
 requires:
   account: false
@@ -16,20 +16,20 @@ data_use: Third-party AI inference providers receive transcript text, video titl
 affiliation: none
 watch:
   url: https://marly.studio/pricing
-  contains: ["4 hours", "a week", "10 jobs a week"]
+  contains: ["1 hour a week", "3 hours a week"]
 status: unverified
-last_verified: '2026-12-16'
+last_verified: '2026-12-19'
 added: '2026-12-16'
 evidence:
   - url: https://marly.studio/pricing
-    quote: "free (guest) $0 no signup · shared weekly network limit 4 hours a week 10 jobs a week · 3 at a time watermarked"
-    checked: '2026-12-16'
+    quote: "Free needs no signup: 1 hour a week, with a small watermark on exports. google unlocks 3× the hours"
+    checked: '2026-12-19'
   - url: https://marly.studio/pricing
-    quote: "free $0 with Google sign-in 4 hours a week 40 jobs a week · 5 at a time watermarked"
-    checked: '2026-12-16'
+    quote: "start with 1h/wk and no account, unlock 3h/wk with google"
+    checked: '2026-12-19'
   - url: https://marly.studio/pricing
-    quote: "Guest jobs share a weekly cap per network; when it is exhausted, Home shows Uploads and Find clips disabled until the guest signs in or tries a different connection."
-    checked: '2026-12-16'
+    quote: "uploads share a weekly network cap"
+    checked: '2026-12-19'
   - url: https://marly.studio/legal
     quote: "This site uses YouTube API Services. By using marly.studio, you agree to be bound by the YouTube Terms of Service."
     checked: '2026-12-16'

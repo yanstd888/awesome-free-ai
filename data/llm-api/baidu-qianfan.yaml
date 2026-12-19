@@ -1,0 +1,27 @@
+id: "baidu-qianfan"
+name: "Baidu Qianfan"
+category: "llm-api"
+url: "https://cloud.baidu.com/product/wenxinworkshop"
+summary: "Baidu's model platform with a new-user quota of 1M free tokens valid for three months."
+free_type: trial
+limits: "New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Quota applies to new users for 3 months; console is Chinese-language."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg"
+  quote: "| 1 | ERNIE-4.5-Turbo-128K | 100万 | 3个月 |"
+  checked: '2026-12-19'

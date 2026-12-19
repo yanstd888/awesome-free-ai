@@ -1,0 +1,27 @@
+id: "hpc-ai"
+name: "HPC-AI"
+category: "gpu-notebooks"
+url: "https://www.hpc-ai.com/"
+summary: "GPU cloud and model API with $5 in free credits for new accounts, no card required."
+free_type: credits
+limits: "$5 free credits for new accounts; GPU and API pricing separate"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Credit expiry is not stated on the page."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.hpc-ai.com/fine-tuning"
+  quote: "New accounts automatically receive free credits ($5.00) to get started"
+  checked: '2026-12-19'

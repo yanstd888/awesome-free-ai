@@ -1,0 +1,33 @@
+id: "inferbase"
+name: "Inferbase"
+category: "llm-api"
+url: "https://inferbase.ai/"
+summary: "LLM inference API with a $0 plan, monthly request cap and a daily free-model allowance."
+free_type: trial
+limits: "Free: 5,000 requests/month, daily allowance on free models; free models 10-day trial, one top-up keeps allowance"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "One credit top-up keeps the free-model daily allowance after the 10-day trial."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://inferbase.ai/pricing"
+  quote: "Up to 5,000 requests a month, with a daily allowance on free models"
+  checked: '2026-12-19'
+- url: "https://inferbase.ai/pricing"
+  quote: "Free models for a 10-day trial; one credit top-up keeps the daily allowance"
+  checked: '2026-12-19'
+- url: "https://inferbase.ai/pricing"
+  quote: "no card required"
+  checked: '2026-12-19'

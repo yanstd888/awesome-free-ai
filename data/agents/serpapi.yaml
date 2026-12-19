@@ -1,0 +1,29 @@
+id: "serpapi"
+name: "SerpApi"
+category: "agents"
+url: "https://serpapi.com/"
+summary: "Search engine results API with a free plan of 250 searches per month."
+free_type: permanent
+limits: "Free: 250 searches/month, 50 searches/hour throughput"
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Search API, not a model API."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://serpapi.com/pricing"
+  quote: "250 searches per month"
+  checked: '2026-12-19'
+- url: "https://serpapi.com/pricing"
+  quote: "50 throughput per hour"
+  checked: '2026-12-19'

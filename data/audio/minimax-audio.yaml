@@ -1,0 +1,35 @@
+id: "minimax-audio"
+name: "MiniMax Audio"
+category: "audio"
+url: "https://www.minimax.io/audio"
+summary: "AI audio and music studio with a free monthly gift of 10k credits and three voice slots."
+free_type: permanent
+limits: "Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs"
+access:
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Commercial use applies to songs created during the free period."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.minimax.io/audio/subscribe"
+  quote: "10k Credits"
+  checked: '2026-12-19'
+- url: "https://www.minimax.io/audio/subscribe"
+  quote: "Monthly Gift~12 mins of HD model~33 Songs generated"
+  checked: '2026-12-19'
+- url: "https://www.minimax.io/audio/subscribe"
+  quote: "3 Voice Slots"
+  checked: '2026-12-19'
+- url: "https://www.minimax.io/audio/subscribe"
+  quote: "Commercial Use for songs created during free period"
+  checked: '2026-12-19'

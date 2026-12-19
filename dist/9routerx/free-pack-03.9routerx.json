@@ -2,6 +2,66 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-llmtr",
+      "url": "https://llmtr.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "llmtr",
+      "name": "LLMTR",
+      "note": "Turkish LLM gateway with a free model catalog; exact rate limits are not published. Limits: Not published; free models listed in the catalog. Signup: https://llmtr.com/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-meganova",
+      "url": "https://api.meganova.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "meganova",
+      "name": "MegaNova",
+      "note": "Free Tier 1 access to smaller hosted models without a credit card. Limits: Tier 1 free; models under 100B; free daily quota, amount not published. Signup: https://meganova.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-merkium",
+      "url": "https://chat.merkium.nl/api/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "merkium",
+      "name": "Merkium",
+      "note": "Charon and Neptune are free; no credit card or billing step required. Limits: 30 requests/minute per API key; Charon and Neptune are free. Signup: https://www.merkium.nl/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-novai",
+      "url": "https://aiapi-pro.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "novai",
+      "name": "NovAI",
+      "note": "Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute. Limits: 10 free-model calls/day; 5 requests/minute; no card, deposit or phone. Signup: https://aiap",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-orcarouter",
+      "url": "https://api.orcarouter.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "orcarouter",
+      "name": "OrcaRouter",
+      "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-plugsky",
       "url": "https://api.plugsky.com/v1",
       "api": [],
@@ -34,30 +94,6 @@
       "prefix": "routeway",
       "name": "Routeway",
       "note": "Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Signup: https://routeway.ai/",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-supertoken",
-      "url": "https://std.ai.id/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "supertoken",
-      "name": "SuperToken",
-      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 250,000,000 tokens/day shared across all free-tier users. Signup: https://std.ai.id",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-vaaya",
-      "url": "https://vaaya.ai/api/llm/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "vaaya",
-      "name": "Vaaya",
-      "note": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Signup: https://vaaya.ai/free-llm-api/key",
       "type": "openai-compatible",
       "apiType": "chat"
     }

@@ -1,0 +1,36 @@
+id: puter
+name: Puter
+category: llm-api
+url: https://puter.com
+summary: Developer access to Puter's AI API where each user's account covers usage.
+summary_i18n:
+  id: Akses API AI Puter untuk developer; pemakaian ditanggung allowance akun tiap pengguna.
+free_type: permanent
+limits: Free monthly allowance, amount not published; 30 AI req/10s per visitor, 600 total
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: The developer pays nothing because each user covers their own AI usage. The allowance amount is shown only in the dashboard.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.puter.com/rate-limits-and-quotas/
+  quote: Every account gets a free monthly allowance
+  checked: '2026-12-19'
+- url: https://docs.puter.com/rate-limits-and-quotas/
+  quote: A free account's worker can make 30 AI requests per 10 seconds for each visitor and 600 for all of its visitors together
+  checked: '2026-12-19'
+- url: https://docs.puter.com/rate-limits/
+  quote: you as the developer pay nothing since each user of your app [covers their own Cloud and AI usage](https://docs.puter.com/user-pays-model/)
+  checked: '2026-12-19'

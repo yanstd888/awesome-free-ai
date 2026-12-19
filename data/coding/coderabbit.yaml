@@ -1,0 +1,30 @@
+id: "coderabbit"
+name: "CodeRabbit"
+category: "coding"
+url: "https://www.coderabbit.ai/"
+summary: "AI code review tool with a 14-day Advanced trial and no credit card required."
+free_type: trial
+limits: "14-day Advanced trial, then paid per review; no card required for trial"
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Trial is for Advanced; paid per review after."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.coderabbit.ai/pricing"
+  quote: "Try Advanced free for 14 days, then pay per review."
+  checked: '2026-12-19'
+- url: "https://www.coderabbit.ai/pricing"
+  quote: "No credit card"
+  checked: '2026-12-19'

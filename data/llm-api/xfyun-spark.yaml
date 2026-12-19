@@ -1,0 +1,39 @@
+id: xfyun-spark
+name: iFlytek Spark
+category: llm-api
+url: https://www.xfyun.cn
+summary: Free quota for iFlytek Spark's OpenAI-compatible HTTP API, with Spark Lite free.
+summary_i18n:
+  id: Kuota gratis untuk API HTTP OpenAI-compatible iFlytek Spark.
+free_type: permanent
+limits: Spark Lite free; free quota for other models must be claimed; amount not published
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://spark-api-open.xf-yun.com/v1/
+  keyless: false
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Base URL is from the official HTTP docs. No free quota amount or rate limit is published there.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html
+  quote: 具有更高的响应速度,支持 **免费使用**
+  checked: '2026-12-19'
+- url: https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html
+  quote: 领取免费额度
+  checked: '2026-12-19'
+- url: https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html
+  quote: base_url 需要配置为:https://spark-api-open.xf-yun.com/v1/
+  checked: '2026-12-19'

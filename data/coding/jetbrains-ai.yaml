@@ -1,0 +1,32 @@
+id: "jetbrains-ai"
+name: "JetBrains AI"
+category: "coding"
+url: "https://www.jetbrains.com/ai/"
+summary: "AI assistant in JetBrains IDEs with no completion cap and three free credits a month."
+free_type: permanent
+limits: "Free: unlimited AI completion, 3 AI credits/month; commercial IDE editions only"
+access:
+- ide
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Not available in community IDE editions."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.jetbrains.com/store/ai/"
+  quote: "Unlimited AI completion in JetBrains IDEs"
+  checked: '2026-12-19'
+- url: "https://www.jetbrains.com/store/ai/"
+  quote: "3 monthly AI credits"
+  checked: '2026-12-19'
+- url: "https://www.jetbrains.com/store/ai/"
+  quote: "Only available for commercial IDE versions"
+  checked: '2026-12-19'

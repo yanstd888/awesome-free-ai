@@ -1,0 +1,30 @@
+id: "vlm-run"
+name: "VLM Run"
+category: "llm-api"
+url: "https://vlm.run/"
+summary: "Vision-language API with a $0 Starter plan, $10 signup balance and a 10 request/min cap."
+free_type: trial
+limits: "Starter $0/mo; $10 one-time signup balance; up to 10 requests/min"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "The $10 balance is one-time; the Starter plan is $0."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://vlm.run/pricing"
+  quote: "$10 free signup balance"
+  checked: '2026-12-19'
+- url: "https://vlm.run/pricing"
+  quote: "Up to 10 requests/min"
+  checked: '2026-12-19'

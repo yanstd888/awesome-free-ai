@@ -3,25 +3,25 @@
   "version": 1,
   "repo": "https://github.com/yanstd888/awesome-free-ai",
   "site": "https://awesome-free-ai.yanstd.dev",
-  "updated": "2026-12-18",
-  "bot_checked_at": "2026-12-18T06:33:26.292Z",
+  "updated": "2026-12-19",
+  "bot_checked_at": "2026-12-19T06:12:23.310Z",
   "counts": {
-    "total": 209,
-    "verified": 203,
+    "total": 244,
+    "verified": 237,
     "by_category": {
-      "llm-api": 63,
+      "llm-api": 82,
       "chat": 18,
-      "coding": 21,
-      "image": 17,
+      "coding": 24,
+      "image": 18,
       "video": 13,
-      "audio": 16,
-      "embeddings-rag": 12,
-      "gpu-notebooks": 5,
-      "credits": 6,
-      "local": 10,
-      "agents": 16,
+      "audio": 18,
+      "embeddings-rag": 15,
+      "gpu-notebooks": 6,
+      "credits": 7,
+      "local": 11,
+      "agents": 19,
       "hosting": 6,
-      "gateways": 6
+      "gateways": 7
     }
   },
   "categories": [
@@ -185,8 +185,106 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:34.004Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/100milionseek/"
+    },
+    {
+      "id": "aethercomputee",
+      "name": "AetherComputee",
+      "category": "llm-api",
+      "url": "https://aethercomputee.com",
+      "summary": "Free monthly token allowance for hosted models through an OpenAI-compatible API.",
+      "summary_i18n": {
+        "id": "Token gratis bulanan untuk model hosted lewat API OpenAI-compatible."
+      },
+      "free_type": "permanent",
+      "limits": "50M tokens/month; 5M daily claim; 5 RPM and 5 concurrent requests",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.aethercomputee.com/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Free plan has a 50M monthly cap; claim 5M daily in the console. Models endpoint answered 200 without a key.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://aethercomputee.com/docs",
+          "quote": "**Free Tier** | $0.00 / mo | 50M Tokens / mo (Claim 5M Daily in Console) | 50M Monthly Cap | **5 RPM** (5 Concurrent)",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://aethercomputee.com/docs",
+          "quote": "https://api.aethercomputee.com/v1",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aethercomputee/"
+    },
+    {
+      "id": "agnes-ai",
+      "name": "Agnes AI",
+      "category": "llm-api",
+      "url": "https://agnes-ai.com/",
+      "summary": "Multimodal LLM API with a limited-time $0 promo on selected text, image and video models.",
+      "free_type": "trial",
+      "limits": "Promo $0/M on agnes-3.0-flash, image flash and agnes-video-2.5-flash; list prices apply after promo",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Limited-time promotion; prices can return to list at any time.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://agnes-ai.com/",
+          "quote": "Free Access to Frontier Models",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://wiki.agnes-ai.com/en/docs/pricing",
+          "quote": "Cached input, input tokens, and output tokens are currently free for `agnes-3.0-flash`.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://wiki.agnes-ai.com/en/docs/pricing",
+          "quote": "`agnes-video-2.5-flash` follows the same list-price formula, but all of its current billing items are `$0` during the limited-time free promotion.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/agnes-ai/"
     },
     {
       "id": "ai-horde",
@@ -229,7 +327,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:34.034Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ai-horde/"
     },
     {
@@ -276,7 +374,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.840Z",
+      "bot_checked_at": "2026-12-19T06:11:34.179Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ai21/"
     },
     {
@@ -325,7 +423,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:34.255Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/aihubmix/"
     },
     {
@@ -379,7 +477,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.908Z",
+      "bot_checked_at": "2026-12-19T06:11:34.299Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/aion-labs/"
     },
     {
@@ -437,7 +535,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.914Z",
+      "bot_checked_at": "2026-12-19T06:11:34.360Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/"
     },
     {
@@ -494,7 +592,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.922Z",
+      "bot_checked_at": "2026-12-19T06:11:34.568Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/anyapi/"
     },
     {
@@ -547,7 +645,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.938Z",
+      "bot_checked_at": "2026-12-19T06:11:34.613Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/api-airforce/"
     },
     {
@@ -600,8 +698,45 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.174Z",
+      "bot_checked_at": "2026-12-19T06:11:34.733Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/axforge/"
+    },
+    {
+      "id": "baidu-qianfan",
+      "name": "Baidu Qianfan",
+      "category": "llm-api",
+      "url": "https://cloud.baidu.com/product/wenxinworkshop",
+      "summary": "Baidu's model platform with a new-user quota of 1M free tokens valid for three months.",
+      "free_type": "trial",
+      "limits": "New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Quota applies to new users for 3 months; console is Chinese-language.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+          "quote": "| 1 | ERNIE-4.5-Turbo-128K | 100万 | 3个月 |",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/baidu-qianfan/"
     },
     {
       "id": "baseten",
@@ -647,7 +782,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.202Z",
+      "bot_checked_at": "2026-12-19T06:11:34.750Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/baseten/"
     },
     {
@@ -710,7 +845,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.338Z",
+      "bot_checked_at": "2026-12-19T06:11:34.845Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/bazaarlink/"
     },
     {
@@ -760,8 +895,59 @@
       },
       "data_use": "Free models are served on free tiers whose terms may let the host use prompts to improve its service",
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:34.921Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/blockrun/"
+    },
+    {
+      "id": "bytez",
+      "name": "Bytez",
+      "category": "llm-api",
+      "url": "https://bytez.com",
+      "summary": "Recurring free credit for serverless open and closed model APIs, refreshed every four weeks.",
+      "summary_i18n": {
+        "id": "Kredit gratis berulang untuk API model open dan closed, diperbarui tiap empat minggu."
+      },
+      "free_type": "credits",
+      "limits": "$1 credit every 4 weeks, expires after 4 weeks; open models up to 7B",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.bytez.com/models/v2/openai/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Credits expire four weeks after they are granted. Models endpoint returned 401 without a key.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.bytez.com/model-api/docs/billing",
+          "quote": "$0 / month - Get $1 in free credits\n\n- Run open models up to 7B parameters\n- Access all closed model providers\n- 1 concurrent request (open models)\n- 10 requests/second (closed models)\n- Credits refresh every 4 weeks",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.bytez.com/model-api/docs/billing",
+          "quote": "Credits expire 4 weeks after purchase.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bytez/"
     },
     {
       "id": "cerebras",
@@ -812,7 +998,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.662Z",
+      "bot_checked_at": "2026-12-19T06:11:35.035Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cerebras/"
     },
     {
@@ -861,7 +1047,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:35.186Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cheapllm/"
     },
     {
@@ -904,7 +1090,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:35.292Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/clod/"
     },
     {
@@ -958,7 +1144,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.669Z",
+      "bot_checked_at": "2026-12-19T06:11:35.384Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/"
     },
     {
@@ -1012,7 +1198,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.774Z",
+      "bot_checked_at": "2026-12-19T06:11:35.508Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cohere/"
     },
     {
@@ -1061,8 +1247,53 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:35.852Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/dahl-inference/"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL API",
+      "category": "llm-api",
+      "url": "https://www.deepl.com",
+      "summary": "One-time free character allowance for the DeepL translation API.",
+      "summary_i18n": {
+        "id": "Jatah karakter gratis one-time untuk API terjemahan DeepL."
+      },
+      "free_type": "trial",
+      "limits": "1M characters one-time; 1 API key; 1 glossary; 30-day audit logs",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Developer API trial; web translator access is not included.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.deepl.com/en/pro-api",
+          "quote": "- One-time credit of 1 million characters\n- Create and manage 1 API key\n- 1 glossary\n- 1 style rule list\n- Write Pro\n- 30 days of audit logs",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.deepl.com/en/pro-api",
+          "quote": "Developer does not include access to the web translator.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/deepl/"
     },
     {
       "id": "fireworks-ai",
@@ -1104,7 +1335,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:35.878Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/fireworks-ai/"
     },
     {
@@ -1121,7 +1352,7 @@
       "limits": "Free: 30K tokens/day; monthly request cap depends on plan",
       "requires": {
         "account": true,
-        "credit_card": null,
+        "credit_card": false,
         "phone": null
       },
       "api": {
@@ -1130,22 +1361,22 @@
         "keyless": false
       },
       "watch": {
-        "url": "https://free.ai/pricing/",
+        "url": "https://free.ai/",
         "contains": [
-          "30,000 free tokens per day"
+          "30,000 tokens/day"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://free.ai/pricing/",
-          "quote": "Confirmed accounts get 30,000 free tokens per day that reset every 24 hours.",
-          "checked": "2026-12-17"
+          "url": "https://free.ai/",
+          "quote": "30,000 tokens/day, free forever",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://free.ai/api/",
@@ -1160,7 +1391,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:06.812Z",
+      "bot_checked_at": "2026-12-19T06:11:35.993Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/free-ai/"
     },
     {
@@ -1209,7 +1440,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:36.052Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/freeinference/"
     },
     {
@@ -1282,7 +1513,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.065Z",
+      "bot_checked_at": "2026-12-19T06:11:36.277Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/freepi/"
     },
     {
@@ -1335,7 +1566,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.104Z",
+      "bot_checked_at": "2026-12-19T06:11:36.375Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/gonka-broker/"
     },
     {
@@ -1395,7 +1626,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.187Z",
+      "bot_checked_at": "2026-12-19T06:11:36.411Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/google-ai-studio/"
     },
     {
@@ -1462,7 +1693,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.524Z",
+      "bot_checked_at": "2026-12-19T06:11:36.604Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/grexlabs/"
     },
     {
@@ -1515,8 +1746,166 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.532Z",
+      "bot_checked_at": "2026-12-19T06:11:36.916Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/groq/"
+    },
+    {
+      "id": "ibm-watsonx-ai",
+      "name": "IBM watsonx.ai",
+      "category": "llm-api",
+      "url": "https://www.ibm.com/products/watsonx-ai",
+      "summary": "Free Lite plan for IBM watsonx.ai with monthly token, compute, and document-processing quotas.",
+      "summary_i18n": {
+        "id": "Plan Lite gratis untuk IBM watsonx.ai dengan kuota token, komputasi, dan pemrosesan dokumen bulanan."
+      },
+      "free_type": "permanent",
+      "limits": "300k tokens/month; 20 CUH/month; 100 document pages/month; 2 requests/second",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Lite is a free plan with limited capacity; quotas are listed per plan ID. No OpenAI-compatible base URL is documented here.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx",
+          "quote": "300,000 tokens per month",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx",
+          "quote": "20 CUH per month",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx",
+          "quote": "100 pages per month",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx",
+          "quote": "2 inference requests per second",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ibm-watsonx-ai/"
+    },
+    {
+      "id": "xfyun-spark",
+      "name": "iFlytek Spark",
+      "category": "llm-api",
+      "url": "https://www.xfyun.cn",
+      "summary": "Free quota for iFlytek Spark's OpenAI-compatible HTTP API, with Spark Lite free.",
+      "summary_i18n": {
+        "id": "Kuota gratis untuk API HTTP OpenAI-compatible iFlytek Spark."
+      },
+      "free_type": "permanent",
+      "limits": "Spark Lite free; free quota for other models must be claimed; amount not published",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://spark-api-open.xf-yun.com/v1/",
+        "keyless": false
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Base URL is from the official HTTP docs. No free quota amount or rate limit is published there.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+          "quote": "具有更高的响应速度,支持 **免费使用**",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+          "quote": "领取免费额度",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+          "quote": "base_url 需要配置为:https://spark-api-open.xf-yun.com/v1/",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/xfyun-spark/"
+    },
+    {
+      "id": "inferbase",
+      "name": "Inferbase",
+      "category": "llm-api",
+      "url": "https://inferbase.ai/",
+      "summary": "LLM inference API with a $0 plan, monthly request cap and a daily free-model allowance.",
+      "free_type": "trial",
+      "limits": "Free: 5,000 requests/month, daily allowance on free models; free models 10-day trial, one top-up keeps allowance",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "One credit top-up keeps the free-model daily allowance after the 10-day trial.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://inferbase.ai/pricing",
+          "quote": "Up to 5,000 requests a month, with a daily allowance on free models",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://inferbase.ai/pricing",
+          "quote": "Free models for a 10-day trial; one credit top-up keeps the daily allowance",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://inferbase.ai/pricing",
+          "quote": "no card required",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/inferbase/"
     },
     {
       "id": "inference-net",
@@ -1562,8 +1951,54 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.551Z",
+      "bot_checked_at": "2026-12-19T06:11:36.943Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/inference-net/"
+    },
+    {
+      "id": "infomaniak",
+      "name": "Infomaniak AI Services",
+      "category": "llm-api",
+      "url": "https://www.infomaniak.com",
+      "summary": "One-month free credit for Infomaniak's hosted AI services.",
+      "summary_i18n": {
+        "id": "Kredit gratis satu bulan untuk layanan AI hosted Infomaniak."
+      },
+      "free_type": "trial",
+      "limits": "1M credits for one month; credit card required",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": true,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The credit is valid for one month; API access requires a card.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.infomaniak.com/en/support/faq/2845/ai-services-discover-the-sovereign-ai-platform-and-its-usage-modes",
+          "quote": "One million free credits allow you to test the service without commitment for one month.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.infomaniak.com/en/support/faq/2845/ai-services-discover-the-sovereign-ai-platform-and-its-usage-modes",
+          "quote": "A credit card is required to start using the API.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/infomaniak/"
     },
     {
       "id": "inpherio",
@@ -1620,8 +2055,64 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.674Z",
+      "bot_checked_at": "2026-12-19T06:11:36.990Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/inpherio/"
+    },
+    {
+      "id": "kado",
+      "name": "Kado",
+      "category": "llm-api",
+      "url": "https://kado.so",
+      "summary": "Permanent free LLM gateway with a daily request and token cap and no paid tier.",
+      "summary_i18n": {
+        "id": "Gateway LLM gratis permanen dengan batas harian request dan token, tanpa tier bayar."
+      },
+      "free_type": "permanent",
+      "limits": "60 req/min burst; 1,000 requests or 2M effective tokens per UTC day",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.kado.so/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "commercial_use": true,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "No credit card and no paid tier; commercial use is allowed. Models endpoint answered 200 without a key.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://kado.so/docs/products/llm",
+          "quote": "Managed Free is a **permanent $0 free tier with no credit card required** (there is no paid tier).",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://kado.so/docs/products/llm",
+          "quote": "60 requests / min",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://kado.so/docs/products/llm",
+          "quote": "1,000 requests or 2M effective tokens / UTC day",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kado/"
     },
     {
       "id": "kilo-gateway",
@@ -1679,7 +2170,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.735Z",
+      "bot_checked_at": "2026-12-19T06:11:37.201Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kilo-gateway/"
     },
     {
@@ -1746,7 +2237,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.764Z",
+      "bot_checked_at": "2026-12-19T06:11:37.222Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kiosapi/"
     },
     {
@@ -1790,7 +2281,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:37.229Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/krafton-raon/"
     },
     {
@@ -1833,7 +2324,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:37.251Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/"
     },
     {
@@ -1882,8 +2373,64 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:37.356Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/llmtr/"
+    },
+    {
+      "id": "meganova",
+      "name": "MegaNova",
+      "category": "llm-api",
+      "url": "https://meganova.ai",
+      "summary": "Free Tier 1 access to smaller hosted models without a credit card.",
+      "summary_i18n": {
+        "id": "Akses gratis Tier 1 ke model hosted yang lebih kecil tanpa kartu kredit."
+      },
+      "free_type": "permanent",
+      "limits": "Tier 1 free; models under 100B; free daily quota, amount not published",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.meganova.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The homepage mentions a free daily quota on selected models but publishes no number. Models endpoint answered 200 without a key.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.meganova.ai/tiers",
+          "quote": "Free registration — no credit card required",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.meganova.ai/tiers",
+          "quote": "Free Access Models (<100B), including Manta Mini",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://meganova.ai",
+          "quote": "MegaNova Cloud — free daily quota on selected models",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/meganova/"
     },
     {
       "id": "merkium",
@@ -1931,7 +2478,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:37.373Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/merkium/"
     },
     {
@@ -1974,7 +2521,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:37.610Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/mixlayer/"
     },
     {
@@ -2027,7 +2574,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:07.772Z",
+      "bot_checked_at": "2026-12-19T06:11:37.628Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/modelscope/"
     },
     {
@@ -2080,7 +2627,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.113Z",
+      "bot_checked_at": "2026-12-19T06:11:37.937Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/nebius/"
     },
     {
@@ -2123,8 +2670,50 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:37.991Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/nlp-cloud/"
+    },
+    {
+      "id": "nous-portal",
+      "name": "Nous Portal",
+      "category": "llm-api",
+      "url": "https://portal.nousresearch.com/",
+      "summary": "Model API portal with a free Solar Mini 4.5 model alongside paid frontier models.",
+      "free_type": "permanent",
+      "limits": "Free model: Upstage Solar Mini 4.5 (`upstage/solar-mini-4-5:free`); paid models separate",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Free model lineup can change.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://portal.nousresearch.com/models",
+          "quote": "Upstage: Solar Mini 4.5 (free)",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://portal.nousresearch.com/models",
+          "quote": "upstage/solar-mini-4-5:free",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nous-portal/"
     },
     {
       "id": "novai",
@@ -2172,7 +2761,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:38.007Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/novai/"
     },
     {
@@ -2221,7 +2810,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.182Z",
+      "bot_checked_at": "2026-12-19T06:11:38.088Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/novita/"
     },
     {
@@ -2274,7 +2863,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.185Z",
+      "bot_checked_at": "2026-12-19T06:11:38.186Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/nvidia-nim/"
     },
     {
@@ -2327,7 +2916,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.284Z",
+      "bot_checked_at": "2026-12-19T06:11:38.485Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/opencode-zen/"
     },
     {
@@ -2382,7 +2971,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.361Z",
+      "bot_checked_at": "2026-12-19T06:11:38.587Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/openrouter-free/"
     },
     {
@@ -2446,7 +3035,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:38.730Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/opentyphoon/"
     },
     {
@@ -2489,7 +3078,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:38.828Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/opper/"
     },
     {
@@ -2540,7 +3129,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.409Z",
+      "bot_checked_at": "2026-12-19T06:11:38.838Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/orcarouter/"
     },
     {
@@ -2592,8 +3181,58 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.541Z",
+      "bot_checked_at": "2026-12-19T06:11:38.921Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ovhcloud-ai-endpoints/"
+    },
+    {
+      "id": "plamo",
+      "name": "PLaMo",
+      "category": "llm-api",
+      "url": "https://plamo.preferredai.jp",
+      "summary": "Free plan for PLaMo models, including zero-cost trial models with published limits.",
+      "summary_i18n": {
+        "id": "Plan gratis untuk model PLaMo, termasuk model trial tanpa biaya dengan batas resmi."
+      },
+      "free_type": "permanent",
+      "limits": "Free plan; fin-beta free; translate-trial free until 2027-01-31",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": "On the Free plan, input and output are stored and used for training in every feature.",
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Free-plan data is used for training. The API endpoint did not respond from this network.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.plamo.preferredai.jp/en/pricing",
+          "quote": "`plamo-3.0-fin-beta`, a trial model for financial questions, has no input or output token charge on any plan.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.plamo.preferredai.jp/en/pricing",
+          "quote": "`plamo-3.0-translate-trial` costs 0 yen for input and output on all plans until January 31, 2027",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.plamo.preferredai.jp/en/pricing",
+          "quote": "On the Free plan, input and output are stored and used for training in every feature.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/plamo/"
     },
     {
       "id": "plugsky",
@@ -2656,7 +3295,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.562Z",
+      "bot_checked_at": "2026-12-19T06:11:39.184Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/plugsky/"
     },
     {
@@ -2702,8 +3341,59 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.588Z",
+      "bot_checked_at": "2026-12-19T06:11:39.259Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/pollinations-text/"
+    },
+    {
+      "id": "puter",
+      "name": "Puter",
+      "category": "llm-api",
+      "url": "https://puter.com",
+      "summary": "Developer access to Puter's AI API where each user's account covers usage.",
+      "summary_i18n": {
+        "id": "Akses API AI Puter untuk developer; pemakaian ditanggung allowance akun tiap pengguna."
+      },
+      "free_type": "permanent",
+      "limits": "Free monthly allowance, amount not published; 30 AI req/10s per visitor, 600 total",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The developer pays nothing because each user covers their own AI usage. The allowance amount is shown only in the dashboard.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.puter.com/rate-limits-and-quotas/",
+          "quote": "Every account gets a free monthly allowance",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.puter.com/rate-limits-and-quotas/",
+          "quote": "A free account's worker can make 30 AI requests per 10 seconds for each visitor and 600 for all of its visitors together",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.puter.com/rate-limits/",
+          "quote": "you as the developer pay nothing since each user of your app [covers their own Cloud and AI usage](https://docs.puter.com/user-pays-model/)",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/puter/"
     },
     {
       "id": "regolo-ai",
@@ -2746,7 +3436,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:39.273Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/regolo-ai/"
     },
     {
@@ -2795,7 +3485,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:39.338Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/"
     },
     {
@@ -2844,7 +3534,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:39.407Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/routeway/"
     },
     {
@@ -2874,7 +3564,7 @@
       },
       "ninerouterx_id": "sambanova",
       "watch": {
-        "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+        "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
         "contains": [
           "Free Tier"
         ]
@@ -2883,23 +3573,23 @@
       "affiliation": "none",
       "notes": "Free Tier applies when no payment method is linked; limits are per model. SambaCloud models are preview-only.",
       "status": "active",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "quote": "Applied when there is no payment method linked with your account",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         },
         {
-          "url": "https://docs.sambanova.ai/docs/en/api-reference/using-the-api/rate-limits",
+          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "quote": "All SambaCloud models are Preview models: they are intended for evaluation purposes and developer experimentation only, and should not be used in production environments.",
           "note": "Free Tier table lists 60 RPM and 12000 RPD for gpt-oss-120b and gemma-4-31B-it; Developer Tier table lists 20 RPM, 20 RPD and 200000 TPD.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.634Z",
+      "bot_checked_at": "2026-12-19T06:11:39.660Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/sambanova/"
     },
     {
@@ -2943,8 +3633,59 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.725Z",
+      "bot_checked_at": "2026-12-19T06:11:40.051Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/"
+    },
+    {
+      "id": "sea-lion",
+      "name": "SEA-LION",
+      "category": "llm-api",
+      "url": "https://sea-lion.ai",
+      "summary": "Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute.",
+      "summary_i18n": {
+        "id": "Akses API gratis ke model SEA-LION untuk proof-of-concept, dibatasi 10 request per menit."
+      },
+      "free_type": "permanent",
+      "limits": "10 requests/minute; proof-of-concept only; no limit increase",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.sea-lion.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The free API is not for production. Models endpoint returned 401 without a key.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.sea-lion.ai/overview/readme/faq",
+          "quote": "Our free APIs are intended for proof-of-concept (POC) development and are rate-limited (10 requests per minute). They are not designed for production workloads.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.sea-lion.ai/overview/readme/faq",
+          "quote": "We are not able to raise the limits on the free POC tier.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sea-lion/"
     },
     {
       "id": "sensenova",
@@ -2986,7 +3727,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:40.075Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/sensenova/"
     },
     {
@@ -3044,7 +3785,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:08.969Z",
+      "bot_checked_at": "2026-12-19T06:11:40.505Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/siliconflow/"
     },
     {
@@ -3100,8 +3841,104 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:09.617Z",
+      "bot_checked_at": "2026-12-19T06:11:40.791Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/"
+    },
+    {
+      "id": "synap402",
+      "name": "Synap402",
+      "category": "llm-api",
+      "url": "https://synap402.com",
+      "summary": "Daily free token allowance for an LLM API, with per-key and per-network rate limits.",
+      "summary_i18n": {
+        "id": "Jatah token gratis harian untuk API LLM, dengan batas per key dan per jaringan."
+      },
+      "free_type": "permanent",
+      "limits": "100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The allowance is full for the first day, then can drop to 30k tokens and 25 requests/day. Eligibility is Google or email sign-in.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://synap402.com/api/account/free-tier",
+          "quote": "\"perAccountDailyTokens\":100000,\"perAccountDailyRequests\":50,\"perKeyPerMinute\":10,\"perNetworkDailyTokens\":300000,\"perNetworkDailyRequests\":150,\"maxOutputTokensPerRequest\":4096",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://synap402.com/api/account/free-tier",
+          "quote": "\"eligibility\":\"Google or email sign-in accounts; one allowance per Google account or mailbox and per network address, whichever is reached first\"",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/synap402/"
+    },
+    {
+      "id": "tencent-tokenhub",
+      "name": "Tencent TokenHub",
+      "category": "llm-api",
+      "url": "https://cloud.tencent.com.cn",
+      "summary": "Free one-year token quota for language models on Tencent TokenHub, shared across models.",
+      "summary_i18n": {
+        "id": "Kuota token gratis satu tahun untuk model bahasa Tencent TokenHub, dibagi antar model."
+      },
+      "free_type": "trial",
+      "limits": "1M tokens per language model, valid 1 year; shared across models; one claim per model",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Quota applies per main account and is shared across all models under it. Each model can be claimed once.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://cloud.tencent.com.cn/document/product/1823/130053",
+          "quote": "所有语言模型均提供 100 万 Tokens 的免费体验额度，有效期 1 年。",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://cloud.tencent.com.cn/document/product/1823/130053",
+          "quote": "免费额度在主账号维度生效，同一账号下的所有模型共享额度。",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://cloud.tencent.com.cn/document/product/1823/130053",
+          "quote": "免费体验包每个账号每个模型仅可领取一次。",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/"
     },
     {
       "id": "together-ai",
@@ -3152,7 +3989,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:09.694Z",
+      "bot_checked_at": "2026-12-19T06:11:40.896Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/together-ai/"
     },
     {
@@ -3187,7 +4024,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:09.770Z",
+      "bot_checked_at": "2026-12-19T06:11:41.024Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/upstage/"
     },
     {
@@ -3241,7 +4078,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:09.835Z",
+      "bot_checked_at": "2026-12-19T06:11:41.262Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/vaaya/"
     },
     {
@@ -3293,8 +4130,101 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.026Z",
+      "bot_checked_at": "2026-12-19T06:11:41.749Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/"
+    },
+    {
+      "id": "vlm-run",
+      "name": "VLM Run",
+      "category": "llm-api",
+      "url": "https://vlm.run/",
+      "summary": "Vision-language API with a $0 Starter plan, $10 signup balance and a 10 request/min cap.",
+      "free_type": "trial",
+      "limits": "Starter $0/mo; $10 one-time signup balance; up to 10 requests/min",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The $10 balance is one-time; the Starter plan is $0.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://vlm.run/pricing",
+          "quote": "$10 free signup balance",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://vlm.run/pricing",
+          "quote": "Up to 10 requests/min",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vlm-run/"
+    },
+    {
+      "id": "volcengine-ark",
+      "name": "Volcengine Ark",
+      "category": "llm-api",
+      "url": "https://www.volcengine.com",
+      "summary": "Free trial inference quota for new Volcengine Ark users, applied per model.",
+      "summary_i18n": {
+        "id": "Kuota inferensi trial gratis untuk pengguna baru Volcengine Ark, dihitung per model."
+      },
+      "free_type": "trial",
+      "limits": "Trial inference quota per model; amount in console; excludes plugins and knowledge base",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Quota is calculated per model and shared under the main account. It covers online inference tokens only.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.volcengine.com/docs/82379/1399514",
+          "quote": "方舟为新用户提供免费推理试用额度",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.volcengine.com/docs/82379/1399514",
+          "quote": "免费额度仅适用于抵扣按 token 后付费产生的在线推理费用，不能抵扣使用各类插件、知识库等产生的费用。",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.volcengine.com/docs/82379/1399514",
+          "quote": "免费推理额度，不同模型分别计算，主账号下共享。",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/volcengine-ark/"
     },
     {
       "id": "zhipu-bigmodel",
@@ -3340,7 +4270,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.097Z",
+      "bot_checked_at": "2026-12-19T06:11:41.974Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/"
     },
     {
@@ -3389,7 +4319,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:42.211Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/zro-moonmath/"
     },
     {
@@ -3443,7 +4373,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.962Z",
+      "bot_checked_at": "2026-12-19T06:11:29.881Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/chatgpt/"
     },
     {
@@ -3487,7 +4417,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.982Z",
+      "bot_checked_at": "2026-12-19T06:11:30.040Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/claude/"
     },
     {
@@ -3520,7 +4450,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.052Z",
+      "bot_checked_at": "2026-12-19T06:11:30.053Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/deepseek-chat/"
     },
     {
@@ -3559,7 +4489,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.090Z",
+      "bot_checked_at": "2026-12-19T06:11:30.058Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/duck-ai/"
     },
     {
@@ -3619,7 +4549,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.102Z",
+      "bot_checked_at": "2026-12-19T06:11:30.070Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/freebuff/"
     },
     {
@@ -3664,7 +4594,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.205Z",
+      "bot_checked_at": "2026-12-19T06:11:30.126Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/grok/"
     },
     {
@@ -3714,7 +4644,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.238Z",
+      "bot_checked_at": "2026-12-19T06:11:30.132Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/jivam-ai/"
     },
     {
@@ -3749,7 +4679,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.265Z",
+      "bot_checked_at": "2026-12-19T06:11:30.158Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kimi/"
     },
     {
@@ -3799,7 +4729,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.395Z",
+      "bot_checked_at": "2026-12-19T06:11:30.283Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/lille/"
     },
     {
@@ -3833,7 +4763,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.435Z",
+      "bot_checked_at": "2026-12-19T06:11:30.328Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/lmarena/"
     },
     {
@@ -3876,7 +4806,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.449Z",
+      "bot_checked_at": "2026-12-19T06:11:30.381Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/meta-ai/"
     },
     {
@@ -3915,7 +4845,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.494Z",
+      "bot_checked_at": "2026-12-19T06:11:30.415Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/microsoft-copilot/"
     },
     {
@@ -3959,7 +4889,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.302Z",
+      "bot_checked_at": "2026-12-19T06:11:30.203Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/le-chat/"
     },
     {
@@ -4002,7 +4932,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.555Z",
+      "bot_checked_at": "2026-12-19T06:11:30.459Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/perplexity/"
     },
     {
@@ -4036,7 +4966,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.561Z",
+      "bot_checked_at": "2026-12-19T06:11:30.494Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/poe/"
     },
     {
@@ -4074,7 +5004,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.593Z",
+      "bot_checked_at": "2026-12-19T06:11:30.559Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen-chat/"
     },
     {
@@ -4108,7 +5038,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.595Z",
+      "bot_checked_at": "2026-12-19T06:11:30.634Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/z-ai-chat/"
     },
     {
@@ -4151,7 +5081,7 @@
         }
       ],
       "display_status": "down",
-      "bot_checked_at": "2026-12-18T06:33:02.185Z",
+      "bot_checked_at": "2026-12-19T06:11:30.107Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-app/"
     },
     {
@@ -4188,7 +5118,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.608Z",
+      "bot_checked_at": "2026-12-19T06:11:30.686Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/aider/"
     },
     {
@@ -4227,7 +5157,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.805Z",
+      "bot_checked_at": "2026-12-19T06:11:30.833Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/amazon-q-developer/"
     },
     {
@@ -4270,7 +5200,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:02.935Z",
+      "bot_checked_at": "2026-12-19T06:11:30.889Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/bolt-new/"
     },
     {
@@ -4313,8 +5243,50 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.165Z",
+      "bot_checked_at": "2026-12-19T06:11:31.046Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cline/"
+    },
+    {
+      "id": "coderabbit",
+      "name": "CodeRabbit",
+      "category": "coding",
+      "url": "https://www.coderabbit.ai/",
+      "summary": "AI code review tool with a 14-day Advanced trial and no credit card required.",
+      "free_type": "trial",
+      "limits": "14-day Advanced trial, then paid per review; no card required for trial",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Trial is for Advanced; paid per review after.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.coderabbit.ai/pricing",
+          "quote": "Try Advanced free for 14 days, then pay per review.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.coderabbit.ai/pricing",
+          "quote": "No credit card",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/coderabbit/"
     },
     {
       "id": "continue",
@@ -4356,7 +5328,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.249Z",
+      "bot_checked_at": "2026-12-19T06:11:31.084Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/continue/"
     },
     {
@@ -4395,7 +5367,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.284Z",
+      "bot_checked_at": "2026-12-19T06:11:31.178Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/github-copilot-free/"
     },
     {
@@ -4428,8 +5400,54 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.289Z",
+      "bot_checked_at": "2026-12-19T06:11:31.255Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/goose/"
+    },
+    {
+      "id": "jetbrains-ai",
+      "name": "JetBrains AI",
+      "category": "coding",
+      "url": "https://www.jetbrains.com/ai/",
+      "summary": "AI assistant in JetBrains IDEs with no completion cap and three free credits a month.",
+      "free_type": "permanent",
+      "limits": "Free: unlimited AI completion, 3 AI credits/month; commercial IDE editions only",
+      "access": [
+        "ide"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Not available in community IDE editions.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.jetbrains.com/store/ai/",
+          "quote": "Unlimited AI completion in JetBrains IDEs",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.jetbrains.com/store/ai/",
+          "quote": "3 monthly AI credits",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.jetbrains.com/store/ai/",
+          "quote": "Only available for commercial IDE versions",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/jetbrains-ai/"
     },
     {
       "id": "jules",
@@ -4466,7 +5484,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.300Z",
+      "bot_checked_at": "2026-12-19T06:11:31.367Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/jules/"
     },
     {
@@ -4509,7 +5527,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.360Z",
+      "bot_checked_at": "2026-12-19T06:11:31.420Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kilo-code/"
     },
     {
@@ -4544,7 +5562,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.391Z",
+      "bot_checked_at": "2026-12-19T06:11:31.468Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kiro/"
     },
     {
@@ -4582,7 +5600,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.446Z",
+      "bot_checked_at": "2026-12-19T06:11:31.489Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/lovable/"
     },
     {
@@ -4617,7 +5635,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.474Z",
+      "bot_checked_at": "2026-12-19T06:11:31.508Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/mimo-code/"
     },
     {
@@ -4656,7 +5674,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.480Z",
+      "bot_checked_at": "2026-12-19T06:11:31.517Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/opencode/"
     },
     {
@@ -4695,7 +5713,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.578Z",
+      "bot_checked_at": "2026-12-19T06:11:31.524Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/openhands/"
     },
     {
@@ -4733,7 +5751,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.591Z",
+      "bot_checked_at": "2026-12-19T06:11:31.594Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qoder/"
     },
     {
@@ -4771,7 +5789,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.613Z",
+      "bot_checked_at": "2026-12-19T06:11:31.599Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen-code/"
     },
     {
@@ -4809,7 +5827,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.631Z",
+      "bot_checked_at": "2026-12-19T06:11:31.618Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/trae/"
     },
     {
@@ -4849,7 +5867,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.762Z",
+      "bot_checked_at": "2026-12-19T06:11:31.620Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/v0/"
     },
     {
@@ -4887,7 +5905,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.851Z",
+      "bot_checked_at": "2026-12-19T06:11:31.764Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/warp/"
     },
     {
@@ -4927,8 +5945,58 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.881Z",
+      "bot_checked_at": "2026-12-19T06:11:31.894Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/windsurf-free/"
+    },
+    {
+      "id": "a7s-builder",
+      "name": "A7s Builder",
+      "category": "coding",
+      "url": "https://builder.a7s.ai/",
+      "summary": "MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys.",
+      "summary_i18n": {
+        "zh-CN": "MIT 开源全栈 AI 应用生成器与 Cloudflare Workers SaaS 脚手架，搭配自有编程智能体与模型密钥免费使用。"
+      },
+      "free_type": "open-source",
+      "limits": null,
+      "access": [
+        "cli",
+        "self-host"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/A7s-AI/a7s-builder"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://github.com/A7s-AI/a7s-builder/blob/main/LICENSE",
+          "quote": "MIT License",
+          "note": "MIT open-source license allowing free commercial and non-commercial use.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://builder.a7s.ai/start.md",
+          "quote": "Self-Contained Encyclopedic Agent Build & Launch Guide",
+          "note": "Official agent build guide for local preview and Cloudflare Workers deployment.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://builder.a7s.ai/",
+          "quote": "A7s Builder · From a wish to a working AI product",
+          "note": "Official A7s Builder overview and login-free interactive product demos.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "notes": "Source code and local preview are free under the MIT license. Third-party Cloudflare hosting, AI model API, and payment processor fees apply separately based on the providers you choose.",
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/a7s-builder/"
     },
     {
       "id": "mel",
@@ -4971,7 +6039,7 @@
         }
       ],
       "display_status": "unverified",
-      "bot_checked_at": "2026-12-18T06:33:03.469Z",
+      "bot_checked_at": "2026-12-19T06:11:31.494Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/mel/"
     },
     {
@@ -5003,7 +6071,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.327Z",
+      "bot_checked_at": "2026-12-19T06:11:33.428Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/adobe-firefly/"
     },
     {
@@ -5039,7 +6107,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.332Z",
+      "bot_checked_at": "2026-12-19T06:11:33.447Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/canva-ai/"
     },
     {
@@ -5071,7 +6139,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.378Z",
+      "bot_checked_at": "2026-12-19T06:11:33.500Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/chatgpt-images/"
     },
     {
@@ -5102,7 +6170,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.415Z",
+      "bot_checked_at": "2026-12-19T06:11:33.505Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/comfyui/"
     },
     {
@@ -5136,7 +6204,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.430Z",
+      "bot_checked_at": "2026-12-19T06:11:33.533Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/craiyon/"
     },
     {
@@ -5167,7 +6235,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.478Z",
+      "bot_checked_at": "2026-12-19T06:11:33.564Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/dreamina-image/"
     },
     {
@@ -5203,7 +6271,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.501Z",
+      "bot_checked_at": "2026-12-19T06:11:33.570Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/flux-open/"
     },
     {
@@ -5231,7 +6299,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.555Z",
+      "bot_checked_at": "2026-12-19T06:11:33.694Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/krea-image/"
     },
     {
@@ -5263,7 +6331,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.666Z",
+      "bot_checked_at": "2026-12-19T06:11:33.878Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/leonardo/"
     },
     {
@@ -5296,7 +6364,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.672Z",
+      "bot_checked_at": "2026-12-19T06:11:33.880Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/microsoft-designer/"
     },
     {
@@ -5341,7 +6409,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.715Z",
+      "bot_checked_at": "2026-12-19T06:11:33.903Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/perchance/"
     },
     {
@@ -5384,7 +6452,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:33.914Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/photoroom-api/"
     },
     {
@@ -5423,7 +6491,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.763Z",
+      "bot_checked_at": "2026-12-19T06:11:33.925Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/pollinations-image/"
     },
     {
@@ -5466,8 +6534,49 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:33.945Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/runware/"
+    },
+    {
+      "id": "sightengine",
+      "name": "Sightengine",
+      "category": "image",
+      "url": "https://sightengine.com/",
+      "summary": "Image and video moderation API with 2,000 free operations every month.",
+      "free_type": "permanent",
+      "limits": "Free: 2,000 operations/month, max 500/day",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Covers image, video, OCR and AI-content detection endpoints.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://sightengine.com/pricing",
+          "quote": "2,000operations / month",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://sightengine.com/pricing",
+          "quote": "(max 500/day)",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sightengine/"
     },
     {
       "id": "z-image",
@@ -5498,7 +6607,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.797Z",
+      "bot_checked_at": "2026-12-19T06:11:33.949Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/z-image/"
     },
     {
@@ -5558,7 +6667,7 @@
         }
       ],
       "display_status": "unverified",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:33.651Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/images-upscale/"
     },
     {
@@ -5600,7 +6709,7 @@
         }
       ],
       "display_status": "down",
-      "bot_checked_at": "2026-12-18T06:33:05.518Z",
+      "bot_checked_at": "2026-12-19T06:11:33.635Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-image/"
     },
     {
@@ -5633,7 +6742,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.357Z",
+      "bot_checked_at": "2026-12-19T06:11:43.651Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/adobe-express-video/"
     },
     {
@@ -5664,7 +6773,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.511Z",
+      "bot_checked_at": "2026-12-19T06:11:43.705Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/dreamina-video/"
     },
     {
@@ -5695,7 +6804,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.640Z",
+      "bot_checked_at": "2026-12-19T06:11:43.707Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/google-flow/"
     },
     {
@@ -5728,7 +6837,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.720Z",
+      "bot_checked_at": "2026-12-19T06:11:43.916Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/hailuo/"
     },
     {
@@ -5761,7 +6870,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.754Z",
+      "bot_checked_at": "2026-12-19T06:11:43.918Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kling/"
     },
     {
@@ -5798,7 +6907,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.798Z",
+      "bot_checked_at": "2026-12-19T06:11:43.968Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ltx-video/"
     },
     {
@@ -5839,7 +6948,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.978Z",
+      "bot_checked_at": "2026-12-19T06:11:44.017Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/magic-hour/"
     },
     {
@@ -5876,7 +6985,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:12.171Z",
+      "bot_checked_at": "2026-12-19T06:11:44.202Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/pika/"
     },
     {
@@ -5913,7 +7022,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:12.222Z",
+      "bot_checked_at": "2026-12-19T06:11:44.337Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/pixverse/"
     },
     {
@@ -5950,7 +7059,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:12.233Z",
+      "bot_checked_at": "2026-12-19T06:11:44.450Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/runway/"
     },
     {
@@ -5987,7 +7096,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:12.340Z",
+      "bot_checked_at": "2026-12-19T06:11:44.509Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/vidu/"
     },
     {
@@ -6018,7 +7127,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:12.378Z",
+      "bot_checked_at": "2026-12-19T06:11:44.590Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/wan-video/"
     },
     {
@@ -6029,7 +7138,7 @@
       "signup_url": "https://marly.studio/",
       "summary": "Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links.",
       "free_type": "permanent",
-      "limits": "4 source hours/week; guest 10 jobs/week 3 at a time, Google sign-in 40 jobs/week 5 at a time; guest jobs share a weekly per-network cap",
+      "limits": "Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap",
       "access": [
         "web"
       ],
@@ -6044,29 +7153,28 @@
       "watch": {
         "url": "https://marly.studio/pricing",
         "contains": [
-          "4 hours",
-          "a week",
-          "10 jobs a week"
+          "1 hour a week",
+          "3 hours a week"
         ]
       },
       "status": "unverified",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://marly.studio/pricing",
-          "quote": "free (guest) $0 no signup · shared weekly network limit 4 hours a week 10 jobs a week · 3 at a time watermarked",
-          "checked": "2026-12-16"
+          "quote": "Free needs no signup: 1 hour a week, with a small watermark on exports. google unlocks 3× the hours",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://marly.studio/pricing",
-          "quote": "free $0 with Google sign-in 4 hours a week 40 jobs a week · 5 at a time watermarked",
-          "checked": "2026-12-16"
+          "quote": "start with 1h/wk and no account, unlock 3h/wk with google",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://marly.studio/pricing",
-          "quote": "Guest jobs share a weekly cap per network; when it is exhausted, Home shows Uploads and Find clips disabled until the guest signs in or tries a different connection.",
-          "checked": "2026-12-16"
+          "quote": "uploads share a weekly network cap",
+          "checked": "2026-12-19"
         },
         {
           "url": "https://marly.studio/legal",
@@ -6075,7 +7183,7 @@
         }
       ],
       "display_status": "unverified",
-      "bot_checked_at": "2026-12-18T06:33:12.004Z",
+      "bot_checked_at": "2026-12-19T06:11:44.113Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/marly-studio/"
     },
     {
@@ -6118,7 +7226,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.349Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/assemblyai/"
     },
     {
@@ -6162,7 +7270,7 @@
       ],
       "commercial_use": false,
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.361Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cartesia/"
     },
     {
@@ -6194,7 +7302,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.579Z",
+      "bot_checked_at": "2026-12-19T06:11:29.379Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/chatterbox/"
     },
     {
@@ -6237,7 +7345,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.389Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/deepgram/"
     },
     {
@@ -6276,7 +7384,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.580Z",
+      "bot_checked_at": "2026-12-19T06:11:29.413Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/elevenlabs/"
     },
     {
@@ -6308,7 +7416,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.678Z",
+      "bot_checked_at": "2026-12-19T06:11:29.507Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/faster-whisper/"
     },
     {
@@ -6338,7 +7446,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.698Z",
+      "bot_checked_at": "2026-12-19T06:11:29.532Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/fish-audio/"
     },
     {
@@ -6381,7 +7489,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.560Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/gladia/"
     },
     {
@@ -6414,8 +7522,59 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.780Z",
+      "bot_checked_at": "2026-12-19T06:11:29.609Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/google-flow-music/"
+    },
+    {
+      "id": "minimax-audio",
+      "name": "MiniMax Audio",
+      "category": "audio",
+      "url": "https://www.minimax.io/audio",
+      "summary": "AI audio and music studio with a free monthly gift of 10k credits and three voice slots.",
+      "free_type": "permanent",
+      "limits": "Free: 10k credits/month (~12 min HD or ~33 songs), 3 voice slots; commercial use for free-period songs",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Commercial use applies to songs created during the free period.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.minimax.io/audio/subscribe",
+          "quote": "10k Credits",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.minimax.io/audio/subscribe",
+          "quote": "Monthly Gift~12 mins of HD model~33 Songs generated",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.minimax.io/audio/subscribe",
+          "quote": "3 Voice Slots",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.minimax.io/audio/subscribe",
+          "quote": "Commercial Use for songs created during free period",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/minimax-audio/"
     },
     {
       "id": "neutts",
@@ -6445,7 +7604,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.807Z",
+      "bot_checked_at": "2026-12-19T06:11:29.617Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/neutts/"
     },
     {
@@ -6476,7 +7635,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.810Z",
+      "bot_checked_at": "2026-12-19T06:11:29.628Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/orpheus-tts/"
     },
     {
@@ -6508,8 +7667,48 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.817Z",
+      "bot_checked_at": "2026-12-19T06:11:29.674Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen3-tts/"
+    },
+    {
+      "id": "sarvam",
+      "name": "Sarvam",
+      "category": "audio",
+      "url": "https://www.sarvam.ai",
+      "summary": "Signup credits for Sarvam's speech and language APIs, then usage-based pricing.",
+      "summary_i18n": {
+        "id": "Kredit pendaftaran untuk API suara dan bahasa Sarvam, lalu harga berbasis pemakaian."
+      },
+      "free_type": "trial",
+      "limits": "INR 100 signup credits; then pay-as-you-go",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Credits are universal across supported APIs.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.sarvam.ai/api-pricing",
+          "quote": "You'll receive ₹100 worth of free credits on signup. Once these credits are used, you can add more credits whenever you need them.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sarvam/"
     },
     {
       "id": "speechmatics",
@@ -6551,7 +7750,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.702Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/speechmatics/"
     },
     {
@@ -6586,7 +7785,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.851Z",
+      "bot_checked_at": "2026-12-19T06:11:29.717Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/suno/"
     },
     {
@@ -6615,7 +7814,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.873Z",
+      "bot_checked_at": "2026-12-19T06:11:29.718Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ttsmaker/"
     },
     {
@@ -6647,7 +7846,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.945Z",
+      "bot_checked_at": "2026-12-19T06:11:29.796Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/whisper/"
     },
     {
@@ -6677,7 +7876,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.263Z",
+      "bot_checked_at": "2026-12-19T06:11:32.190Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/chroma/"
     },
     {
@@ -6711,7 +7910,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.272Z",
+      "bot_checked_at": "2026-12-19T06:11:32.227Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-embedding/"
     },
     {
@@ -6738,8 +7937,50 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.321Z",
+      "bot_checked_at": "2026-12-19T06:11:32.258Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/jina-embeddings/"
+    },
+    {
+      "id": "llama-parse",
+      "name": "LlamaParse",
+      "category": "embeddings-rag",
+      "url": "https://www.llamaindex.ai/llamaparse",
+      "summary": "Document parsing API for RAG with 10,000 free credits every month on the free plan.",
+      "free_type": "permanent",
+      "limits": "10,000 free credits/month; then $1.25 per 1,000 purchased or auto-reloaded credits",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Credits cover LlamaParse and other LlamaIndex cloud services.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.llamaindex.ai/pricing",
+          "quote": "10,000freecreditseverymonth",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.llamaindex.ai/pricing",
+          "quote": "Then$1.25per1,000purchasedorauto-reloadedcredits",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llama-parse/"
     },
     {
       "id": "mixedbread",
@@ -6781,7 +8022,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:32.337Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/mixedbread/"
     },
     {
@@ -6813,7 +8054,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.407Z",
+      "bot_checked_at": "2026-12-19T06:11:32.343Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/mongodb-atlas/"
     },
     {
@@ -6843,7 +8084,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.459Z",
+      "bot_checked_at": "2026-12-19T06:11:32.370Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/nomic-embed/"
     },
     {
@@ -6870,7 +8111,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.463Z",
+      "bot_checked_at": "2026-12-19T06:11:32.390Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/pinecone/"
     },
     {
@@ -6897,7 +8138,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.596Z",
+      "bot_checked_at": "2026-12-19T06:11:32.555Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qdrant-cloud/"
     },
     {
@@ -6929,8 +8170,45 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.600Z",
+      "bot_checked_at": "2026-12-19T06:11:32.561Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/supabase-pgvector/"
+    },
+    {
+      "id": "unstructured",
+      "name": "Unstructured",
+      "category": "embeddings-rag",
+      "url": "https://unstructured.io/",
+      "summary": "Document ingestion API for RAG with a one-time $150 credit and no card required.",
+      "free_type": "credits",
+      "limits": "Personal: $150 one-time credit, no card; Team $0.01/page with no free credit",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The $150 credit is one-time; the Team plan has no free credit.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://unstructured.io/pricing",
+          "quote": "$150 in credit, one time. No card required.",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/unstructured/"
     },
     {
       "id": "upstash-vector",
@@ -6977,7 +8255,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:32.611Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/upstash-vector/"
     },
     {
@@ -7004,8 +8282,60 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.616Z",
+      "bot_checked_at": "2026-12-19T06:11:32.639Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/voyage-ai/"
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "category": "embeddings-rag",
+      "url": "https://weaviate.io/",
+      "summary": "Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries.",
+      "free_type": "permanent",
+      "limits": "Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "One free sandbox database per user; no card required.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://weaviate.io/pricing",
+          "quote": "Always free — 1 database per user, upgrade to paid anytime.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://weaviate.io/pricing",
+          "quote": "100,000 objects · 1 GB memory · 10 GB disk.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://weaviate.io/pricing",
+          "quote": "Embeddings (2,000 req/day) + Query Agent (1,000 req/mo).",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://weaviate.io/pricing",
+          "quote": "No credit card required",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/weaviate/"
     },
     {
       "id": "zilliz-cloud",
@@ -7031,7 +8361,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.653Z",
+      "bot_checked_at": "2026-12-19T06:11:32.660Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/"
     },
     {
@@ -7059,8 +8389,45 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.105Z",
+      "bot_checked_at": "2026-12-19T06:11:33.044Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/google-colab/"
+    },
+    {
+      "id": "hpc-ai",
+      "name": "HPC-AI",
+      "category": "gpu-notebooks",
+      "url": "https://www.hpc-ai.com/",
+      "summary": "GPU cloud and model API with $5 in free credits for new accounts, no card required.",
+      "free_type": "credits",
+      "limits": "$5 free credits for new accounts; GPU and API pricing separate",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Credit expiry is not stated on the page.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.hpc-ai.com/fine-tuning",
+          "quote": "New accounts automatically receive free credits ($5.00) to get started",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/hpc-ai/"
     },
     {
       "id": "hf-zerogpu",
@@ -7092,7 +8459,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.112Z",
+      "bot_checked_at": "2026-12-19T06:11:33.061Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/hf-zerogpu/"
     },
     {
@@ -7134,7 +8501,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.135Z",
+      "bot_checked_at": "2026-12-19T06:11:33.063Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/kaggle-notebooks/"
     },
     {
@@ -7167,7 +8534,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.143Z",
+      "bot_checked_at": "2026-12-19T06:11:33.071Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/lightning-ai/"
     },
     {
@@ -7177,7 +8544,7 @@
       "url": "https://modal.com",
       "summary": "Monthly free credits for serverless GPU compute.",
       "free_type": "credits",
-      "limits": "$30/month free credits; 1 TiB/month free network egress",
+      "limits": "$30/month included compute on Starter; volumes up to 1 TiB free",
       "access": [
         "web"
       ],
@@ -7187,24 +8554,30 @@
       "watch": {
         "url": "https://modal.com/pricing",
         "contains": [
-          "$30 / month free credits"
+          "$30 of compute",
+          "1 TiB free"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-19",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://modal.com/pricing",
-          "quote": "$30 / month free credits",
-          "checked": "2026-12-16"
+          "quote": "Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://modal.com/pricing",
+          "quote": "Volumes include up to 1 TiB free.",
+          "checked": "2026-12-19"
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.210Z",
+      "bot_checked_at": "2026-12-19T06:11:33.193Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/modal/"
     },
     {
@@ -7239,7 +8612,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.952Z",
+      "bot_checked_at": "2026-12-19T06:11:31.975Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/aws-activate/"
     },
     {
@@ -7274,7 +8647,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.970Z",
+      "bot_checked_at": "2026-12-19T06:11:31.977Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-startups/"
     },
     {
@@ -7309,7 +8682,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:03.982Z",
+      "bot_checked_at": "2026-12-19T06:11:32.034Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/github-student-pack/"
     },
     {
@@ -7344,7 +8717,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.149Z",
+      "bot_checked_at": "2026-12-19T06:11:32.073Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/google-for-startups-cloud/"
     },
     {
@@ -7379,7 +8752,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.166Z",
+      "bot_checked_at": "2026-12-19T06:11:32.160Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/microsoft-for-startups/"
     },
     {
@@ -7414,8 +8787,55 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.215Z",
+      "bot_checked_at": "2026-12-19T06:11:32.176Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/nvidia-inception/"
+    },
+    {
+      "id": "oracle-cloud",
+      "name": "Oracle Cloud Infrastructure",
+      "category": "credits",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
+      "summary": "Trial credits and Always Free cloud resources for Oracle Cloud Infrastructure.",
+      "summary_i18n": {
+        "id": "Kredit trial dan resource Always Free Oracle Cloud Infrastructure."
+      },
+      "free_type": "trial",
+      "limits": "$300 credits for 30 days; Always Free resources never expire",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null,
+        "other": "Most users need a mobile phone number and a credit card"
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Always Free resources remain after the trial; the page says most users need a phone and card to sign up.",
+      "status": "active",
+      "status_since": "2026-12-19",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
+          "quote": "The Free Trial provides you with $300 of cloud credits that are valid for up to 30 days.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
+          "quote": "a set of Always Free offers that never expire",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/oracle-cloud/"
     },
     {
       "id": "anythingllm",
@@ -7450,8 +8870,53 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.189Z",
+      "bot_checked_at": "2026-12-19T06:11:42.277Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/anythingllm/"
+    },
+    {
+      "id": "gpt4all",
+      "name": "GPT4All",
+      "category": "local",
+      "url": "https://www.nomic.ai/gpt4all",
+      "summary": "Open-source desktop app for running local LLMs offline, with no API key or GPU required.",
+      "free_type": "open-source",
+      "limits": "No service quota: local desktop app; free to run on CPU or GPU",
+      "access": [
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/nomic-ai/gpt4all"
+      },
+      "commercial_use": true,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "MIT licensed; runs locally without an API key.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt",
+          "quote": "Copyright (c) 2023 Nomic, Inc.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt",
+          "quote": "Permission is hereby granted, free of charge",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gpt4all/"
     },
     {
       "id": "jan",
@@ -7492,7 +8957,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.251Z",
+      "bot_checked_at": "2026-12-19T06:11:42.399Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/jan/"
     },
     {
@@ -7528,7 +8993,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.298Z",
+      "bot_checked_at": "2026-12-19T06:11:42.404Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/koboldcpp/"
     },
     {
@@ -7564,7 +9029,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.538Z",
+      "bot_checked_at": "2026-12-19T06:11:42.779Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/librechat/"
     },
     {
@@ -7600,7 +9065,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.598Z",
+      "bot_checked_at": "2026-12-19T06:11:42.827Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/llama-cpp/"
     },
     {
@@ -7642,7 +9107,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:10.740Z",
+      "bot_checked_at": "2026-12-19T06:11:42.878Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/llamafile/"
     },
     {
@@ -7680,7 +9145,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.189Z",
+      "bot_checked_at": "2026-12-19T06:11:43.298Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/lm-studio/"
     },
     {
@@ -7722,7 +9187,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.259Z",
+      "bot_checked_at": "2026-12-19T06:11:43.511Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ollama/"
     },
     {
@@ -7764,7 +9229,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.298Z",
+      "bot_checked_at": "2026-12-19T06:11:43.528Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/open-webui/"
     },
     {
@@ -7800,7 +9265,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:11.334Z",
+      "bot_checked_at": "2026-12-19T06:11:43.565Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/vllm/"
     },
     {
@@ -7837,7 +9302,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.533Z",
+      "bot_checked_at": "2026-12-19T06:11:28.827Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/activepieces/"
     },
     {
@@ -7880,7 +9345,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:28.857Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/apify/"
     },
     {
@@ -7923,7 +9388,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:28.858Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/brave-search-api/"
     },
     {
@@ -7954,7 +9419,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.573Z",
+      "bot_checked_at": "2026-12-19T06:11:28.858Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/browser-use/"
     },
     {
@@ -8003,7 +9468,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:28.859Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/browserbase/"
     },
     {
@@ -8034,7 +9499,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.575Z",
+      "bot_checked_at": "2026-12-19T06:11:28.860Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/crewai/"
     },
     {
@@ -8071,7 +9536,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.576Z",
+      "bot_checked_at": "2026-12-19T06:11:28.861Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/dify/"
     },
     {
@@ -8114,7 +9579,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:28.861Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/exa/"
     },
     {
@@ -8162,7 +9627,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:28.995Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/firecrawl/"
     },
     {
@@ -8193,7 +9658,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.577Z",
+      "bot_checked_at": "2026-12-19T06:11:29.027Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/langflow/"
     },
     {
@@ -8236,7 +9701,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.048Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/linkup/"
     },
     {
@@ -8273,7 +9738,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:01.578Z",
+      "bot_checked_at": "2026-12-19T06:11:29.072Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/n8n/"
     },
     {
@@ -8321,7 +9786,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.098Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/ocr-space/"
     },
     {
@@ -8364,8 +9829,49 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.209Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/parallel-ai/"
+    },
+    {
+      "id": "serpapi",
+      "name": "SerpApi",
+      "category": "agents",
+      "url": "https://serpapi.com/",
+      "summary": "Search engine results API with a free plan of 250 searches per month.",
+      "free_type": "permanent",
+      "limits": "Free: 250 searches/month, 50 searches/hour throughput",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Search API, not a model API.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://serpapi.com/pricing",
+          "quote": "250 searches per month",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://serpapi.com/pricing",
+          "quote": "50 throughput per hour",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/serpapi/"
     },
     {
       "id": "tavily",
@@ -8407,8 +9913,87 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.240Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/tavily/"
+    },
+    {
+      "id": "webscraping-ai",
+      "name": "WebScraping.AI",
+      "category": "agents",
+      "url": "https://webscraping.ai/",
+      "summary": "Web scraping API with 2,000 free API credits each month and proxy handling.",
+      "free_type": "permanent",
+      "limits": "Free: 2,000 API credits/month, max 2 concurrent requests",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Credit use per request varies by feature.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://webscraping.ai/",
+          "quote": "2,000 API credits per month for free",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/webscraping-ai/"
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill",
+      "category": "agents",
+      "url": "https://www.windmill.dev/",
+      "summary": "Workflow automation platform with a $0 self-hosted plan and no execution cap.",
+      "free_type": "permanent",
+      "limits": "Self-host $0/mo, unlimited executions; 100 free app guests per 30 days; Enterprise from $120/mo",
+      "access": [
+        "self-host",
+        "web",
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Self-hosted core is free; some enterprise features are separately licensed.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.windmill.dev/pricing",
+          "quote": "Unlimited executions.",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.windmill.dev/pricing",
+          "quote": "100 free",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/windmill/"
     },
     {
       "id": "orkas",
@@ -8443,7 +10028,7 @@
       ],
       "notes": "The open-source desktop edition is free. Model access and usage charges depend on the configured provider.",
       "display_status": "unverified",
-      "bot_checked_at": null,
+      "bot_checked_at": "2026-12-19T06:11:29.125Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/orkas/"
     },
     {
@@ -8470,7 +10055,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.218Z",
+      "bot_checked_at": "2026-12-19T06:11:33.237Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-workers/"
     },
     {
@@ -8503,7 +10088,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.227Z",
+      "bot_checked_at": "2026-12-19T06:11:33.253Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/deno-deploy/"
     },
     {
@@ -8530,7 +10115,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.229Z",
+      "bot_checked_at": "2026-12-19T06:11:33.306Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/hf-spaces/"
     },
     {
@@ -8562,7 +10147,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.293Z",
+      "bot_checked_at": "2026-12-19T06:11:33.318Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/netlify-free/"
     },
     {
@@ -8594,7 +10179,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.299Z",
+      "bot_checked_at": "2026-12-19T06:11:33.408Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/streamlit-cloud/"
     },
     {
@@ -8621,7 +10206,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.326Z",
+      "bot_checked_at": "2026-12-19T06:11:33.421Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/vercel-hobby/"
     },
     {
@@ -8652,7 +10237,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.658Z",
+      "bot_checked_at": "2026-12-19T06:11:32.661Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/9routerx/"
     },
     {
@@ -8682,8 +10267,55 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.687Z",
+      "bot_checked_at": "2026-12-19T06:11:32.679Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/bifrost/"
+    },
+    {
+      "id": "experiential-labs",
+      "name": "Experiential Labs",
+      "category": "gateways",
+      "url": "https://www.experientiallabs.ai/",
+      "summary": "AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage.",
+      "free_type": "permanent",
+      "limits": "Free: 1M tokens/day shared across core models, 5k logged requests/mo, 1 GB logs",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Daily allowance is shared across the core models in the plan.",
+      "status": "active",
+      "last_verified": "2026-12-19",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://www.experientiallabs.ai/pricing",
+          "quote": "1M free tokens a day",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.experientiallabs.ai/pricing",
+          "quote": "5K logged requests/mo",
+          "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.experientiallabs.ai/pricing",
+          "quote": "1 GB log storage",
+          "checked": "2026-12-19"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/experiential-labs/"
     },
     {
       "id": "freellmapi",
@@ -8712,7 +10344,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.708Z",
+      "bot_checked_at": "2026-12-19T06:11:32.706Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/freellmapi/"
     },
     {
@@ -8742,7 +10374,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.898Z",
+      "bot_checked_at": "2026-12-19T06:11:32.730Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/litellm/"
     },
     {
@@ -8779,7 +10411,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:04.951Z",
+      "bot_checked_at": "2026-12-19T06:11:32.768Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/omniroute/"
     },
     {
@@ -8809,7 +10441,7 @@
         }
       ],
       "display_status": "active",
-      "bot_checked_at": "2026-12-18T06:33:05.074Z",
+      "bot_checked_at": "2026-12-19T06:11:33.034Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/portkey-gateway/"
     }
   ],

@@ -1,0 +1,36 @@
+id: volcengine-ark
+name: Volcengine Ark
+category: llm-api
+url: https://www.volcengine.com
+summary: Free trial inference quota for new Volcengine Ark users, applied per model.
+summary_i18n:
+  id: Kuota inferensi trial gratis untuk pengguna baru Volcengine Ark, dihitung per model.
+free_type: trial
+limits: Trial inference quota per model; amount in console; excludes plugins and knowledge base
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Quota is calculated per model and shared under the main account. It covers online inference tokens only.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.volcengine.com/docs/82379/1399514
+  quote: 方舟为新用户提供免费推理试用额度
+  checked: '2026-12-19'
+- url: https://docs.volcengine.com/docs/82379/1399514
+  quote: 免费额度仅适用于抵扣按 token 后付费产生的在线推理费用，不能抵扣使用各类插件、知识库等产生的费用。
+  checked: '2026-12-19'
+- url: https://docs.volcengine.com/docs/82379/1399514
+  quote: 免费推理额度，不同模型分别计算，主账号下共享。
+  checked: '2026-12-19'

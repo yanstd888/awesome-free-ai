@@ -14,6 +14,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-aethercomputee",
+      "url": "https://api.aethercomputee.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "aethercomputee",
+      "name": "AetherComputee",
+      "note": "Free monthly token allowance for hosted models through an OpenAI-compatible API. Limits: 50M tokens/month; 5M daily claim; 5 RPM and 5 concurrent requests. Signup: https://aethercomputee.com",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-aihubmix",
       "url": "https://aihubmix.com/v1",
       "api": [],
@@ -62,6 +74,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-bytez",
+      "url": "https://api.bytez.com/models/v2/openai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "bytez",
+      "name": "Bytez",
+      "note": "Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. Limits: $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B. Signup: https://bytez.com",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-cheapllm",
       "url": "https://cheapllm.shop/v1",
       "api": [],
@@ -70,30 +94,6 @@
       "prefix": "cheapllm",
       "name": "CheapLLM",
       "note": "qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. Limits: qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context. Signup: https://cheapllm.shop/",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-dahl-inference",
-      "url": "https://inference.dahl.global/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "dahl-inference",
-      "name": "Dahl Inference",
-      "note": "First 100 million tokens are free, no card required; then usage is paid. Limits: 100M tokens one-time; no card. Signup: https://inference.dahl.global/",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-free-ai",
-      "url": "https://api.free.ai/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "free-ai",
-      "name": "Free.ai",
-      "note": "OpenAI-compatible API with a free daily token pool on self-hosted models. Limits: Free: 30K tokens/day; monthly request cap depends on plan. Signup: https://free.ai",
       "type": "openai-compatible",
       "apiType": "chat"
     }

@@ -1,0 +1,27 @@
+id: "unstructured"
+name: "Unstructured"
+category: "embeddings-rag"
+url: "https://unstructured.io/"
+summary: "Document ingestion API for RAG with a one-time $150 credit and no card required."
+free_type: credits
+limits: "Personal: $150 one-time credit, no card; Team $0.01/page with no free credit"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "The $150 credit is one-time; the Team plan has no free credit."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://unstructured.io/pricing"
+  quote: "$150 in credit, one time. No card required."
+  checked: '2026-12-19'

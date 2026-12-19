@@ -1,0 +1,40 @@
+id: meganova
+name: MegaNova
+category: llm-api
+url: https://meganova.ai
+summary: Free Tier 1 access to smaller hosted models without a credit card.
+summary_i18n:
+  id: Akses gratis Tier 1 ke model hosted yang lebih kecil tanpa kartu kredit.
+free_type: permanent
+limits: Tier 1 free; models under 100B; free daily quota, amount not published
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.meganova.ai/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: The homepage mentions a free daily quota on selected models but publishes no number. Models endpoint answered 200 without a key.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.meganova.ai/tiers
+  quote: Free registration — no credit card required
+  checked: '2026-12-19'
+- url: https://docs.meganova.ai/tiers
+  quote: Free Access Models (<100B), including Manta Mini
+  checked: '2026-12-19'
+- url: https://meganova.ai
+  quote: MegaNova Cloud — free daily quota on selected models
+  checked: '2026-12-19'

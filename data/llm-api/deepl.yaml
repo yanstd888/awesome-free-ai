@@ -1,0 +1,42 @@
+id: deepl
+name: DeepL API
+category: llm-api
+url: https://www.deepl.com
+summary: One-time free character allowance for the DeepL translation API.
+summary_i18n:
+  id: Jatah karakter gratis one-time untuk API terjemahan DeepL.
+free_type: trial
+limits: 1M characters one-time; 1 API key; 1 glossary; 30-day audit logs
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Developer API trial; web translator access is not included.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://www.deepl.com/en/pro-api
+  quote: '- One-time credit of 1 million characters
+
+    - Create and manage 1 API key
+
+    - 1 glossary
+
+    - 1 style rule list
+
+    - Write Pro
+
+    - 30 days of audit logs'
+  checked: '2026-12-19'
+- url: https://www.deepl.com/en/pro-api
+  quote: Developer does not include access to the web translator.
+  checked: '2026-12-19'

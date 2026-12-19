@@ -1,0 +1,32 @@
+id: "gpt4all"
+name: "GPT4All"
+category: "local"
+url: "https://www.nomic.ai/gpt4all"
+summary: "Open-source desktop app for running local LLMs offline, with no API key or GPU required."
+free_type: open-source
+limits: "No service quota: local desktop app; free to run on CPU or GPU"
+access:
+- app
+requires:
+  account: false
+  credit_card: false
+  phone: null
+open_source:
+  license: "MIT"
+  repo: "https://github.com/nomic-ai/gpt4all"
+commercial_use: true
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "MIT licensed; runs locally without an API key."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt"
+  quote: "Copyright (c) 2023 Nomic, Inc."
+  checked: '2026-12-19'
+- url: "https://github.com/nomic-ai/gpt4all/blob/main/LICENSE.txt"
+  quote: "Permission is hereby granted, free of charge"
+  checked: '2026-12-19'

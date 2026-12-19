@@ -1,0 +1,35 @@
+id: plamo
+name: PLaMo
+category: llm-api
+url: https://plamo.preferredai.jp
+summary: Free plan for PLaMo models, including zero-cost trial models with published limits.
+summary_i18n:
+  id: Plan gratis untuk model PLaMo, termasuk model trial tanpa biaya dengan batas resmi.
+free_type: permanent
+limits: Free plan; fin-beta free; translate-trial free until 2027-01-31
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: On the Free plan, input and output are stored and used for training in every feature.
+ninerouterx_id: null
+affiliation: none
+notes: Free-plan data is used for training. The API endpoint did not respond from this network.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.plamo.preferredai.jp/en/pricing
+  quote: '`plamo-3.0-fin-beta`, a trial model for financial questions, has no input or output token charge on any plan.'
+  checked: '2026-12-19'
+- url: https://docs.plamo.preferredai.jp/en/pricing
+  quote: '`plamo-3.0-translate-trial` costs 0 yen for input and output on all plans until January 31, 2027'
+  checked: '2026-12-19'
+- url: https://docs.plamo.preferredai.jp/en/pricing
+  quote: On the Free plan, input and output are stored and used for training in every feature.
+  checked: '2026-12-19'

@@ -1,0 +1,29 @@
+id: sarvam
+name: Sarvam
+category: audio
+url: https://www.sarvam.ai
+summary: Signup credits for Sarvam's speech and language APIs, then usage-based pricing.
+summary_i18n:
+  id: Kredit pendaftaran untuk API suara dan bahasa Sarvam, lalu harga berbasis pemakaian.
+free_type: trial
+limits: INR 100 signup credits; then pay-as-you-go
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Credits are universal across supported APIs.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://www.sarvam.ai/api-pricing
+  quote: You'll receive ₹100 worth of free credits on signup. Once these credits are used, you can add more credits whenever you need them.
+  checked: '2026-12-19'

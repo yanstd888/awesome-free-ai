@@ -1,0 +1,42 @@
+id: health-vietnam
+name: Health Vietnam
+category: agents
+url: https://github.com/healthvietnam/healthvietnam.com
+summary: Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server.
+free_type: open-source
+limits: null
+access:
+  - web
+  - api
+requires:
+  account: false
+  credit_card: false
+  phone: false
+api:
+  openai_compatible: false
+  base_url: https://healthvietnam.com/mcp
+  keyless: true
+  models_endpoint_public: false
+open_source:
+  license: CC-BY-4.0
+  repo: https://github.com/healthvietnam/healthvietnam.com
+tags:
+  - healthcare
+  - medical
+  - nutrition
+  - mcp
+  - skills
+tos: ok
+data_use: Browser calculators run client-side; remote MCP queries are processed server-side without accounts so users should not submit identifiable PHI.
+affiliation: none
+notes: Exposes 5 installable SKILL.md files, 11 read-only MCP tools at https://healthvietnam.com/mcp, and 16 core web calculators across 15 directory languages. Submitted by the Health Vietnam team.
+status: unverified
+last_verified: null
+added: '2026-12-19'
+evidence:
+  - url: https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/LICENSE
+    note: CC-BY-4.0 license covering the public repository, medical skills, and documentation.
+    checked: '2026-12-19'
+  - url: https://raw.githubusercontent.com/healthvietnam/healthvietnam.com/main/mcp/README.md
+    note: Zero-auth read-only Streamable HTTP Remote MCP endpoint documentation listing all 11 tools.
+    checked: '2026-12-19'

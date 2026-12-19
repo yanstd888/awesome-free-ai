@@ -1,0 +1,35 @@
+id: audio-visualizer-online-transcriber
+name: Audio Visualizer Online — Local Audio Transcriber
+category: audio
+url: https://audiovisualizeronline.com/audio-transcriber
+summary: Browser-local Whisper speech-to-text tool that transcribes audio files and mic recordings to TXT, SRT, VTT, and LRC without uploads.
+free_type: permanent
+limits: "Runs locally in the browser; no file-count or monthly minute cap published"
+access:
+- web
+requires:
+  account: false
+  credit_card: false
+  phone: false
+tos: ok
+data_use: Audio is processed locally in the browser with zero server uploads.
+tags:
+- speech-to-text
+- whisper
+- local
+- srt
+affiliation: none
+notes: Maintainer disclosure — submitted by the tool author. Runs Whisper locally in the browser with no login or upload requirement.
+watch:
+  url: https://audiovisualizeronline.com/audio-transcriber
+  contains:
+  - 100% Local Whisper AI
+  - Zero Upload
+status: unverified
+last_verified: null
+added: '2026-12-16'
+evidence:
+- url: https://audiovisualizeronline.com/audio-transcriber
+  quote: "100% Local Whisper AI Zero Upload · No Login · Export TXT/SRT/VTT/LRC"
+  note: Tool page header confirming free local browser Whisper transcription with zero upload and no login.
+  checked: '2026-12-16'

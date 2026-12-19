@@ -1,0 +1,28 @@
+id: token-harbor
+name: "Token Harbor"
+category: llm-api
+url: https://tokenharbor.ai/
+summary: "Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API."
+free_type: permanent
+limits: "Free allowance resets every rolling 7 days; amount not published"
+access: [api]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+tos: caution
+affiliation: none
+notes: "Rotating model lineup; free allowance amount is not published. No card required."
+watch:
+  url: https://tokenharbor.ai/pricing
+  contains: ["Free allowance on a rolling 7-day period"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://tokenharbor.ai/pricing
+    quote: "Free allowance on a rolling 7-day period"
+    checked: '2026-12-19'
+  - url: https://tokenharbor.ai/pricing
+    quote: "No card required."
+    checked: '2026-12-19'

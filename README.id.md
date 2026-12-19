@@ -24,7 +24,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ```text
 AWESOME FREE AI                           2026-12-19
 ----------------------------------------------------
- 63  API LLM                                   $0.00
+ 72  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  22  Agent coding dan IDE                      $0.00
  17  Pembuatan gambar                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-19
   6  Hosting aplikasi AI                       $0.00
   6  Gateway dan router                        $0.00
 ----------------------------------------------------
-210  layanan, semuanya bersumber
-203  diverifikasi manusia
+219  layanan, semuanya bersumber
+211  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 210 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 219 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -89,7 +89,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 63 layanan. 30 bawaan 9RouterX. 63 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 72 layanan. 30 bawaan 9RouterX. 71 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -99,11 +99,14 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [AIHubMix](https://awesome-free-ai.yanstd.dev/s/aihubmix/) | 41 model gratis; 10 panggilan uji, lalu kuota harian setelah top-up $1 sekali. | 10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day | tanpa kartu | format OpenAI | file impor | 2026-12-18 |
 | [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/) | Paket gratis dengan jatah kredit harian untuk API, tugas agent, dan chat browser. | 15 RPM, 20K tokens/minute, 20K tokens/day | kartu | format OpenAI | bawaan | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/) | Kuota token gratis per model Qwen untuk akun baru. | 1M tokens per model, valid 90 days | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
+| [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/) | Complimentary Token Lab API points for AMD Developer Program members. | Complimentary Token Lab points; amount not published | belum diketahui |  |  | 2026-12-19 |
 | [AnyAPI](https://awesome-free-ai.yanstd.dev/s/anyapi/) | Gateway API terpadu dengan paket gratis 100K token per hari. | Free: 100K AnyTokens/day; all free models | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [API Airforce](https://awesome-free-ai.yanstd.dev/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/) | Jatah token gratis bulanan untuk model chat terbuka yang di-host di UE. | 3M free tokens every 30 days, shared across 10 models | kartu | format OpenAI | file impor | 2026-12-16 |
+| [Baichuan AI](https://awesome-free-ai.yanstd.dev/s/baichuan-ai/) | Signup credit for Baichuan 2 Turbo tokens, valid for three months. | CNY 80 signup credit (~10M Baichuan 2 Turbo tokens), valid 3 months | belum diketahui |  |  | 2026-12-19 |
 | [Baseten](https://awesome-free-ai.yanstd.dev/s/baseten/) | Workspace baru mendapat kredit uji dan deployment; tidak ada paket gratis permanen. | tidak dipublikasikan | belum diketahui |  | bawaan | 2026-12-16 |
 | [BazaarLink](https://awesome-free-ai.yanstd.dev/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models | tanpa kartu | format OpenAI | bawaan | 2026-12-18 |
+| [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free API credit for uncensored model inference with zero prompt retention. | $0.20 one-time API credit | belum diketahui |  |  | 2026-12-19 |
 | [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Model chat gratis dengan batas per IP, tanpa wallet atau pembayaran. | 10 requests/minute and 100/hour per IP on free chat models | tanpa daftar | format OpenAI | file impor | 2026-12-18 |
 | [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | API inferensi dengan kredit uji coba gratis $5 dan batas laju berbasis token. | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [CheapLLM](https://awesome-free-ai.yanstd.dev/s/cheapllm/) | qwen4-35b-a3b gratis tanpa batas per jam; model DeepSeek hanya pakai kredit. | qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context | belum diketahui | format OpenAI | file impor | 2026-12-18 |
@@ -129,6 +132,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Merkium](https://awesome-free-ai.yanstd.dev/s/merkium/) | Charon dan Neptune gratis; tanpa kartu kredit atau langkah billing. | 30 requests/minute per API key; Charon and Neptune are free | tanpa kartu | format OpenAI | file impor | 2026-12-18 |
 | [Mixlayer](https://awesome-free-ai.yanstd.dev/s/mixlayer/) | Akses model gratis tanpa saldo prabayar; model berbayar memakai kredit akun. | Not published; free models need no prepaid credit | belum diketahui |  |  | 2026-12-18 |
 | [ModelScope API-Inference](https://awesome-free-ai.yanstd.dev/s/modelscope/) | Inferensi API gratis untuk pengguna terdaftar pada model terbuka pilihan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
+| [Munito](https://awesome-free-ai.yanstd.dev/s/munito/) | Free tier for phone-verified accounts on a hosted model API. | Free tier for a verified phone number while capacity lasts; amount not published | nomor HP |  |  | 2026-12-19 |
 | [Nebius Token Factory](https://awesome-free-ai.yanstd.dev/s/nebius/) | Nebius Token Factory melayani model terbuka; kredit AI Cloud tersedia lewat AI Builder Program. | $25 in AI Cloud credits via the AI Builder Program | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [NLP Cloud](https://awesome-free-ai.yanstd.dev/s/nlp-cloud/) | Akun baru dapat kredit gratis $15 di paket pay-as-you-go. | $15 one-time credit | belum diketahui |  |  | 2026-12-18 |
 | [NovAI](https://awesome-free-ai.yanstd.dev/s/novai/) | Lima model Tiongkok gratis via endpoint OpenAI-compatible: 10 panggilan/hari, 5/menit. | 10 free-model calls/day; 5 requests/minute; no card, deposit or phone | tanpa kartu | format OpenAI | file impor | 2026-12-18 |
@@ -143,19 +147,24 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Plugsky](https://awesome-free-ai.yanstd.dev/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | tanpa kartu | format OpenAI | file impor | 2026-12-17 |
 | [Pollinations (text)](https://awesome-free-ai.yanstd.dev/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Regolo.ai](https://awesome-free-ai.yanstd.dev/s/regolo-ai/) | Trial gratis 30 hari: 1 juta token/hari, semua model core, tanpa kartu kredit. | 30 days; 1M tokens/day; stricter rate limits; no card | tanpa kartu |  |  | 2026-12-18 |
+| [Replicate](https://awesome-free-ai.yanstd.dev/s/replicate/) | Free runs on select public models before billing setup is required. | Free runs on select models; billing required after a short allowance | belum diketahui |  |  | 2026-12-19 |
 | [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi. | Not published; daily request limit per organization; no token charges | belum diketahui | format OpenAI | file impor | 2026-12-18 |
 | [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/) | Model ':free' gratis $0, dengan batas 20 permintaan/menit dan 200/hari. | 20 requests/minute and 200 requests/day on ':free' models | belum diketahui | format OpenAI | file impor | 2026-12-18 |
 | [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-19 |
 | [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/) | Jatah token gratis untuk model terbuka ter-host di Eropa. | 1,000,000 tokens for new customers | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | belum diketahui |  |  | 2026-12-18 |
 | [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | tanpa kartu | format OpenAI | bawaan | 2026-12-16 |
+| [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | belum diketahui | format OpenAI | file impor | 2026-12-19 |
 | [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | 250,000,000 tokens/day shared across all free-tier users | tanpa daftar | format OpenAI | file impor | 2026-12-17 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
+| [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | tanpa kartu |  |  | 2026-12-19 |
+| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | belum diketahui |  |  | 2026-12-19 |
 | [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | API kompatibel OpenAI gratis untuk empat model terbuka, 200.000 token per hari, tanpa kartu. | 200,000 tokens/day, 30 requests/minute | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/) | Setiap tim Vercel mendapat kredit AI Gateway $5/bulan untuk model paket gratis. | $5/month credit, free-tier models only | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Z.AI / Zhipu Open Platform](https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/) | GLM-4.7-Flash dan GLM-4.6V-Flash gratis di platform terbuka, termasuk cache. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [Zro MoonMath](https://awesome-free-ai.yanstd.dev/s/zro-moonmath/) | DeepSeek V4.1 Flash gratis tiap hari dengan kuota yang direset; permintaan bisa disimpan. | Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily | belum diketahui |  |  | 2026-12-18 |
+| [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | belum diketahui |  |  | belum |
 
 <a id="chat"></a>
 

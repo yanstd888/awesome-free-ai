@@ -1,0 +1,25 @@
+id: replicate
+name: "Replicate"
+category: llm-api
+url: https://replicate.com/
+summary: "Free runs on select public models before billing setup is required."
+free_type: trial
+limits: "Free runs on select models; billing required after a short allowance"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+notes: "Select models can be run free before billing setup; the free allowance is not quantified."
+watch:
+  url: https://replicate.com/docs/topics/billing
+  contains: ["Free limits", "select models"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://replicate.com/docs/topics/billing
+    quote: "on Replicate for free, but after a bit you’ll be asked to set up billing."
+    checked: '2026-12-19'

@@ -1,0 +1,22 @@
+id: friendli-ai
+name: "FriendliAI"
+category: llm-api
+url: https://friendli.ai/
+summary: "Inference platform offering trial services free for a limited period."
+free_type: trial
+limits: "Trial Services may be free for a limited period; amount not published"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+notes: "Hosted Model APIs are pay-per-token; no free tier is listed on the pricing page."
+status: unverified
+last_verified: null
+added: '2026-12-19'
+evidence:
+  - url: https://friendli.ai/terms-of-service
+    quote: "make Trial Services available at no charge for a limited duration"
+    checked: '2026-12-19'

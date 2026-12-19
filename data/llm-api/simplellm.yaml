@@ -1,0 +1,33 @@
+id: simplellm
+name: "SimpleLLM"
+category: llm-api
+url: https://simplellm.eu/
+summary: "Free models on an OpenAI-compatible API with one concurrent request per account."
+free_type: permanent
+limits: "Free models: 1 concurrent request per account; hourly/daily caps unpublished"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+notes: "Free-model budgets are separate from paid pricing; check GET /v1/rate-limit for current counters."
+watch:
+  url: https://simplellm.eu/docs/limits.html
+  contains: ["Free-model request and token budgets"]
+api:
+  openai_compatible: true
+  base_url: https://api.simplellm.eu/v1
+  keyless: false
+  models_endpoint_public: false
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://simplellm.eu/docs/limits.html
+    quote: "Free-model request and token budgets are separate from paid-model pricing."
+    checked: '2026-12-19'
+  - url: https://simplellm.eu/docs/limits.html
+    quote: "This is one shared slot across all free models and all API keys belonging to that account"
+    checked: '2026-12-19'

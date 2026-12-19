@@ -1,0 +1,27 @@
+id: uncensoredlabs
+name: "UncensoredLabs"
+category: llm-api
+url: https://uncensoredlabs.dev/
+summary: "Free tier for one abliterated model with no daily cap and email verification."
+free_type: trial
+limits: "Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+data_use: "Zero prompt logs."
+affiliation: none
+notes: "Limited-time free tier for qwen4-35b-a3b-abliterated; $0.10 trial credit also offered."
+models: ["qwen4-35b-a3b-abliterated"]
+watch:
+  url: https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated
+  contains: ["no daily cap"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated
+    quote: "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output)."
+    checked: '2026-12-19'

@@ -1,0 +1,25 @@
+id: munito
+name: "Munito"
+category: llm-api
+url: https://munito.ai/
+summary: "Free tier for phone-verified accounts on a hosted model API."
+free_type: permanent
+limits: "Free tier for a verified phone number while capacity lasts; amount not published"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: true
+tos: caution
+affiliation: none
+notes: "Phone verification required; free tier is subject to capacity. Pricing page lists prepaid credits too."
+watch:
+  url: https://docs.munito.ai/pricing
+  contains: ["verified phone number", "free tier"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://docs.munito.ai/pricing
+    quote: "A new account with a verified phone number can use the free tier, when capacity is available."
+    checked: '2026-12-19'

@@ -1,0 +1,26 @@
+id: bf16
+name: "BF16"
+category: llm-api
+url: https://bf16.ai/
+summary: "Free API credit for uncensored model inference with zero prompt retention."
+free_type: credits
+limits: "$0.20 one-time API credit"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+data_use: "No prompt retention or training; only billing and operational metadata is stored."
+affiliation: none
+notes: "Uncensored model inference; homepage says prompts are not retained or used for training."
+watch:
+  url: https://bf16.ai/
+  contains: ["$0.20 in free API credit"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://bf16.ai/
+    quote: "Claim $0.20 in free API credit, grab a key in 20 seconds"
+    checked: '2026-12-19'

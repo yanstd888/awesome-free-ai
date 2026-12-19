@@ -1,0 +1,25 @@
+id: amd-token-lab
+name: "AMD Token Lab"
+category: llm-api
+url: https://developer.amd.com/ai-developer-program/
+summary: "Complimentary Token Lab API points for AMD Developer Program members."
+free_type: trial
+limits: "Complimentary Token Lab points; amount not published"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+notes: "Requires a free AMD AI Developer Program account; points are consumed at each model's rate."
+watch:
+  url: https://developer.amd.com/ai-developer-program/
+  contains: ["Token Lab"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://developer.amd.com/ai-developer-program/
+    quote: "Complimentary compute credits from AMD Developer Cloud or instant API access through Token Lab."
+    checked: '2026-12-19'

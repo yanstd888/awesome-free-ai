@@ -38,6 +38,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-simplellm",
+      "url": "https://api.simplellm.eu/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "simplellm",
+      "name": "SimpleLLM",
+      "note": "Free models on an OpenAI-compatible API with one concurrent request per account. Limits: Free models: 1 concurrent request per account; hourly/daily caps unpublished. Signup: https://simplellm.eu/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-supertoken",
       "url": "https://std.ai.id/v1",
       "api": [],

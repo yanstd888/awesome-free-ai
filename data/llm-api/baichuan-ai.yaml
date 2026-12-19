@@ -1,0 +1,25 @@
+id: baichuan-ai
+name: "Baichuan AI"
+category: llm-api
+url: https://platform.baichuan-ai.com/
+summary: "Signup credit for Baichuan 2 Turbo tokens, valid for three months."
+free_type: credits
+limits: "CNY 80 signup credit (~10M Baichuan 2 Turbo tokens), valid 3 months"
+access: [api]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: caution
+affiliation: none
+notes: "Prices page lists the signup gift; the M3 Plus partner program is application-based."
+watch:
+  url: https://platform.baichuan-ai.com/prices
+  contains: ["免费赠送金", "有效期 3 个月"]
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+  - url: https://platform.baichuan-ai.com/prices
+    quote: "2024 年 5 月 22 日下午起新注册的用户，免费赠送金由 8 元提升至 80 元，相当于Baichuan 2 -Turbo 1000 万 Tokens，有效期 3 个月，账号注册后生效。"
+    checked: '2026-12-19'

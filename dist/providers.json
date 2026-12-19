@@ -137,6 +137,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "amd-token-lab",
+      "name": "AMD Token Lab",
+      "url": "https://developer.amd.com/ai-developer-program/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/amd-token-lab/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Complimentary Token Lab points; amount not published",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "anyapi",
       "name": "AnyAPI",
       "url": "https://anyapi.ai",
@@ -204,6 +226,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "baichuan-ai",
+      "name": "Baichuan AI",
+      "url": "https://platform.baichuan-ai.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/baichuan-ai/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "CNY 80 signup credit (~10M Baichuan 2 Turbo tokens), valid 3 months",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "baseten",
       "name": "Baseten",
       "url": "https://app.baseten.co",
@@ -246,6 +290,28 @@
       "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "bf16",
+      "name": "BF16",
+      "url": "https://bf16.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bf16/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "$0.20 one-time API credit",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "blockrun",
@@ -799,6 +865,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "munito",
+      "name": "Munito",
+      "url": "https://munito.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/munito/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free tier for a verified phone number while capacity lasts; amount not published",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": true
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "nebius",
       "name": "Nebius Token Factory",
       "url": "https://tokenfactory.nebius.com",
@@ -1109,6 +1197,28 @@
       "last_verified": "2026-12-18"
     },
     {
+      "id": "replicate",
+      "name": "Replicate",
+      "url": "https://replicate.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/replicate/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Free runs on select models; billing required after a short allowance",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "requesty",
       "name": "Requesty",
       "url": "https://requesty.ai/",
@@ -1238,6 +1348,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "simplellm",
+      "name": "SimpleLLM",
+      "url": "https://simplellm.eu/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/simplellm/",
+      "signup_url": null,
+      "base_url": "https://api.simplellm.eu/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free models: 1 concurrent request per account; hourly/daily caps unpublished",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "supertoken",
       "name": "SuperToken",
       "url": "https://std.ai.id",
@@ -1280,6 +1412,50 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-16"
+    },
+    {
+      "id": "token-harbor",
+      "name": "Token Harbor",
+      "url": "https://tokenharbor.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/token-harbor/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free allowance resets every rolling 7 days; amount not published",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "uncensoredlabs",
+      "name": "UncensoredLabs",
+      "url": "https://uncensoredlabs.dev/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Zero prompt logs.",
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "upstage",
@@ -1387,6 +1563,28 @@
       "data_use": "Requests using the daily allowance may be retained.",
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "friendli-ai",
+      "name": "FriendliAI",
+      "url": "https://friendli.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/friendli-ai/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Trial Services may be free for a limited period; amount not published",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "unverified",
+      "last_verified": null
     }
   ]
 }

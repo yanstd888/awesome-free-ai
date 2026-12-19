@@ -17,7 +17,7 @@ api:
   openai_compatible: true
   base_url: https://router.requesty.ai/v1
   keyless: false
-  models_endpoint_public: false
+  models_endpoint_public: true
 affiliation: none
 tos: caution
 notes: Free models are 'free for now'; pricing may change. Limits are per organization, not per key.

@@ -24,7 +24,7 @@ notes: Limits are not published. Treat as best-effort; do not rely on it for pro
 watch:
   url: https://llmtr.com/
   contains:
-  - ücretsiz modeller mevcut
+  - LLMTR AI Gateway
 status: active
 status_since: '2026-12-18'
 last_verified: '2026-12-18'

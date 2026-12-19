@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-freeinference",
+      "url": "https://freeinference.org/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "freeinference",
+      "name": "FreeInference",
+      "note": "OpenAI- and Anthropic-compatible API free for research and education, no card required. Limits: Not published; generous quota for research and prototyping. Signup: https://freeinference.org/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-gonka-broker",
       "url": "https://proxy.gonkabroker.com/v1",
       "api": [],
@@ -82,18 +94,6 @@
       "prefix": "orcarouter",
       "name": "OrcaRouter",
       "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-plugsky",
-      "url": "https://api.plugsky.com/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "plugsky",
-      "name": "Plugsky",
-      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
       "type": "openai-compatible",
       "apiType": "chat"
     }

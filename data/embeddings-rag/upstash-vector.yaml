@@ -15,7 +15,7 @@ requires:
   phone: null
 affiliation: none
 tos: ok
-notes: Free DB also caps at 200M vectors x dimensions, 1,536 dims, 100 namespaces and 1GB storage.
+notes: Free DB also caps at 200M vectors x dimensions, 1,536 dims, 100 namespaces and 1GB of data plus metadata.
 watch:
   url: https://upstash.com/pricing/vector
   contains:

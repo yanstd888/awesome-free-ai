@@ -6,7 +6,7 @@ summary: Community-run, open-source text and image generation API that volunteer
 summary_i18n:
   id: API teks dan gambar open-source yang dijalankan sukarelawan secara gratis.
 free_type: permanent
-limits: Not published; queue priority depends on shared worker capacity
+limits: null
 access:
 - api
 - web
@@ -16,7 +16,7 @@ requires:
   phone: null
 affiliation: none
 tos: ok
-notes: Open source and community-run; native REST API, not OpenAI-style. Queue priority depends on worker availability.
+notes: Open source and community-run; native REST API, not OpenAI-style. Queue priority depends on worker availability; no rate limit is published.
 watch:
   url: https://aihorde.net/
   contains:

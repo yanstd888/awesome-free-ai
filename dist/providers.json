@@ -36,7 +36,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "Not published; queue priority depends on shared worker capacity",
+      "limits": null,
       "requires": {
         "account": true,
         "credit_card": null,
@@ -253,19 +253,19 @@
       "url": "https://blockrun.ai/",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/blockrun/",
       "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
+      "base_url": "https://blockrun.ai/api/v1",
+      "openai_compatible": true,
+      "keyless": true,
       "ninerouterx_id": null,
       "free_type": "permanent",
       "limits": "10 requests/minute and 100/hour per IP on free chat models",
       "requires": {
-        "account": true,
+        "account": false,
         "credit_card": false,
         "phone": null
       },
-      "tos": "ok",
-      "data_use": null,
+      "tos": "caution",
+      "data_use": "Free models are served on free tiers whose terms may let the host use prompts to improve its service",
       "status": "active",
       "last_verified": "2026-12-18"
     },
@@ -964,7 +964,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "Not published; free while the API runs as a research showcase",
+      "limits": "5 req/s, 200 req/min (instruction); OCR 2/s, 20/min; ASR 100/min",
       "requires": {
         "account": true,
         "credit_card": null,

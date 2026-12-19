@@ -198,7 +198,7 @@
         "id": "API teks dan gambar open-source yang dijalankan sukarelawan secara gratis."
       },
       "free_type": "permanent",
-      "limits": "Not published; queue priority depends on shared worker capacity",
+      "limits": null,
       "access": [
         "api",
         "web"
@@ -210,7 +210,7 @@
       },
       "affiliation": "none",
       "tos": "ok",
-      "notes": "Open source and community-run; native REST API, not OpenAI-style. Queue priority depends on worker availability.",
+      "notes": "Open source and community-run; native REST API, not OpenAI-style. Queue priority depends on worker availability; no rate limit is published.",
       "watch": {
         "url": "https://aihorde.net/",
         "contains": [
@@ -728,13 +728,13 @@
         "api"
       ],
       "requires": {
-        "account": true,
+        "account": false,
         "credit_card": false,
         "phone": null
       },
       "affiliation": "none",
-      "tos": "ok",
-      "notes": "OpenAI-style /v1 endpoints; free models are those listed with billing_mode 'free'. No wallet needed for them.",
+      "tos": "caution",
+      "notes": "No signup, key or wallet needed. Free capacity is borrowed; a busy model may be replaced by another free model.",
       "watch": {
         "url": "https://blockrun.ai/docs/api-reference/rate-limits",
         "contains": [
@@ -752,6 +752,13 @@
           "checked": "2026-12-18"
         }
       ],
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://blockrun.ai/api/v1",
+        "keyless": true,
+        "models_endpoint_public": true
+      },
+      "data_use": "Free models are served on free tiers whose terms may let the host use prompts to improve its service",
       "display_status": "active",
       "bot_checked_at": null,
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/blockrun/"
@@ -1860,7 +1867,7 @@
       "watch": {
         "url": "https://llmtr.com/",
         "contains": [
-          "ücretsiz modeller mevcut"
+          "LLMTR AI Gateway"
         ]
       },
       "status": "active",
@@ -2388,7 +2395,7 @@
         "id": "API LLM Thailand gratis sebagai research showcase; data penggunaan dikumpulkan provider."
       },
       "free_type": "permanent",
-      "limits": "Not published; free while the API runs as a research showcase",
+      "limits": "5 req/s, 200 req/min (instruction); OCR 2/s, 20/min; ASR 100/min",
       "access": [
         "api"
       ],
@@ -2420,6 +2427,21 @@
         {
           "url": "https://docs.opentyphoon.ai/en/faq/",
           "quote": "Yes, we are collecting usage data from the Typhoon API.",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://docs.opentyphoon.ai/en/rate-limits",
+          "quote": "| typhoon-v2.5-30b-a3b-instruct | 5 | 200 |",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://docs.opentyphoon.ai/en/rate-limits",
+          "quote": "| typhoon-ocr | 2 | 20 |",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://docs.opentyphoon.ai/en/rate-limits",
+          "quote": "| typhoon-asr-realtime | n/a | 100 |",
           "checked": "2026-12-18"
         }
       ],
@@ -2750,7 +2772,7 @@
         "openai_compatible": true,
         "base_url": "https://router.requesty.ai/v1",
         "keyless": false,
-        "models_endpoint_public": false
+        "models_endpoint_public": true
       },
       "affiliation": "none",
       "tos": "caution",
@@ -6120,7 +6142,7 @@
       },
       "affiliation": "none",
       "tos": "ok",
-      "notes": "Credits renew monthly. Commercial use license starts on the Pro plan.",
+      "notes": "Credits renew monthly. Commercial use needs a paid plan, from $5 a month.",
       "watch": {
         "url": "https://cartesia.ai/pricing",
         "contains": [
@@ -6138,6 +6160,7 @@
           "checked": "2026-12-18"
         }
       ],
+      "commercial_use": false,
       "display_status": "active",
       "bot_checked_at": null,
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cartesia/"
@@ -6930,7 +6953,7 @@
       },
       "affiliation": "none",
       "tos": "ok",
-      "notes": "Free DB also caps at 200M vectors x dimensions, 1,536 dims, 100 namespaces and 1GB storage.",
+      "notes": "Free DB also caps at 200M vectors x dimensions, 1,536 dims, 100 namespaces and 1GB of data plus metadata.",
       "watch": {
         "url": "https://upstash.com/pricing/vector",
         "contains": [
@@ -7960,7 +7983,7 @@
       "watch": {
         "url": "https://www.browserbase.com/pricing",
         "contains": [
-          "1browser hour"
+          "1 browser hour"
         ]
       },
       "status": "active",
@@ -7970,12 +7993,12 @@
       "evidence": [
         {
           "url": "https://www.browserbase.com/pricing",
-          "quote": "3concurrent browsers",
+          "quote": "3 concurrent browsers",
           "checked": "2026-12-18"
         },
         {
           "url": "https://www.browserbase.com/pricing",
-          "quote": "1browser hour",
+          "quote": "1 browser hour",
           "checked": "2026-12-18"
         }
       ],
@@ -8322,7 +8345,7 @@
       },
       "affiliation": "none",
       "tos": "ok",
-      "notes": "The Build plan is $5/month with a card; free MCP web search is separate.",
+      "notes": "Build gives $5 free monthly with a card on file plus up to $80 at signup; free MCP web search is separate.",
       "watch": {
         "url": "https://parallel.ai/pricing",
         "contains": [

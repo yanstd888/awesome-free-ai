@@ -15,7 +15,7 @@ requires:
   phone: null
 affiliation: none
 tos: ok
-notes: Credits renew monthly. Commercial use license starts on the Pro plan.
+notes: Credits renew monthly. Commercial use needs a paid plan, from $5 a month.
 watch:
   url: https://cartesia.ai/pricing
   contains:
@@ -28,3 +28,4 @@ evidence:
 - url: https://cartesia.ai/pricing
   quote: 20K credits / month
   checked: '2026-12-18'
+commercial_use: false

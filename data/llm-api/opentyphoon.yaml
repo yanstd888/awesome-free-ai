@@ -6,7 +6,7 @@ summary: Thai LLM API free to use as a research showcase, with usage data collec
 summary_i18n:
   id: API LLM Thailand gratis sebagai research showcase; data penggunaan dikumpulkan provider.
 free_type: permanent
-limits: Not published; free while the API runs as a research showcase
+limits: 5 req/s, 200 req/min (instruction); OCR 2/s, 20/min; ASR 100/min
 access:
 - api
 requires:
@@ -31,4 +31,13 @@ evidence:
   checked: '2026-12-18'
 - url: https://docs.opentyphoon.ai/en/faq/
   quote: Yes, we are collecting usage data from the Typhoon API.
+  checked: '2026-12-18'
+- url: https://docs.opentyphoon.ai/en/rate-limits
+  quote: '| typhoon-v2.5-30b-a3b-instruct | 5 | 200 |'
+  checked: '2026-12-18'
+- url: https://docs.opentyphoon.ai/en/rate-limits
+  quote: '| typhoon-ocr | 2 | 20 |'
+  checked: '2026-12-18'
+- url: https://docs.opentyphoon.ai/en/rate-limits
+  quote: '| typhoon-asr-realtime | n/a | 100 |'
   checked: '2026-12-18'

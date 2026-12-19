@@ -50,6 +50,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-blockrun",
+      "url": "https://blockrun.ai/api/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "blockrun",
+      "name": "BlockRun",
+      "note": "Free-tier chat models with per-IP limits and no wallet or payment required. Limits: 10 requests/minute and 100/hour per IP on free chat models. Signup: https://blockrun.ai/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-cheapllm",
       "url": "https://cheapllm.shop/v1",
       "api": [],
@@ -82,18 +94,6 @@
       "prefix": "free-ai",
       "name": "Free.ai",
       "note": "OpenAI-compatible API with a free daily token pool on self-hosted models. Limits: Free: 30K tokens/day; monthly request cap depends on plan. Signup: https://free.ai",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-freeinference",
-      "url": "https://freeinference.org/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "freeinference",
-      "name": "FreeInference",
-      "note": "OpenAI- and Anthropic-compatible API free for research and education, no card required. Limits: Not published; generous quota for research and prototyping. Signup: https://freeinference.org/",
       "type": "openai-compatible",
       "apiType": "chat"
     }

@@ -10,12 +10,12 @@ limits: 10 requests/minute and 100/hour per IP on free chat models
 access:
 - api
 requires:
-  account: true
+  account: false
   credit_card: false
   phone: null
 affiliation: none
-tos: ok
-notes: OpenAI-style /v1 endpoints; free models are those listed with billing_mode 'free'. No wallet needed for them.
+tos: caution
+notes: No signup, key or wallet needed. Free capacity is borrowed; a busy model may be replaced by another free model.
 watch:
   url: https://blockrun.ai/docs/api-reference/rate-limits
   contains:
@@ -28,3 +28,9 @@ evidence:
 - url: https://blockrun.ai/docs/api-reference/rate-limits
   quote: 10 req / minute and 100 req / hour per IP
   checked: '2026-12-18'
+api:
+  openai_compatible: true
+  base_url: https://blockrun.ai/api/v1
+  keyless: true
+  models_endpoint_public: true
+data_use: Free models are served on free tiers whose terms may let the host use prompts to improve its service

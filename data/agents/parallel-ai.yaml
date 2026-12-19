@@ -15,7 +15,7 @@ requires:
   phone: null
 affiliation: none
 tos: ok
-notes: The Build plan is $5/month with a card; free MCP web search is separate.
+notes: Build gives $5 free monthly with a card on file plus up to $80 at signup; free MCP web search is separate.
 watch:
   url: https://parallel.ai/pricing
   contains:

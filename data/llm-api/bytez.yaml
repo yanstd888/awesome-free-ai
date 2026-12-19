@@ -1,0 +1,48 @@
+id: bytez
+name: Bytez
+category: llm-api
+url: https://bytez.com
+summary: Recurring free credit for serverless open and closed model APIs, refreshed every four weeks.
+summary_i18n:
+  id: Kredit gratis berulang untuk API model open dan closed, diperbarui tiap empat minggu.
+free_type: credits
+limits: $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.bytez.com/models/v2/openai/v1
+  keyless: false
+  models_endpoint_public: false
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Credits expire four weeks after they are granted. Models endpoint returned 401 without a key.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.bytez.com/model-api/docs/billing
+  quote: '$0 / month - Get $1 in free credits
+
+
+    - Run open models up to 7B parameters
+
+    - Access all closed model providers
+
+    - 1 concurrent request (open models)
+
+    - 10 requests/second (closed models)
+
+    - Credits refresh every 4 weeks'
+  checked: '2026-12-19'
+- url: https://docs.bytez.com/model-api/docs/billing
+  quote: Credits expire 4 weeks after purchase.
+  checked: '2026-12-19'

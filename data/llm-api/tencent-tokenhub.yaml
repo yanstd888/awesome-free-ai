@@ -1,0 +1,36 @@
+id: tencent-tokenhub
+name: Tencent TokenHub
+category: llm-api
+url: https://cloud.tencent.com.cn
+summary: Free one-year token quota for language models on Tencent TokenHub, shared across models.
+summary_i18n:
+  id: Kuota token gratis satu tahun untuk model bahasa Tencent TokenHub, dibagi antar model.
+free_type: trial
+limits: 1M tokens per language model, valid 1 year; shared across models; one claim per model
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Quota applies per main account and is shared across all models under it. Each model can be claimed once.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://cloud.tencent.com.cn/document/product/1823/130053
+  quote: 所有语言模型均提供 100 万 Tokens 的免费体验额度，有效期 1 年。
+  checked: '2026-12-19'
+- url: https://cloud.tencent.com.cn/document/product/1823/130053
+  quote: 免费额度在主账号维度生效，同一账号下的所有模型共享额度。
+  checked: '2026-12-19'
+- url: https://cloud.tencent.com.cn/document/product/1823/130053
+  quote: 免费体验包每个账号每个模型仅可领取一次。
+  checked: '2026-12-19'

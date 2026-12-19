@@ -1,0 +1,29 @@
+id: "sightengine"
+name: "Sightengine"
+category: "image"
+url: "https://sightengine.com/"
+summary: "Image and video moderation API with 2,000 free operations every month."
+free_type: permanent
+limits: "Free: 2,000 operations/month, max 500/day"
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Covers image, video, OCR and AI-content detection endpoints."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://sightengine.com/pricing"
+  quote: "2,000operations / month"
+  checked: '2026-12-19'
+- url: "https://sightengine.com/pricing"
+  quote: "(max 500/day)"
+  checked: '2026-12-19'

@@ -1,0 +1,39 @@
+id: ibm-watsonx-ai
+name: IBM watsonx.ai
+category: llm-api
+url: https://www.ibm.com/products/watsonx-ai
+summary: Free Lite plan for IBM watsonx.ai with monthly token, compute, and document-processing quotas.
+summary_i18n:
+  id: Plan Lite gratis untuk IBM watsonx.ai dengan kuota token, komputasi, dan pemrosesan dokumen bulanan.
+free_type: permanent
+limits: 300k tokens/month; 20 CUH/month; 100 document pages/month; 2 requests/second
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Lite is a free plan with limited capacity; quotas are listed per plan ID. No OpenAI-compatible base URL is documented here.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx
+  quote: 300,000 tokens per month
+  checked: '2026-12-19'
+- url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx
+  quote: 20 CUH per month
+  checked: '2026-12-19'
+- url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx
+  quote: 100 pages per month
+  checked: '2026-12-19'
+- url: https://dataplatform.cloud.ibm.com/docs/content/wsj/getting-started/wml-plans.html?context=wx
+  quote: 2 inference requests per second
+  checked: '2026-12-19'

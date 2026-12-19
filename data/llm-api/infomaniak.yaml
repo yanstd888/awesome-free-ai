@@ -1,0 +1,33 @@
+id: infomaniak
+name: Infomaniak AI Services
+category: llm-api
+url: https://www.infomaniak.com
+summary: One-month free credit for Infomaniak's hosted AI services.
+summary_i18n:
+  id: Kredit gratis satu bulan untuk layanan AI hosted Infomaniak.
+free_type: trial
+limits: 1M credits for one month; credit card required
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: true
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: The credit is valid for one month; API access requires a card.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://www.infomaniak.com/en/support/faq/2845/ai-services-discover-the-sovereign-ai-platform-and-its-usage-modes
+  quote: One million free credits allow you to test the service without commitment for one month.
+  checked: '2026-12-19'
+- url: https://www.infomaniak.com/en/support/faq/2845/ai-services-discover-the-sovereign-ai-platform-and-its-usage-modes
+  quote: A credit card is required to start using the API.
+  checked: '2026-12-19'

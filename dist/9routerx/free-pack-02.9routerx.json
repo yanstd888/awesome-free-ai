@@ -2,6 +2,30 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-dahl-inference",
+      "url": "https://inference.dahl.global/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "dahl-inference",
+      "name": "Dahl Inference",
+      "note": "First 100 million tokens are free, no card required; then usage is paid. Limits: 100M tokens one-time; no card. Signup: https://inference.dahl.global/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-free-ai",
+      "url": "https://api.free.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "free-ai",
+      "name": "Free.ai",
+      "note": "OpenAI-compatible API with a free daily token pool on self-hosted models. Limits: Free: 30K tokens/day; monthly request cap depends on plan. Signup: https://free.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-freeinference",
       "url": "https://freeinference.org/v1",
       "api": [],
@@ -38,6 +62,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-xfyun-spark",
+      "url": "https://spark-api-open.xf-yun.com/v1/",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "xfyun-spark",
+      "name": "iFlytek Spark",
+      "note": "Free quota for iFlytek Spark's OpenAI-compatible HTTP API, with Spark Lite free. Limits: Spark Lite free; free quota for other models must be claimed; amount not published. Signup: https://www.xfyun.c",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-inpherio",
       "url": "https://inpherio.co.uk/v1",
       "api": [],
@@ -50,50 +86,14 @@
       "apiType": "chat"
     },
     {
-      "prov": "openai-compatible-chat-llmtr",
-      "url": "https://llmtr.com/v1",
+      "prov": "openai-compatible-chat-kado",
+      "url": "https://api.kado.so/v1",
       "api": [],
       "keys": [],
       "models": "free",
-      "prefix": "llmtr",
-      "name": "LLMTR",
-      "note": "Turkish LLM gateway with a free model catalog; exact rate limits are not published. Limits: Not published; free models listed in the catalog. Signup: https://llmtr.com/",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-merkium",
-      "url": "https://chat.merkium.nl/api/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "merkium",
-      "name": "Merkium",
-      "note": "Charon and Neptune are free; no credit card or billing step required. Limits: 30 requests/minute per API key; Charon and Neptune are free. Signup: https://www.merkium.nl/",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-novai",
-      "url": "https://aiapi-pro.com/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "novai",
-      "name": "NovAI",
-      "note": "Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute. Limits: 10 free-model calls/day; 5 requests/minute; no card, deposit or phone. Signup: https://aiap",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-orcarouter",
-      "url": "https://api.orcarouter.ai/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "orcarouter",
-      "name": "OrcaRouter",
-      "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
+      "prefix": "kado",
+      "name": "Kado",
+      "note": "Permanent free LLM gateway with a daily request and token cap and no paid tier. Limits: 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day. Signup: https://kado.so",
       "type": "openai-compatible",
       "apiType": "chat"
     }

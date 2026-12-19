@@ -1,0 +1,40 @@
+id: kado
+name: Kado
+category: llm-api
+url: https://kado.so
+summary: Permanent free LLM gateway with a daily request and token cap and no paid tier.
+summary_i18n:
+  id: Gateway LLM gratis permanen dengan batas harian request dan token, tanpa tier bayar.
+free_type: permanent
+limits: 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.kado.so/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: true
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: No credit card and no paid tier; commercial use is allowed. Models endpoint answered 200 without a key.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://kado.so/docs/products/llm
+  quote: Managed Free is a **permanent $0 free tier with no credit card required** (there is no paid tier).
+  checked: '2026-12-19'
+- url: https://kado.so/docs/products/llm
+  quote: 60 requests / min
+  checked: '2026-12-19'
+- url: https://kado.so/docs/products/llm
+  quote: 1,000 requests or 2M effective tokens / UTC day
+  checked: '2026-12-19'

@@ -1,0 +1,37 @@
+id: aethercomputee
+name: AetherComputee
+category: llm-api
+url: https://aethercomputee.com
+summary: Free monthly token allowance for hosted models through an OpenAI-compatible API.
+summary_i18n:
+  id: Token gratis bulanan untuk model hosted lewat API OpenAI-compatible.
+free_type: permanent
+limits: 50M tokens/month; 5M daily claim; 5 RPM and 5 concurrent requests
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.aethercomputee.com/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Free plan has a 50M monthly cap; claim 5M daily in the console. Models endpoint answered 200 without a key.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://aethercomputee.com/docs
+  quote: '**Free Tier** | $0.00 / mo | 50M Tokens / mo (Claim 5M Daily in Console) | 50M Monthly Cap | **5 RPM** (5 Concurrent)'
+  checked: '2026-12-19'
+- url: https://aethercomputee.com/docs
+  quote: https://api.aethercomputee.com/v1
+  checked: '2026-12-19'

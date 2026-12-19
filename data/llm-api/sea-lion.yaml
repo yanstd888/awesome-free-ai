@@ -1,0 +1,37 @@
+id: sea-lion
+name: SEA-LION
+category: llm-api
+url: https://sea-lion.ai
+summary: Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute.
+summary_i18n:
+  id: Akses API gratis ke model SEA-LION untuk proof-of-concept, dibatasi 10 request per menit.
+free_type: permanent
+limits: 10 requests/minute; proof-of-concept only; no limit increase
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.sea-lion.ai/v1
+  keyless: false
+  models_endpoint_public: false
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: The free API is not for production. Models endpoint returned 401 without a key.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.sea-lion.ai/overview/readme/faq
+  quote: Our free APIs are intended for proof-of-concept (POC) development and are rate-limited (10 requests per minute). They are not designed for production workloads.
+  checked: '2026-12-19'
+- url: https://docs.sea-lion.ai/overview/readme/faq
+  quote: We are not able to raise the limits on the free POC tier.
+  checked: '2026-12-19'

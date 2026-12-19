@@ -1,0 +1,33 @@
+id: "agnes-ai"
+name: "Agnes AI"
+category: "llm-api"
+url: "https://agnes-ai.com/"
+summary: "Multimodal LLM API with a limited-time $0 promo on selected text, image and video models."
+free_type: trial
+limits: "Promo $0/M on agnes-3.0-flash, image flash and agnes-video-2.5-flash; list prices apply after promo"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Limited-time promotion; prices can return to list at any time."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://agnes-ai.com/"
+  quote: "Free Access to Frontier Models"
+  checked: '2026-12-19'
+- url: "https://wiki.agnes-ai.com/en/docs/pricing"
+  quote: "Cached input, input tokens, and output tokens are currently free for `agnes-3.0-flash`."
+  checked: '2026-12-19'
+- url: "https://wiki.agnes-ai.com/en/docs/pricing"
+  quote: "`agnes-video-2.5-flash` follows the same list-price formula, but all of its current billing items are `$0` during the limited-time free promotion."
+  checked: '2026-12-19'

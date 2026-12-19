@@ -1,0 +1,33 @@
+id: "experiential-labs"
+name: "Experiential Labs"
+category: "gateways"
+url: "https://www.experientiallabs.ai/"
+summary: "AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage."
+free_type: permanent
+limits: "Free: 1M tokens/day shared across core models, 5k logged requests/mo, 1 GB logs"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Daily allowance is shared across the core models in the plan."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.experientiallabs.ai/pricing"
+  quote: "1M free tokens a day"
+  checked: '2026-12-19'
+- url: "https://www.experientiallabs.ai/pricing"
+  quote: "5K logged requests/mo"
+  checked: '2026-12-19'
+- url: "https://www.experientiallabs.ai/pricing"
+  quote: "1 GB log storage"
+  checked: '2026-12-19'

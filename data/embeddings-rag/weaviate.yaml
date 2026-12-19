@@ -1,0 +1,36 @@
+id: "weaviate"
+name: "Weaviate"
+category: "embeddings-rag"
+url: "https://weaviate.io/"
+summary: "Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries."
+free_type: permanent
+limits: "Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "One free sandbox database per user; no card required."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://weaviate.io/pricing"
+  quote: "Always free — 1 database per user, upgrade to paid anytime."
+  checked: '2026-12-19'
+- url: "https://weaviate.io/pricing"
+  quote: "100,000 objects · 1 GB memory · 10 GB disk."
+  checked: '2026-12-19'
+- url: "https://weaviate.io/pricing"
+  quote: "Embeddings (2,000 req/day) + Query Agent (1,000 req/mo)."
+  checked: '2026-12-19'
+- url: "https://weaviate.io/pricing"
+  quote: "No credit card required"
+  checked: '2026-12-19'

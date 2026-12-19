@@ -26,6 +26,50 @@
       "last_verified": "2026-12-17"
     },
     {
+      "id": "aethercomputee",
+      "name": "AetherComputee",
+      "url": "https://aethercomputee.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/aethercomputee/",
+      "signup_url": null,
+      "base_url": "https://api.aethercomputee.com/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "50M tokens/month; 5M daily claim; 5 RPM and 5 concurrent requests",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "agnes-ai",
+      "name": "Agnes AI",
+      "url": "https://agnes-ai.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/agnes-ai/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Promo $0/M on agnes-3.0-flash, image flash and agnes-video-2.5-flash; list prices apply after promo",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "ai-horde",
       "name": "AI Horde",
       "url": "https://aihorde.net/",
@@ -248,6 +292,28 @@
       "last_verified": "2026-12-19"
     },
     {
+      "id": "baidu-qianfan",
+      "name": "Baidu Qianfan",
+      "url": "https://cloud.baidu.com/product/wenxinworkshop",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/baidu-qianfan/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "baseten",
       "name": "Baseten",
       "url": "https://app.baseten.co",
@@ -334,6 +400,28 @@
       "data_use": "Free models are served on free tiers whose terms may let the host use prompts to improve its service",
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "bytez",
+      "name": "Bytez",
+      "url": "https://bytez.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bytez/",
+      "signup_url": null,
+      "base_url": "https://api.bytez.com/models/v2/openai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "$1 credit every 4 weeks, expires after 4 weeks; open models up to 7B",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "cerebras",
@@ -466,6 +554,28 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL API",
+      "url": "https://www.deepl.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/deepl/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "1M characters one-time; 1 API key; 1 glossary; 30-day audit logs",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "fireworks-ai",
@@ -644,6 +754,72 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "ibm-watsonx-ai",
+      "name": "IBM watsonx.ai",
+      "url": "https://www.ibm.com/products/watsonx-ai",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ibm-watsonx-ai/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "300k tokens/month; 20 CUH/month; 100 document pages/month; 2 requests/second",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "xfyun-spark",
+      "name": "iFlytek Spark",
+      "url": "https://www.xfyun.cn",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/xfyun-spark/",
+      "signup_url": null,
+      "base_url": "https://spark-api-open.xf-yun.com/v1/",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Spark Lite free; free quota for other models must be claimed; amount not published",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "inferbase",
+      "name": "Inferbase",
+      "url": "https://inferbase.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/inferbase/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Free: 5,000 requests/month, daily allowance on free models; free models 10-day trial, one top-up keeps allowance",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "inference-net",
       "name": "Inference.net",
       "url": "https://inference.net",
@@ -666,6 +842,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "infomaniak",
+      "name": "Infomaniak AI Services",
+      "url": "https://www.infomaniak.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/infomaniak/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "1M credits for one month; credit card required",
+      "requires": {
+        "account": true,
+        "credit_card": true,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "inpherio",
       "name": "Inpherio",
       "url": "https://inpherio.co.uk",
@@ -686,6 +884,28 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-16"
+    },
+    {
+      "id": "kado",
+      "name": "Kado",
+      "url": "https://kado.so",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/kado/",
+      "signup_url": null,
+      "base_url": "https://api.kado.so/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "60 req/min burst; 1,000 requests or 2M effective tokens per UTC day",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "kilo-gateway",
@@ -796,6 +1016,28 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "meganova",
+      "name": "MegaNova",
+      "url": "https://meganova.ai",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/meganova/",
+      "signup_url": null,
+      "base_url": "https://api.meganova.ai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Tier 1 free; models under 100B; free daily quota, amount not published",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "merkium",
@@ -930,6 +1172,28 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "nous-portal",
+      "name": "Nous Portal",
+      "url": "https://portal.nousresearch.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nous-portal/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free model: Upstage Solar Mini 4.5 (`upstage/solar-mini-4-5:free`); paid models separate",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "novai",
@@ -1131,6 +1395,28 @@
       "last_verified": "2026-12-18"
     },
     {
+      "id": "plamo",
+      "name": "PLaMo",
+      "url": "https://plamo.preferredai.jp",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/plamo/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free plan; fin-beta free; translate-trial free until 2027-01-31",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "On the Free plan, input and output are stored and used for training in every feature.",
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "plugsky",
       "name": "Plugsky",
       "url": "https://plugsky.com",
@@ -1173,6 +1459,28 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-16"
+    },
+    {
+      "id": "puter",
+      "name": "Puter",
+      "url": "https://puter.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/puter/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free monthly allowance, amount not published; 30 AI req/10s per visitor, 600 total",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "regolo-ai",
@@ -1303,6 +1611,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "sea-lion",
+      "name": "SEA-LION",
+      "url": "https://sea-lion.ai",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sea-lion/",
+      "signup_url": null,
+      "base_url": "https://api.sea-lion.ai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "10 requests/minute; proof-of-concept only; no limit increase",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
       "id": "sensenova",
       "name": "SenseNova",
       "url": "https://www.sensenova.cn/",
@@ -1390,6 +1720,50 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-17"
+    },
+    {
+      "id": "synap402",
+      "name": "Synap402",
+      "url": "https://synap402.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/synap402/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "tencent-tokenhub",
+      "name": "Tencent TokenHub",
+      "url": "https://cloud.tencent.com.cn",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "1M tokens per language model, valid 1 year; shared across models; one claim per model",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "together-ai",
@@ -1519,6 +1893,50 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-16"
+    },
+    {
+      "id": "vlm-run",
+      "name": "VLM Run",
+      "url": "https://vlm.run/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/vlm-run/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Starter $0/mo; $10 one-time signup balance; up to 10 requests/min",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "volcengine-ark",
+      "name": "Volcengine Ark",
+      "url": "https://www.volcengine.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/volcengine-ark/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "Trial inference quota per model; amount in console; excludes plugins and knowledge base",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-19"
     },
     {
       "id": "zhipu-bigmodel",

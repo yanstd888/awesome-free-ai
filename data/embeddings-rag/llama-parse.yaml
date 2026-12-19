@@ -1,0 +1,30 @@
+id: "llama-parse"
+name: "LlamaParse"
+category: "embeddings-rag"
+url: "https://www.llamaindex.ai/llamaparse"
+summary: "Document parsing API for RAG with 10,000 free credits every month on the free plan."
+free_type: permanent
+limits: "10,000 free credits/month; then $1.25 per 1,000 purchased or auto-reloaded credits"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Credits cover LlamaParse and other LlamaIndex cloud services."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.llamaindex.ai/pricing"
+  quote: "10,000freecreditseverymonth"
+  checked: '2026-12-19'
+- url: "https://www.llamaindex.ai/pricing"
+  quote: "Then$1.25per1,000purchasedorauto-reloadedcredits"
+  checked: '2026-12-19'

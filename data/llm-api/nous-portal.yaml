@@ -1,0 +1,30 @@
+id: "nous-portal"
+name: "Nous Portal"
+category: "llm-api"
+url: "https://portal.nousresearch.com/"
+summary: "Model API portal with a free Solar Mini 4.5 model alongside paid frontier models."
+free_type: permanent
+limits: "Free model: Upstage Solar Mini 4.5 (`upstage/solar-mini-4-5:free`); paid models separate"
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Free model lineup can change."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://portal.nousresearch.com/models"
+  quote: "Upstage: Solar Mini 4.5 (free)"
+  checked: '2026-12-19'
+- url: "https://portal.nousresearch.com/models"
+  quote: "upstage/solar-mini-4-5:free"
+  checked: '2026-12-19'

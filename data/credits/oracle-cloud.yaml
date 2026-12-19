@@ -1,0 +1,34 @@
+id: oracle-cloud
+name: Oracle Cloud Infrastructure
+category: credits
+url: https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm
+summary: Trial credits and Always Free cloud resources for Oracle Cloud Infrastructure.
+summary_i18n:
+  id: Kredit trial dan resource Always Free Oracle Cloud Infrastructure.
+free_type: trial
+limits: $300 credits for 30 days; Always Free resources never expire
+access:
+- api
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: Most users need a mobile phone number and a credit card
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Always Free resources remain after the trial; the page says most users need a phone and card to sign up.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm
+  quote: The Free Trial provides you with $300 of cloud credits that are valid for up to 30 days.
+  checked: '2026-12-19'
+- url: https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm
+  quote: a set of Always Free offers that never expire
+  checked: '2026-12-19'

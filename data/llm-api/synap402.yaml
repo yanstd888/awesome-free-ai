@@ -1,0 +1,32 @@
+id: synap402
+name: Synap402
+category: llm-api
+url: https://synap402.com
+summary: Daily free token allowance for an LLM API, with per-key and per-network rate limits.
+summary_i18n:
+  id: Jatah token gratis harian untuk API LLM, dengan batas per key dan per jaringan.
+free_type: permanent
+limits: 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: The allowance is full for the first day, then can drop to 30k tokens and 25 requests/day. Eligibility is Google or email sign-in.
+status: active
+status_since: '2026-12-19'
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: https://synap402.com/api/account/free-tier
+  quote: '"perAccountDailyTokens":100000,"perAccountDailyRequests":50,"perKeyPerMinute":10,"perNetworkDailyTokens":300000,"perNetworkDailyRequests":150,"maxOutputTokensPerRequest":4096'
+  checked: '2026-12-19'
+- url: https://synap402.com/api/account/free-tier
+  quote: '"eligibility":"Google or email sign-in accounts; one allowance per Google account or mailbox and per network address, whichever is reached first"'
+  checked: '2026-12-19'

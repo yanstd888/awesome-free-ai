@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "links": [
+    {
+      "prov": "openai-compatible-chat-sea-lion",
+      "url": "https://api.sea-lion.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "sea-lion",
+      "name": "SEA-LION",
+      "note": "Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute. Limits: 10 requests/minute; proof-of-concept only; no limit increase. Signup: https://sea-lion.ai",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-simplellm",
+      "url": "https://api.simplellm.eu/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "simplellm",
+      "name": "SimpleLLM",
+      "note": "Free models on an OpenAI-compatible API with one concurrent request per account. Limits: Free models: 1 concurrent request per account; hourly/daily caps unpublished. Signup: https://simplellm.eu/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-supertoken",
+      "url": "https://std.ai.id/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "supertoken",
+      "name": "SuperToken",
+      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 250,000,000 tokens/day shared across all free-tier users. Signup: https://std.ai.id",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-vaaya",
+      "url": "https://vaaya.ai/api/llm/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "vaaya",
+      "name": "Vaaya",
+      "note": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Signup: https://vaaya.ai/free-llm-api/key",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    }
+  ]
+}

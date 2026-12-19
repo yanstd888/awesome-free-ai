@@ -1,0 +1,31 @@
+id: "windmill"
+name: "Windmill"
+category: "agents"
+url: "https://www.windmill.dev/"
+summary: "Workflow automation platform with a $0 self-hosted plan and no execution cap."
+free_type: permanent
+limits: "Self-host $0/mo, unlimited executions; 100 free app guests per 30 days; Enterprise from $120/mo"
+access:
+- self-host
+- web
+- api
+requires:
+  account: false
+  credit_card: null
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Self-hosted core is free; some enterprise features are separately licensed."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://www.windmill.dev/pricing"
+  quote: "Unlimited executions."
+  checked: '2026-12-19'
+- url: "https://www.windmill.dev/pricing"
+  quote: "100 free"
+  checked: '2026-12-19'

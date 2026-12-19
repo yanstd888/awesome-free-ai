@@ -1,0 +1,26 @@
+id: "webscraping-ai"
+name: "WebScraping.AI"
+category: "agents"
+url: "https://webscraping.ai/"
+summary: "Web scraping API with 2,000 free API credits each month and proxy handling."
+free_type: permanent
+limits: "Free: 2,000 API credits/month, max 2 concurrent requests"
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Credit use per request varies by feature."
+status: active
+last_verified: '2026-12-19'
+added: '2026-12-19'
+evidence:
+- url: "https://webscraping.ai/"
+  quote: "2,000 API credits per month for free"
+  checked: '2026-12-19'

@@ -2,7 +2,7 @@ name: build-deploy
 on:
   push:
     branches: [main]
-    paths: ['data/**', 'i18n/**', 'scripts/**', 'site/**', 'assets/**', 'schema/**']
+    paths: ['data/**', 'i18n/**', 'scripts/**', 'site/**', 'assets/**', 'schema/**', 'site.config.json']
   workflow_dispatch:
 permissions:
   contents: write

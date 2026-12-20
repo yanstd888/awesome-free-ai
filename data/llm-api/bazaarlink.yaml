@@ -5,7 +5,7 @@ url: https://bazaarlink.ai
 signup_url: https://bazaarlink.ai/free
 summary: Free API key for six free models with shared per-account daily limits.
 free_type: permanent
-limits: 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models
+limits: 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent
 access: [api]
 requires:
   account: true
@@ -19,13 +19,14 @@ api:
 commercial_use: null
 tos: caution
 data_use: BazaarLink does not train on request content; upstream model providers may train under their own policies.
+notes: Account limits are shared across free models; an additional IP guard applies.
 ninerouterx_id: bazaarlink
 affiliation: none
 watch:
   url: https://bazaarlink.ai/free
   contains: ["No credit: 10 RPM and 60 weighted units/day."]
 status: active
-last_verified: '2026-12-18'
+last_verified: '2026-12-20'
 added: '2026-12-16'
 evidence:
   - url: https://bazaarlink.ai/free
@@ -33,7 +34,10 @@ evidence:
     checked: '2026-12-18'
   - url: https://bazaarlink.ai/free
     quote: "No credit: 10 RPM and 60 weighted units/day."
-    checked: '2026-12-18'
+    checked: '2026-12-20'
+  - url: https://bazaarlink.ai/free
+    quote: "with an additional IP guard."
+    checked: '2026-12-20'
   - url: https://bazaarlink.ai/docs
     quote: "https://api.bazaarlink.ai/v1"
     checked: '2026-12-16'

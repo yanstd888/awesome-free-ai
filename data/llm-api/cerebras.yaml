@@ -14,6 +14,7 @@ requires:
   account: true
   credit_card: null
   phone: null
+  other: Verified payment method
 api:
   openai_compatible: true
   base_url: https://api.cerebras.ai/v1
@@ -25,11 +26,14 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-20'
 added: '2026-12-16'
 evidence:
 - url: https://inference-docs.cerebras.ai/support/rate-limits
   quote: These limits apply while you use the $5 in Free Trial credits. Model RPM Uncached TPM Total TPM TPH TPD inkling-2-small1 15 30K 150K 1M 1M gpt-oss-120b 5 30K 90K 1M 1M
-  checked: '2026-12-16'
+  checked: '2026-12-20'
+- url: https://inference-docs.cerebras.ai/support/rate-limits
+  quote: after adding a verified payment method
+  checked: '2026-12-20'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

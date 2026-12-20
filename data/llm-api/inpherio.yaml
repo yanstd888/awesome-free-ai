@@ -15,6 +15,7 @@ requires:
   account: true
   credit_card: false
   phone: null
+  other: Verified email and 2FA
 api:
   openai_compatible: true
   base_url: https://inpherio.co.uk/v1
@@ -26,14 +27,17 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-20'
 added: '2026-12-16'
 evidence:
 - url: https://inpherio.co.uk/
   quote: "Each free model has its own hourly limit (up to 20 calls an hour, shown next to it) and 25 free calls a day in total."
-  checked: '2026-12-16'
+  checked: '2026-12-20'
 - url: https://inpherio.co.uk/
   quote: "Start free - no card needed."
-  checked: '2026-12-16'
+  checked: '2026-12-20'
+- url: https://inpherio.co.uk/
+  quote: "verified email address and two-factor sign-in (2FA) turned on"
+  checked: '2026-12-20'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

@@ -47,7 +47,7 @@
       "name": "BazaarLink",
       "ninerouterx_id": "bazaarlink",
       "signup_url": "https://bazaarlink.ai/free",
-      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models",
+      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent",
       "status": "active"
     },
     {

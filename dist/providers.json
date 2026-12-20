@@ -346,7 +346,7 @@
       "keyless": false,
       "ninerouterx_id": "bazaarlink",
       "free_type": "permanent",
-      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models",
+      "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -355,7 +355,7 @@
       "tos": "caution",
       "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "bf16",
@@ -438,12 +438,13 @@
       "requires": {
         "account": true,
         "credit_card": null,
-        "phone": null
+        "phone": null,
+        "other": "Verified payment method"
       },
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "cheapllm",
@@ -878,12 +879,13 @@
       "requires": {
         "account": true,
         "credit_card": false,
-        "phone": null
+        "phone": null,
+        "other": "Verified email and 2FA"
       },
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "kado",

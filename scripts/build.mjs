@@ -63,6 +63,7 @@ function needs(e, lang) {
   else if (r.credit_card === false) parts.push(t(lang, 'needs_nocard'));
   if (r.credit_card === true) parts.push(t(lang, 'needs_card'));
   if (r.phone === true) parts.push(t(lang, 'needs_phone'));
+  if (r.other) parts.push(cell(r.other));
   return parts.join(', ') || t(lang, 'needs_unknown');
 }
 function checked(e, lang) {

@@ -6,8 +6,8 @@
   "updated": "2026-12-20",
   "bot_checked_at": "2026-12-20T06:17:34.996Z",
   "counts": {
-    "total": 255,
-    "verified": 247,
+    "total": 256,
+    "verified": 248,
     "by_category": {
       "llm-api": 91,
       "chat": 18,
@@ -19,7 +19,7 @@
       "gpu-notebooks": 6,
       "credits": 7,
       "local": 11,
-      "agents": 20,
+      "agents": 21,
       "hosting": 6,
       "gateways": 7
     }
@@ -10348,6 +10348,75 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-20T06:16:24.942Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/parallel-ai/"
+    },
+    {
+      "id": "remynd",
+      "name": "ReMynd",
+      "category": "agents",
+      "url": "https://remyndai.com",
+      "signup_url": "https://remyndai.com/downloaded/",
+      "summary": "Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents.",
+      "free_type": "permanent",
+      "limits": "Free plan has no cloud storage or sync",
+      "access": [
+        "app",
+        "cli"
+      ],
+      "requires": {
+        "account": null,
+        "credit_card": false,
+        "phone": null
+      },
+      "tags": [
+        "macos",
+        "windows",
+        "screen-memory",
+        "mcp",
+        "productivity",
+        "privacy"
+      ],
+      "tos": "ok",
+      "data_use": "History is local by default. Call summaries send transcripts to zero-retention cloud AI on every plan unless off; paid plans also send screen text for narratives. No training.",
+      "affiliation": "none",
+      "notes": "Free plan is the full app with local capture, search and AI questions; no cloud storage or sync. Paid plans add cloud backup. Runs on macOS 15+ (Apple silicon) and Windows 11. Submitted by Tony Udotong, COO.",
+      "status": "active",
+      "last_verified": "2026-12-20",
+      "added": "2026-12-20",
+      "evidence": [
+        {
+          "url": "https://remyndai.com/pricing/",
+          "quote": "Free is the full app on your computer: capture, search, and AI questions. No card needed.",
+          "note": "Free plan, no card required.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://remyndai.com/pricing/",
+          "quote": "No cloud storage or sync",
+          "note": "What the free plan does not include; paid plans add 100 GB or 500 GB of backup.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://remyndai.com/security/",
+          "quote": "Zero-retention AI features are available.",
+          "note": "Cloud AI uses zero-retention endpoints.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://remyndai.com/security/",
+          "quote": "On every plan, automatic call summaries send the transcript to our cloud AI, unless you turn them off.",
+          "note": "Default cloud processing on every plan, with a setting to turn it off.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://remyndai.com/",
+          "quote": "Does the AI train on it? No.",
+          "note": "The provider says it does not train on user data.",
+          "checked": "2026-12-20"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/remynd/"
     },
     {
       "id": "serpapi",

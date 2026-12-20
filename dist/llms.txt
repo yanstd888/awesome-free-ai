@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 255 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-20.
+> Curated, machine-readable list of free AI services: 256 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-20.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -275,6 +275,7 @@
 - [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/): Workflow automation with AI nodes; free to self-host. Verified 2026-12-16.
 - [OCR.Space](https://awesome-free-ai.yanstd.dev/s/ocr-space/): Free OCR API key with 500 requests per day per IP address. Limits: 500 requests/day per IP; 1 MB file; 3 PDF pages. Verified 2026-12-18.
 - [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/): Free web search through Parallel's MCP server, with no account needed. Limits: Not published; free MCP web search without an account. Verified 2026-12-18.
+- [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/): Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. Limits: Free plan has no cloud storage or sync. Verified 2026-12-20.
 - [SerpApi](https://awesome-free-ai.yanstd.dev/s/serpapi/): Search engine results API with a free plan of 250 searches per month. Limits: Free: 250 searches/month, 50 searches/hour throughput. Verified 2026-12-19.
 - [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/): Free Researcher plan includes 1,000 API credits per month with no credit card. Limits: 1,000 API credits/month; no card. Verified 2026-12-18.
 - [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/): Web scraping API with 2,000 free API credits each month and proxy handling. Limits: Free: 2,000 API credits/month, max 2 concurrent requests. Verified 2026-12-19.

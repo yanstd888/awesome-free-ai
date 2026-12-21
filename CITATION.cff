@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this catalog or its data, please cite it as below."
+title: "awesome-free-ai"
+abstract: "An open catalog of free AI services (LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits). Each entry shows the free limits, the catch and the source, re-checked daily. Code MIT; data CC0-1.0."
+type: software
+authors:
+  - given-names: Muhammad
+    family-names: Dian
+    alias: YANSTD
+    website: "https://yanstd.dev"
+repository-code: "https://github.com/yanstd888/awesome-free-ai"
+url: "https://awesome-free-ai.yanstd.dev/"
+license: MIT
+version: "digest-2026-12-21"
+date-released: "2026-12-21"
+keywords: [free-ai, llm-api, awesome-list, catalog, open-data, cc0]

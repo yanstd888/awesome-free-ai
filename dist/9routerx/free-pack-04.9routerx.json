@@ -33,7 +33,7 @@
       "models": "free",
       "prefix": "supertoken",
       "name": "SuperToken",
-      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 250,000,000 tokens/day shared across all free-tier users. Signup: https://std.ai.id",
+      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: Shared daily quota across all users; resets 00:00 UTC. No number published.. Signup: https://std.ai.id",
       "type": "openai-compatible",
       "apiType": "chat"
     },

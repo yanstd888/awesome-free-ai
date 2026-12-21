@@ -1570,7 +1570,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "sambanova",
@@ -1712,7 +1712,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "250,000,000 tokens/day shared across all free-tier users",
+      "limits": "Shared daily quota across all users; resets 00:00 UTC. No number published.",
       "requires": {
         "account": false,
         "credit_card": false,
@@ -1721,7 +1721,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "synap402",

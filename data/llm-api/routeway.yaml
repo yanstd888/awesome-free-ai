@@ -24,12 +24,16 @@ notes: Only ':free' model IDs are free; paid models need a positive balance. Fre
 watch:
   url: https://docs.routeway.ai/getting-started/faq
   contains:
-  - 20 requests/minute and 200 requests/day
+  - 20 requests/minute
+  - 200 requests/day
 status: active
 status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2026-12-21'
 added: '2026-12-18'
 evidence:
 - url: https://docs.routeway.ai/getting-started/faq
-  quote: 20 requests/minute and 200 requests/day
-  checked: '2026-12-18'
+  quote: 20 requests/minute
+  checked: '2026-12-21'
+- url: https://docs.routeway.ai/getting-started/faq
+  quote: 200 requests/day
+  checked: '2026-12-21'

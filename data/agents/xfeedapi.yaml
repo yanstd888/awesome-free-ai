@@ -1,0 +1,44 @@
+id: xfeedapi
+name: XFeedAPI
+category: agents
+url: https://xfeedapi.com/
+signup_url: https://xfeedapi.com/sign-up
+summary: Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days.
+free_type: credits
+limits: 5,000 trial credits for 14 days; 0.2 QPS, 1 concurrent; search 5 calls/day; first page only
+access:
+  - api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+tags:
+  - twitter
+  - x
+  - social-media
+  - mcp
+  - search
+tos: ok
+data_use: Reads public X data only. Account email, hashed API keys and usage logs are stored; the provider says it never sells emails, usage records or profiles.
+affiliation: none
+notes: Independent solo-developer service; the submission came from its operator. Hosted MCP at https://mcp.xfeedapi.com/mcp exposes 8 read-only X tools plus free get_account. Trial keys read only the first page.
+status: active
+last_verified: '2026-12-20'
+added: '2026-12-20'
+evidence:
+  - url: https://xfeedapi.com/pricing
+    quote: "Get 5,000 credits for 14 days. No credit card required."
+    note: Free trial allowance.
+    checked: '2026-12-20'
+  - url: https://xfeedapi.com/pricing
+    quote: "Search uses trial credits, with up to 5 calls per day. Trial keys read the first page; top up to enable pagination."
+    note: Search and pagination limits on the trial.
+    checked: '2026-12-20'
+  - url: https://xfeedapi.com/pricing
+    quote: "0.2 QPS (12 RPM) · 1 concurrent request."
+    note: Trial throughput.
+    checked: '2026-12-20'
+  - url: https://xfeedapi.com/privacy
+    quote: "We never sell user email addresses, API usage records, or account profiles."
+    note: Data sharing statement.
+    checked: '2026-12-20'

@@ -34,12 +34,12 @@ AWESOME FREE AI                           2026-12-21
   6  GPU dan notebook                          $0.00
   7  Program kredit                            $0.00
  11  Jalankan model lokal                      $0.00
- 21  Agent dan otomasi                         $0.00
+ 22  Agent dan otomasi                         $0.00
   6  Hosting aplikasi AI                       $0.00
   7  Gateway dan router                        $0.00
 ----------------------------------------------------
-256  layanan, semuanya bersumber
-248  diverifikasi manusia
+257  layanan, semuanya bersumber
+249  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 256 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 257 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -163,14 +163,14 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Regolo.ai](https://awesome-free-ai.yanstd.dev/s/regolo-ai/) | Trial gratis 30 hari: 1 juta token/hari, semua model core, tanpa kartu kredit. | 30 days; 1M tokens/day; stricter rate limits; no card | tanpa kartu |  |  | 2026-12-18 |
 | [Replicate](https://awesome-free-ai.yanstd.dev/s/replicate/) | Free runs on select public models before billing setup is required. | Free runs on select models; billing required after a short allowance | belum diketahui |  |  | 2026-12-19 |
 | [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi. | Not published; daily request limit per organization; no token charges | belum diketahui | format OpenAI | file impor | 2026-12-18 |
-| [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/) | Model ':free' gratis $0, dengan batas 20 permintaan/menit dan 200/hari. | 20 requests/minute and 200 requests/day on ':free' models | belum diketahui | format OpenAI | file impor | 2026-12-18 |
+| [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/) | Model ':free' gratis $0, dengan batas 20 permintaan/menit dan 200/hari. | 20 requests/minute and 200 requests/day on ':free' models | belum diketahui | format OpenAI | file impor | 2026-12-21 |
 | [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/) | Akses API paket gratis ke model terbuka dengan batas laju harian. | 60 RPM, 12,000 RPD per model (Free Tier) | tanpa kartu | format OpenAI | bawaan | 2026-12-19 |
 | [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/) | Jatah token gratis untuk model terbuka ter-host di Eropa. | 1,000,000 tokens for new customers | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [SEA-LION](https://awesome-free-ai.yanstd.dev/s/sea-lion/) | Akses API gratis ke model SEA-LION untuk proof-of-concept, dibatasi 10 request per menit. | 10 requests/minute; proof-of-concept only; no limit increase | belum diketahui | format OpenAI | file impor | 2026-12-19 |
 | [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | belum diketahui |  |  | 2026-12-18 |
 | [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | tanpa kartu, Identity verification | format OpenAI | bawaan | 2026-12-16 |
 | [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | belum diketahui | format OpenAI | file impor | 2026-12-19 |
-| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | 250,000,000 tokens/day shared across all free-tier users | tanpa daftar | format OpenAI | file impor | 2026-12-17 |
+| [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (dari maintainer) | Marketplace token AI dengan paket gratis token harian bersama dan API key publik. | Shared daily quota across all users; resets 00:00 UTC. No number published. | tanpa daftar | format OpenAI | file impor | 2026-12-21 |
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Jatah token gratis harian untuk API LLM, dengan batas per key dan per jaringan. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | belum diketahui |  |  | 2026-12-19 |
 | [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Kuota token gratis satu tahun untuk model bahasa Tencent TokenHub, dibagi antar model. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | belum diketahui |  |  | 2026-12-19 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | Satu model, Ternary Bonsai 27B, tercantum gratis di halaman harga; batasnya tidak dipublikasikan. | tidak dipublikasikan | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
@@ -401,7 +401,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 11 layanan. 11 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 21 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 22 layanan. 21 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -425,6 +425,7 @@ Builder open-source untuk agent dan alur kerja AI. 21 layanan. 20 diverifikasi m
 | [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/) | Paket Researcher gratis: 1.000 kredit API/bulan tanpa kartu kredit. |  | 2026-12-18 |
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
+| [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | belum |
 
 <a id="hosting"></a>

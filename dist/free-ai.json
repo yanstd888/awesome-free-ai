@@ -6,8 +6,8 @@
   "updated": "2026-12-21",
   "bot_checked_at": "2026-12-21T07:16:21.851Z",
   "counts": {
-    "total": 256,
-    "verified": 248,
+    "total": 257,
+    "verified": 249,
     "by_category": {
       "llm-api": 91,
       "chat": 18,
@@ -19,7 +19,7 @@
       "gpu-notebooks": 6,
       "credits": 7,
       "local": 11,
-      "agents": 21,
+      "agents": 22,
       "hosting": 6,
       "gateways": 7
     }
@@ -3736,18 +3736,24 @@
       "watch": {
         "url": "https://docs.routeway.ai/getting-started/faq",
         "contains": [
-          "20 requests/minute and 200 requests/day"
+          "20 requests/minute",
+          "200 requests/day"
         ]
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-21",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://docs.routeway.ai/getting-started/faq",
-          "quote": "20 requests/minute and 200 requests/day",
-          "checked": "2026-12-18"
+          "quote": "20 requests/minute",
+          "checked": "2026-12-21"
+        },
+        {
+          "url": "https://docs.routeway.ai/getting-started/faq",
+          "quote": "200 requests/day",
+          "checked": "2026-12-21"
         }
       ],
       "display_status": "active",
@@ -4066,7 +4072,7 @@
         "zh-CN": "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
       },
       "free_type": "permanent",
-      "limits": "250,000,000 tokens/day shared across all free-tier users",
+      "limits": "Shared daily quota across all users; resets 00:00 UTC. No number published.",
       "access": [
         "api",
         "web"
@@ -4083,23 +4089,23 @@
         "models_endpoint_public": false
       },
       "affiliation": "maintainer",
-      "notes": "Free tier needs no signup and uses one shared public API key; 250 million tokens/day shared by all users, reset 00:00 UTC.",
+      "notes": "Free tier needs no signup and uses one shared public API key; the daily quota is shared by all users and resets 00:00 UTC. The quota size is not published.",
       "watch": {
         "url": "https://std.ai.id/free",
         "contains": [
-          "250 juta token per hari"
+          "kuota harian untuk seluruh pengguna"
         ]
       },
       "tos": "ok",
       "status": "active",
       "status_since": "2026-12-17",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-21",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://std.ai.id/free",
-          "quote": "Kuota Free Tier dibatasi 250 juta token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).",
-          "checked": "2026-12-17"
+          "quote": "Kuota Free Tier dibatasi kuota harian untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).",
+          "checked": "2026-12-21"
         },
         {
           "url": "https://std.ai.id/docs",
@@ -10580,6 +10586,67 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-21T07:15:12.236Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/windmill/"
+    },
+    {
+      "id": "xfeedapi",
+      "name": "XFeedAPI",
+      "category": "agents",
+      "url": "https://xfeedapi.com/",
+      "signup_url": "https://xfeedapi.com/sign-up",
+      "summary": "Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days.",
+      "free_type": "credits",
+      "limits": "5,000 trial credits for 14 days; 0.2 QPS, 1 concurrent; search 5 calls/day; first page only",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tags": [
+        "twitter",
+        "x",
+        "social-media",
+        "mcp",
+        "search"
+      ],
+      "tos": "ok",
+      "data_use": "Reads public X data only. Account email, hashed API keys and usage logs are stored; the provider says it never sells emails, usage records or profiles.",
+      "affiliation": "none",
+      "notes": "Independent solo-developer service; the submission came from its operator. Hosted MCP at https://mcp.xfeedapi.com/mcp exposes 8 read-only X tools plus free get_account. Trial keys read only the first page.",
+      "status": "active",
+      "last_verified": "2026-12-20",
+      "added": "2026-12-20",
+      "evidence": [
+        {
+          "url": "https://xfeedapi.com/pricing",
+          "quote": "Get 5,000 credits for 14 days. No credit card required.",
+          "note": "Free trial allowance.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://xfeedapi.com/pricing",
+          "quote": "Search uses trial credits, with up to 5 calls per day. Trial keys read the first page; top up to enable pagination.",
+          "note": "Search and pagination limits on the trial.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://xfeedapi.com/pricing",
+          "quote": "0.2 QPS (12 RPM) · 1 concurrent request.",
+          "note": "Trial throughput.",
+          "checked": "2026-12-20"
+        },
+        {
+          "url": "https://xfeedapi.com/privacy",
+          "quote": "We never sell user email addresses, API usage records, or account profiles.",
+          "note": "Data sharing statement.",
+          "checked": "2026-12-20"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/xfeedapi/"
     },
     {
       "id": "orkas",

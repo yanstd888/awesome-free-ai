@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 256 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-21.
+> Curated, machine-readable list of free AI services: 257 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-21.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -78,14 +78,14 @@
 - [Regolo.ai](https://awesome-free-ai.yanstd.dev/s/regolo-ai/): 30-day free trial with 1M tokens/day, all core models and no credit card. Limits: 30 days; 1M tokens/day; stricter rate limits; no card. Verified 2026-12-18.
 - [Replicate](https://awesome-free-ai.yanstd.dev/s/replicate/): Free runs on select public models before billing setup is required. Limits: Free runs on select models; billing required after a short allowance. Verified 2026-12-19.
 - [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/): Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Base URL: https://router.requesty.ai/v1. Verified 2026-12-18.
-- [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/): Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Base URL: https://api.routeway.ai/v1. Verified 2026-12-18.
+- [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/): Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Base URL: https://api.routeway.ai/v1. Verified 2026-12-21.
 - [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/): Free-tier API access to open models with daily rate limits. Limits: 60 RPM, 12,000 RPD per model (Free Tier). Base URL: https://api.sambanova.ai/v1. Verified 2026-12-19.
 - [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/): Free token allowance on hosted open models in Europe. Limits: 1,000,000 tokens for new customers. Base URL: https://api.scaleway.ai/v1. Verified 2026-12-16.
 - [SEA-LION](https://awesome-free-ai.yanstd.dev/s/sea-lion/): Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute. Limits: 10 requests/minute; proof-of-concept only; no limit increase. Base URL: https://api.sea-lion.ai/v1. Verified 2026-12-19.
 - [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/): SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. Limits: Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta. Verified 2026-12-18.
 - [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/): Permanently free models inside a mostly paid catalog of 100+ models. Limits: Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token. Base URL: https://api.siliconflow.cn/v1. Verified 2026-12-16.
 - [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/): Free models on an OpenAI-compatible API with one concurrent request per account. Limits: Free models: 1 concurrent request per account; hourly/daily caps unpublished. Base URL: https://api.simplellm.eu/v1. Verified 2026-12-19.
-- [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 250,000,000 tokens/day shared across all free-tier users. Base URL: https://std.ai.id/v1. Verified 2026-12-17.
+- [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/): AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: Shared daily quota across all users; resets 00:00 UTC. No number published.. Base URL: https://std.ai.id/v1. Verified 2026-12-21.
 - [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/): Daily free token allowance for an LLM API, with per-key and per-network rate limits. Limits: 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096. Verified 2026-12-19.
 - [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/): Free one-year token quota for language models on Tencent TokenHub, shared across models. Limits: 1M tokens per language model, valid 1 year; shared across models; one claim per model. Verified 2026-12-19.
 - [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/): One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. Base URL: https://api.together.xyz/v1. Verified 2026-12-16.
@@ -280,6 +280,7 @@
 - [Tavily](https://awesome-free-ai.yanstd.dev/s/tavily/): Free Researcher plan includes 1,000 API credits per month with no credit card. Limits: 1,000 API credits/month; no card. Verified 2026-12-18.
 - [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/): Web scraping API with 2,000 free API credits each month and proxy handling. Limits: Free: 2,000 API credits/month, max 2 concurrent requests. Verified 2026-12-19.
 - [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/): Workflow automation platform with a $0 self-hosted plan and no execution cap. Limits: Self-host $0/mo, unlimited executions; 100 free app guests per 30 days; Enterprise from $120/mo. Verified 2026-12-19.
+- [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/): Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. Limits: 5,000 trial credits for 14 days; 0.2 QPS, 1 concurrent; search 5 calls/day; first page only. Verified 2026-12-20.
 - [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/): MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. Not verified yet.
 
 ## Free hosting for AI apps

@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 290 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
+> Curated, machine-readable list of free AI services: 291 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -168,6 +168,7 @@
 ## Free AI image generators
 
 - [Adobe Firefly](https://awesome-free-ai.yanstd.dev/s/adobe-firefly/): Free daily generations plus paid credit plans; designed for commercially safe output. Limits: Free daily generations; amount not published. Verified 2026-12-16.
+- [AI Christmas](https://awesome-free-ai.yanstd.dev/s/ai-christmas/): Christmas family portrait generator with a free watermarked preview and no sign-up. Limits: Free watermarked preview + 1 retry; paid HD from $4.99. Verified 2026-12-22.
 - [Canva AI image tools](https://awesome-free-ai.yanstd.dev/s/canva-ai/): Free AI image generation in Canva's web editor; a Canva account is required. Verified 2026-12-16.
 - [ChatGPT images](https://awesome-free-ai.yanstd.dev/s/chatgpt-images/): Free ChatGPT plan includes limited image creation. Limits: Limited image creation. Verified 2026-12-16.
 - [ComfyUI](https://awesome-free-ai.yanstd.dev/s/comfyui/): Node-based UI to run image and video models locally. Verified 2026-12-16.

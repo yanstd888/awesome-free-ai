@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-22
  96  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  36  Coding agents and IDEs                    $0.00
- 19  Image generation                          $0.00
+ 20  Image generation                          $0.00
  14  Video generation                          $0.00
  21  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-22
   7  Host AI apps                              $0.00
   8  Gateways and routers                      $0.00
 ----------------------------------------------------
-290  项服务，均有来源
-279  已人工核验
+291  项服务，均有来源
+280  已人工核验
 合计                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-22
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 290 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 291 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -266,11 +266,12 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 19 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 20 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
 | [Adobe Firefly](https://awesome-free-ai.yanstd.dev/s/adobe-firefly/) | Free daily generations plus paid credit plans; designed for commercially safe output. | Free daily generations; amount not published | 未说明 | 2026-12-16 |
+| [AI Christmas](https://awesome-free-ai.yanstd.dev/s/ai-christmas/) | Christmas family portrait generator with a free watermarked preview and no sign-up. | Free watermarked preview + 1 retry; paid HD from $4.99 | 无需注册 | 2026-12-22 |
 | [Canva AI image tools](https://awesome-free-ai.yanstd.dev/s/canva-ai/) | Free AI image generation in Canva's web editor; a Canva account is required. | 未公布 | 未说明 | 2026-12-16 |
 | [ChatGPT images](https://awesome-free-ai.yanstd.dev/s/chatgpt-images/) | Free ChatGPT plan includes limited image creation. | Limited image creation | 未说明 | 2026-12-16 |
 | [ComfyUI](https://awesome-free-ai.yanstd.dev/s/comfyui/) | Node-based UI to run image and video models locally. | 未公布 |  | 2026-12-16 |

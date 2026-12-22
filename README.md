@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-22
  96  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  36  Coding agents and IDEs                    $0.00
- 19  Image generation                          $0.00
+ 20  Image generation                          $0.00
  14  Video generation                          $0.00
  21  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-22
   7  Host AI apps                              $0.00
   8  Gateways and routers                      $0.00
 ----------------------------------------------------
-290  services, each with a source
-279  verified by a person
+291  services, each with a source
+280  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 290 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 291 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -266,11 +266,12 @@ Editors, terminal agents and app builders with a free plan or bring-your-own-key
 
 ## Image generation
 
-Make and edit images for free, in the browser, through an API or on your own GPU. 19 services. 16 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/image/).
+Make and edit images for free, in the browser, through an API or on your own GPU. 20 services. 17 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
 | [Adobe Firefly](https://awesome-free-ai.yanstd.dev/s/adobe-firefly/) | Free daily generations plus paid credit plans; designed for commercially safe output. | Free daily generations; amount not published | not stated | 2026-12-16 |
+| [AI Christmas](https://awesome-free-ai.yanstd.dev/s/ai-christmas/) | Christmas family portrait generator with a free watermarked preview and no sign-up. | Free watermarked preview + 1 retry; paid HD from $4.99 | no signup | 2026-12-22 |
 | [Canva AI image tools](https://awesome-free-ai.yanstd.dev/s/canva-ai/) | Free AI image generation in Canva's web editor; a Canva account is required. | not published | not stated | 2026-12-16 |
 | [ChatGPT images](https://awesome-free-ai.yanstd.dev/s/chatgpt-images/) | Free ChatGPT plan includes limited image creation. | Limited image creation | not stated | 2026-12-16 |
 | [ComfyUI](https://awesome-free-ai.yanstd.dev/s/comfyui/) | Node-based UI to run image and video models locally. | not published |  | 2026-12-16 |

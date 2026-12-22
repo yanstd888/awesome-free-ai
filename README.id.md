@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-22
  96  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  36  Agent coding dan IDE                      $0.00
- 19  Pembuatan gambar                          $0.00
+ 20  Pembuatan gambar                          $0.00
  14  Pembuatan video                           $0.00
  21  Audio                                     $0.00
  15  Embeddings dan RAG                        $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-22
   7  Hosting aplikasi AI                       $0.00
   8  Gateway dan router                        $0.00
 ----------------------------------------------------
-290  layanan, semuanya bersumber
-279  diverifikasi manusia
+291  layanan, semuanya bersumber
+280  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 290 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 291 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -266,11 +266,12 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 19 layanan. 16 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 20 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
 | [Adobe Firefly](https://awesome-free-ai.yanstd.dev/s/adobe-firefly/) | Free daily generations plus paid credit plans; designed for commercially safe output. | Free daily generations; amount not published | belum diketahui | 2026-12-16 |
+| [AI Christmas](https://awesome-free-ai.yanstd.dev/s/ai-christmas/) | Christmas family portrait generator with a free watermarked preview and no sign-up. | Free watermarked preview + 1 retry; paid HD from $4.99 | tanpa daftar | 2026-12-22 |
 | [Canva AI image tools](https://awesome-free-ai.yanstd.dev/s/canva-ai/) | Free AI image generation in Canva's web editor; a Canva account is required. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [ChatGPT images](https://awesome-free-ai.yanstd.dev/s/chatgpt-images/) | Free ChatGPT plan includes limited image creation. | Limited image creation | belum diketahui | 2026-12-16 |
 | [ComfyUI](https://awesome-free-ai.yanstd.dev/s/comfyui/) | Node-based UI to run image and video models locally. | tidak dipublikasikan |  | 2026-12-16 |

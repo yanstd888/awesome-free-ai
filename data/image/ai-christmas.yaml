@@ -1,0 +1,32 @@
+id: ai-christmas
+name: AI Christmas
+category: image
+url: https://aichristmas.io/
+summary: Christmas family portrait generator with a free watermarked preview and no sign-up.
+free_type: trial
+limits: Free watermarked preview + 1 retry; paid HD from $4.99
+access:
+- web
+requires:
+  account: false
+  credit_card: false
+tos: ok
+data_use: Uploads and creations deleted within 7 days; never used to train AI models.
+affiliation: none
+notes: Up to 6 people or pets per portrait; paid packs are one-time credits, no subscription.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://aichristmas.io/
+  quote: Free preview + one free retry · no sign-up
+  checked: '2026-12-22'
+- url: https://aichristmas.io/
+  quote: Free preview, no sign-up, no card. Unlock HD when you love it.
+  checked: '2026-12-22'
+- url: https://aichristmas.io/terms-of-service
+  quote: We never use your photos or creations to train AI models.
+  checked: '2026-12-22'
+- url: https://aichristmas.io/terms-of-service
+  quote: uploaded photos, generated photos and videos and watermarked previews are deleted automatically within 7 days
+  checked: '2026-12-22'

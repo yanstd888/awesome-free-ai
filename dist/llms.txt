@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 261 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
+> Curated, machine-readable list of free AI services: 262 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -190,6 +190,7 @@
 
 ## Free AI voice, speech and music tools
 
+- [60db](https://awesome-free-ai.yanstd.dev/s/60db/): Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. Limits: 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups. Base URL: https://api.60db.ai/v1. Verified 2026-12-22.
 - [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/): Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go. Limits: Not published; free trial then pay-as-you-go. Verified 2026-12-18.
 - [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/): Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. Limits: Not published. Verified 2026-12-20.
 - [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/): Free plan includes 20K credits/month plus $1/month in prepaid agent credit. Limits: 20K credits/month; $1 prepaid agent credit/month. Verified 2026-12-18.

@@ -1,0 +1,33 @@
+id: manifest
+name: Manifest
+category: gateways
+url: https://manifest.build/
+summary: Open-source, self-hosted LLM gateway with 700+ models behind one endpoint.
+free_type: open-source
+limits: null
+access:
+- self-host
+- api
+requires:
+  account: false
+  credit_card: false
+open_source:
+  license: MIT
+  repo: https://github.com/mnfst/llm-gateway
+tos: ok
+data_use: Self-hosted; prompts, keys and logs stay on your servers.
+affiliation: none
+notes: Docker image manifestdotbuild/manifest; optional hosted Manifest Cloud.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://manifest.build/
+  quote: Open Source LLM Gateway for Self-Hosted AI Governance
+  checked: '2026-12-22'
+- url: https://manifest.build/
+  quote: 700+ models behind one endpoint
+  checked: '2026-12-22'
+- url: https://manifest.build/
+  quote: Free and open source to self-host
+  checked: '2026-12-22'

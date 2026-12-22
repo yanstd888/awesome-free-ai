@@ -1,0 +1,26 @@
+id: ellipsis
+name: Ellipsis
+category: coding
+url: https://www.ellipsis.dev/
+summary: AI code review agent with a free tier; open-source projects handled case by case.
+free_type: permanent
+limits: Free tier; OSS usage arranged case by case
+access:
+- web
+- app
+requires:
+  account: true
+tos: ok
+data_use: null
+affiliation: none
+notes: 10% platform fee waived on first $1,000/month; unused allowance does not carry over.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.ellipsis.dev/pricing
+  quote: We have a free tier!
+  checked: '2026-12-22'
+- url: https://www.ellipsis.dev/pricing
+  quote: We support open source projects case by case. If you maintain one, email team@ellipsis.dev and we can set you up with free usage.
+  checked: '2026-12-22'

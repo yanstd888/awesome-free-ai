@@ -1,0 +1,30 @@
+id: what-the-diff
+name: What the Diff
+category: coding
+url: https://whatthediff.ai/
+summary: AI pull-request descriptions and refactoring with 25,000 free tokens a month.
+free_type: permanent
+limits: 25,000 tokens/month (~10 PRs); free plan rate limited
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+tos: ok
+data_use: null
+affiliation: none
+notes: Pro is $19/month; OSS projects can get a sponsored free plan.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://whatthediff.ai/pricing
+  quote: 25,000 tokens per month (~10 pull requests). No credit card required.
+  checked: '2026-12-22'
+- url: https://whatthediff.ai/pricing
+  quote: Unlimited repositories
+  checked: '2026-12-22'
+- url: https://whatthediff.ai/open-source
+  quote: We're sponsoring What the Diff to support open source projects
+  checked: '2026-12-22'

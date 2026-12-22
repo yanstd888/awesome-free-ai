@@ -1,0 +1,31 @@
+id: megaseek
+name: MegaSeek
+category: llm-api
+url: https://megaseek.dev/
+summary: OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash.
+free_type: permanent
+limits: 100M tokens/day; 10 RPM; 3 concurrent; 200K context
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+api:
+  openai_compatible: true
+  base_url: https://api.megaseek.dev/v1
+  keyless: false
+  models_endpoint_public: false
+tos: caution
+data_use: null
+affiliation: none
+notes: Free allowance resets 00:00 UTC; paid passes and request credits are optional.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://megaseek.dev/pricing
+  quote: Every account gets 100M tokens a day. Sign up, create a key and call the API.
+  checked: '2026-12-22'
+- url: https://megaseek.dev/pricing
+  quote: Rate limit 10 RPM Concurrent requests 3 Context 200K Daily tokens 100M
+  checked: '2026-12-22'

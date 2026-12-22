@@ -1,0 +1,26 @@
+id: greptile
+name: Greptile
+category: coding
+url: https://www.greptile.com/
+summary: AI code review agent with 100 free credits and pay-as-you-go pricing.
+free_type: credits
+limits: 100 free credits; then $1/credit
+access:
+- web
+- app
+requires:
+  account: true
+tos: ok
+data_use: null
+affiliation: none
+notes: Pro is pay-as-you-go at $1 per credit; Core is $100/month for unlimited Lite reviews.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.greptile.com/pricing
+  quote: Start with 100 free credits
+  checked: '2026-12-22'
+- url: https://www.greptile.com/pricing
+  quote: Then pay as you go at $1 per credit
+  checked: '2026-12-22'

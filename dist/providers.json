@@ -1064,6 +1064,27 @@
       "last_verified": "2026-12-19"
     },
     {
+      "id": "megaseek",
+      "name": "MegaSeek",
+      "url": "https://megaseek.dev/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/megaseek/",
+      "signup_url": null,
+      "base_url": "https://api.megaseek.dev/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "100M tokens/day; 10 RPM; 3 concurrent; 200K context",
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-22"
+    },
+    {
       "id": "merkium",
       "name": "Merkium",
       "url": "https://www.merkium.nl/",
@@ -1106,6 +1127,27 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "moark",
+      "name": "Moark (Gitee AI)",
+      "url": "https://moark.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/moark/",
+      "signup_url": null,
+      "base_url": "https://api.moark.com/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "100 free calls/day per account across models",
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-22"
     },
     {
       "id": "modelscope",
@@ -1595,6 +1637,26 @@
       "last_verified": "2026-12-21"
     },
     {
+      "id": "sail-research",
+      "name": "Sail Research",
+      "url": "https://www.sailresearch.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sail-research/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "$5/month free credits; Starter $0 + compute",
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "active",
+      "last_verified": "2026-12-22"
+    },
+    {
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "url": "https://cloud.sambanova.ai",
@@ -1961,6 +2023,27 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-19"
+    },
+    {
+      "id": "wallaby",
+      "name": "Wallaby",
+      "url": "https://wallabytoken.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/wallaby/",
+      "signup_url": null,
+      "base_url": "https://api.wallabytoken.com/v1/",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "$0.50 trial credit; no card; never expires (~50 calls)",
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": "Provider FAQ says prompt content logging is disabled.",
+      "status": "active",
+      "last_verified": "2026-12-22"
     },
     {
       "id": "zhipu-bigmodel",

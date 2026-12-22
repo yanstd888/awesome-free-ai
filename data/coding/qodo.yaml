@@ -1,0 +1,26 @@
+id: qodo
+name: Qodo
+category: coding
+url: https://www.qodo.ai/
+summary: AI code review and testing tools, free for open-source projects.
+free_type: permanent
+limits: Free for OSS projects; paid plans for teams
+access:
+- web
+- app
+requires:
+  account: true
+tos: ok
+data_use: null
+affiliation: none
+notes: OSS access is requested through Qodo's open-source program.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.qodo.ai/solutions/open-source/
+  quote: Qodo is Free for Open Source Projects
+  checked: '2026-12-22'
+- url: https://www.qodo.ai/solutions/open-source/
+  quote: Automate pull request reviews for open source projects
+  checked: '2026-12-22'

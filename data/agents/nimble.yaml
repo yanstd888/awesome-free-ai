@@ -1,0 +1,29 @@
+id: nimble
+name: Nimble
+category: agents
+url: https://www.nimbleway.com/
+summary: Web search and data APIs for agents with 5,000 free requests a month.
+free_type: permanent
+limits: 5,000 free requests/month; all APIs; no card
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+tos: ok
+data_use: null
+affiliation: none
+notes: Free plan is for evaluation; paid plans start at usage-based pricing.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.nimbleway.com/pricing
+  quote: 5,000 free requests per month
+  checked: '2026-12-22'
+- url: https://www.nimbleway.com/pricing
+  quote: Try every API for free
+  checked: '2026-12-22'
+- url: https://www.nimbleway.com/pricing
+  quote: No credit card required
+  checked: '2026-12-22'

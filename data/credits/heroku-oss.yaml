@@ -1,0 +1,27 @@
+id: heroku-oss
+name: Heroku Open Source Credit Program
+category: credits
+url: https://www.heroku.com/open-source-credit-program/
+summary: Heroku platform credits for OSS projects, typically $25-$500 per month for a year.
+free_type: credits
+limits: Platform credits for 12 months; typically $25-$500/month
+access:
+- web
+requires:
+  account: true
+  credit_card: true
+  other: Verified Heroku account
+tos: ok
+data_use: null
+affiliation: none
+notes: Allocation is discretionary and reviewed monthly; projects may re-apply yearly.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.heroku.com/open-source-credit-program/
+  quote: provides one year of platform credits to qualifying Open Source Software projects hosted on Heroku
+  checked: '2026-12-22'
+- url: https://www.heroku.com/open-source-credit-program/
+  quote: Salesforce expects most credit allocation amounts to range from $25 to $500 USD per month.
+  checked: '2026-12-22'

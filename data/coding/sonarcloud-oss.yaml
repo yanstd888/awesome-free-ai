@@ -1,0 +1,27 @@
+id: sonarcloud-oss
+name: SonarQube for OSS
+category: coding
+url: https://www.sonarsource.com/products/sonarcloud/
+summary: Free SonarQube and AI code review for public OSI-licensed repositories.
+free_type: permanent
+limits: 'OSS: free forever; Team free up to 50k LOC private'
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+tos: ok
+data_use: null
+affiliation: none
+notes: Paid Team starts at $34/month for 100k LOC; OSS gets Pro-equivalent features.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.sonarsource.com/plans-and-pricing/
+  quote: OSS maintainers Free forever Public, OSI-licensed repos get SonarQube for OSS and Gitar AI Code Review for OSS, with the same features as the paid Pro plan.
+  checked: '2026-12-22'
+- url: https://www.sonarsource.com/plans-and-pricing/
+  quote: Developers Free forever SonarQube Team Plan, free for your private projects up to 50k LOC. No card, no expiry.
+  checked: '2026-12-22'

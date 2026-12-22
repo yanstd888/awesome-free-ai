@@ -1,0 +1,25 @@
+id: claude-oss
+name: Claude for Open Source
+category: credits
+url: https://claude.com/contact-sales/claude-for-oss
+summary: Anthropic program giving eligible OSS maintainers six months of Claude Ultra.
+free_type: credits
+limits: 6 months of Claude Ultra
+access:
+- web
+- app
+- cli
+requires:
+  account: true
+  other: Maintainer or contributor application
+tos: ok
+data_use: null
+affiliation: none
+notes: Eligibility covers maintainers and contributors with significant external impact.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://claude.com/contact-sales/claude-for-oss
+  quote: 6 months of Claude Ultra on us.
+  checked: '2026-12-22'

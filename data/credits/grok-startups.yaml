@@ -1,0 +1,26 @@
+id: grok-startups
+name: Grok for Startups
+category: credits
+url: https://grok.com/startups
+summary: xAI startup program with a Grok credit grant across Grok, Build, Bot and API.
+free_type: credits
+limits: 'Not published; one credit grant across Grok products'
+access:
+- web
+requires:
+  account: true
+  other: Startup application
+tos: ok
+data_use: null
+affiliation: none
+notes: Credit amount is not published; one balance covers Grok, Build, Bot and API.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://grok.com/startups
+  quote: Accepted startups receive a credit grant that works across every Grok product
+  checked: '2026-12-22'
+- url: https://grok.com/startups
+  quote: One credit balance for the full portfolio
+  checked: '2026-12-22'

@@ -1,0 +1,25 @@
+id: sail-research
+name: Sail Research
+category: llm-api
+url: https://www.sailresearch.com/
+summary: Open-model inference API with $5 in free credits every month.
+free_type: credits
+limits: $5/month free credits; Starter $0 + compute
+access:
+- api
+requires:
+  account: true
+tos: ok
+data_use: null
+affiliation: none
+notes: Cached input is free on DeepSeek V4.1 Flash in the Flex tier.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.sailresearch.com/pricing
+  quote: $5 / month in free credits
+  checked: '2026-12-22'
+- url: https://www.sailresearch.com/pricing
+  quote: Starter $0 + compute / month
+  checked: '2026-12-22'

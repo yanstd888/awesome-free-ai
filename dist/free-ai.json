@@ -6,22 +6,22 @@
   "updated": "2026-12-22",
   "bot_checked_at": "2026-12-22T07:32:45.845Z",
   "counts": {
-    "total": 262,
-    "verified": 251,
+    "total": 290,
+    "verified": 279,
     "by_category": {
-      "llm-api": 92,
+      "llm-api": 96,
       "chat": 18,
-      "coding": 24,
+      "coding": 36,
       "image": 19,
       "video": 14,
       "audio": 21,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
-      "credits": 7,
+      "credits": 16,
       "local": 11,
-      "agents": 22,
-      "hosting": 6,
-      "gateways": 7
+      "agents": 23,
+      "hosting": 7,
+      "gateways": 8
     }
   },
   "categories": [
@@ -2623,6 +2623,50 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/meganova/"
     },
     {
+      "id": "megaseek",
+      "name": "MegaSeek",
+      "category": "llm-api",
+      "url": "https://megaseek.dev/",
+      "summary": "OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash.",
+      "free_type": "permanent",
+      "limits": "100M tokens/day; 10 RPM; 3 concurrent; 200K context",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.megaseek.dev/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "tos": "caution",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Free allowance resets 00:00 UTC; paid passes and request credits are optional.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://megaseek.dev/pricing",
+          "quote": "Every account gets 100M tokens a day. Sign up, create a key and call the API.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://megaseek.dev/pricing",
+          "quote": "Rate limit 10 RPM Concurrent requests 3 Context 200K Daily tokens 100M",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/megaseek/"
+    },
+    {
       "id": "merkium",
       "name": "Merkium",
       "category": "llm-api",
@@ -2713,6 +2757,55 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:49.117Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/mixlayer/"
+    },
+    {
+      "id": "moark",
+      "name": "Moark (Gitee AI)",
+      "category": "llm-api",
+      "url": "https://moark.com/",
+      "summary": "Gitee AI model plaza with a daily free API allowance across hosted models.",
+      "free_type": "permanent",
+      "limits": "100 free calls/day per account across models",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.moark.com/v1",
+        "keyless": false
+      },
+      "tos": "caution",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Free experience token is capped and not for production; API probe timed out from this network.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://moark.com/docs/getting-started",
+          "quote": "每个账号每天可以免费调用各种模型，共 100 次",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://moark.com/docs/account/access-token",
+          "quote": "免费体验访问令牌",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://moark.com/docs/account/access-token",
+          "quote": "无需购买资源即可体验接口调用",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/moark/"
     },
     {
       "id": "modelscope",
@@ -3814,6 +3907,43 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/routeway/"
     },
     {
+      "id": "sail-research",
+      "name": "Sail Research",
+      "category": "llm-api",
+      "url": "https://www.sailresearch.com/",
+      "summary": "Open-model inference API with $5 in free credits every month.",
+      "free_type": "credits",
+      "limits": "$5/month free credits; Starter $0 + compute",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Cached input is free on DeepSeek V4.1 Flash in the Flex tier.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.sailresearch.com/pricing",
+          "quote": "$5 / month in free credits",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.sailresearch.com/pricing",
+          "quote": "Starter $0 + compute / month",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sail-research/"
+    },
+    {
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "category": "llm-api",
@@ -4638,6 +4768,54 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:55.613Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/volcengine-ark/"
+    },
+    {
+      "id": "wallaby",
+      "name": "Wallaby",
+      "category": "llm-api",
+      "url": "https://wallabytoken.com/",
+      "summary": "OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card.",
+      "free_type": "credits",
+      "limits": "$0.50 trial credit; no card; never expires (~50 calls)",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.wallabytoken.com/v1/",
+        "keyless": false
+      },
+      "tos": "ok",
+      "data_use": "Provider FAQ says prompt content logging is disabled.",
+      "affiliation": "none",
+      "notes": "First top-up can be $5 for qualifying accounts; trial credit is one-time.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://wallabytoken.com/",
+          "quote": "Get $0.50 free credit",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://wallabytoken.com/",
+          "quote": "no card · no top-up · never expires",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://wallabytoken.com/",
+          "quote": "Do you log my prompts? No",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/wallaby/"
     },
     {
       "id": "zhipu-bigmodel",
@@ -5697,9 +5875,9 @@
       "name": "CodeRabbit",
       "category": "coding",
       "url": "https://www.coderabbit.ai/",
-      "summary": "AI code review tool with a 14-day Advanced trial and no credit card required.",
-      "free_type": "trial",
-      "limits": "14-day Advanced trial, then paid per review; no card required for trial",
+      "summary": "AI code review with a 14-day Advanced trial and free reviews for OSS public repos.",
+      "free_type": "permanent",
+      "limits": "Free for OSS public repos; 14-day Advanced trial for private repos",
       "access": [
         "web",
         "app"
@@ -5714,9 +5892,9 @@
       "data_use": null,
       "ninerouterx_id": null,
       "affiliation": "none",
-      "notes": "Trial is for Advanced; paid per review after.",
+      "notes": "OSS reviews need no application; paid per review after the trial.",
       "status": "active",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-22",
       "added": "2026-12-19",
       "evidence": [
         {
@@ -5728,6 +5906,16 @@
           "url": "https://www.coderabbit.ai/pricing",
           "quote": "No credit card",
           "checked": "2026-12-19"
+        },
+        {
+          "url": "https://www.coderabbit.ai/oss",
+          "quote": "Free for OSS",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.coderabbit.ai/oss",
+          "quote": "No. You can enable free CodeRabbit Review on supported public repositories without an application.",
+          "checked": "2026-12-22"
         }
       ],
       "display_status": "active",
@@ -5778,6 +5966,123 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/continue/"
     },
     {
+      "id": "cubic",
+      "name": "Cubic",
+      "category": "coding",
+      "url": "https://www.cubic.dev/",
+      "summary": "AI code review agent with a free plan and free reviews for public repositories.",
+      "free_type": "permanent",
+      "limits": "20 AI reviews/month per org; public repos have fair-use allowance",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "7-day trial; paid Team, Pro and Max plans add reviewed-line allowances.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://docs.cubic.dev/account/subscription",
+          "quote": "The free plan includes 20 AI reviews per month, shared across repositories in your GitHub organization.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://docs.cubic.dev/account/subscription",
+          "quote": "Public repositories on the free plan use a separate public fair-use allowance.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.cubic.dev/pricing-plans",
+          "quote": "cubic is free for open source teams.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cubic/"
+    },
+    {
+      "id": "ellipsis",
+      "name": "Ellipsis",
+      "category": "coding",
+      "url": "https://www.ellipsis.dev/",
+      "summary": "AI code review agent with a free tier; open-source projects handled case by case.",
+      "free_type": "permanent",
+      "limits": "Free tier; OSS usage arranged case by case",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "10% platform fee waived on first $1,000/month; unused allowance does not carry over.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.ellipsis.dev/pricing",
+          "quote": "We have a free tier!",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.ellipsis.dev/pricing",
+          "quote": "We support open source projects case by case. If you maintain one, email team@ellipsis.dev and we can set you up with free usage.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ellipsis/"
+    },
+    {
+      "id": "factory",
+      "name": "Factory",
+      "category": "coding",
+      "url": "https://factory.com/",
+      "summary": "AI coding agent with free access for open-source contributors.",
+      "free_type": "permanent",
+      "limits": "Not published; free access for OSS contributors",
+      "access": [
+        "web",
+        "cli",
+        "ide"
+      ],
+      "requires": {
+        "account": true,
+        "other": "OSS contributor application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "OSS quota is not published; application asks for GitHub username and contributions.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://factory.com/oss",
+          "quote": "Factory offers free access to our AI-powered tools for open source contributors.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/factory/"
+    },
+    {
       "id": "github-copilot-free",
       "name": "GitHub Copilot Free",
       "category": "coding",
@@ -5817,6 +6122,47 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/github-copilot-free/"
     },
     {
+      "id": "github-copilot-pro-oss",
+      "name": "GitHub Copilot Pro for OSS",
+      "category": "coding",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+      "summary": "Free GitHub Copilot Pro for maintainers of popular open-source repositories.",
+      "free_type": "permanent",
+      "limits": "Copilot Pro free while eligible; rechecked monthly",
+      "access": [
+        "ide",
+        "cli",
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Maintainer of a popular OSS repository"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Eligibility is checked in Copilot settings; no star threshold is published.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+          "quote": "As a maintainer of a popular open-source repository.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+          "quote": "GitHub reevaluates your eligibility every month.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/github-copilot-pro-oss/"
+    },
+    {
       "id": "goose",
       "name": "Goose",
       "category": "coding",
@@ -5848,6 +6194,44 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:38.506Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/goose/"
+    },
+    {
+      "id": "greptile",
+      "name": "Greptile",
+      "category": "coding",
+      "url": "https://www.greptile.com/",
+      "summary": "AI code review agent with 100 free credits and pay-as-you-go pricing.",
+      "free_type": "credits",
+      "limits": "100 free credits; then $1/credit",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Pro is pay-as-you-go at $1 per credit; Core is $100/month for unlimited Lite reviews.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.greptile.com/pricing",
+          "quote": "Start with 100 free credits",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.greptile.com/pricing",
+          "quote": "Then pay as you go at $1 per credit",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/greptile/"
     },
     {
       "id": "jetbrains-ai",
@@ -5896,6 +6280,44 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/jetbrains-ai/"
     },
     {
+      "id": "jetbrains-oss",
+      "name": "JetBrains Open Source License",
+      "category": "coding",
+      "url": "https://www.jetbrains.com/shop/eform/opensource",
+      "summary": "Free JetBrains All Products Pack and Team Tools licenses for open-source projects.",
+      "free_type": "permanent",
+      "limits": "Free All Products Pack + Team Tools for non-commercial OSS",
+      "access": [
+        "ide"
+      ],
+      "requires": {
+        "account": true,
+        "other": "OSS project application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Separate from the jetbrains-ai free tier; license is for project contributors only.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.jetbrains.com/shop/eform/opensource",
+          "quote": "JetBrains can support your open source project by providing free All Products Pack and Team Tools licenses",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.jetbrains.com/shop/eform/opensource",
+          "quote": "will be used only for non-commercial open source development",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/jetbrains-oss/"
+    },
+    {
       "id": "jules",
       "name": "Jules",
       "category": "coding",
@@ -5932,6 +6354,50 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:38.591Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/jules/"
+    },
+    {
+      "id": "keploy",
+      "name": "Keploy",
+      "category": "coding",
+      "url": "https://keploy.io/",
+      "summary": "Open-source API and integration testing agent with free OSS sponsorship.",
+      "free_type": "open-source",
+      "limits": "OSS sponsorship: full testing suite, up to $38k/year value",
+      "access": [
+        "cli",
+        "self-host",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "other": "OSS sponsorship application"
+      },
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/keploy/keploy"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Sponsorship is evaluated on repo activity, community size and visibility.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://keploy.io/oss-sponsorship",
+          "quote": "Free AI-powered test generation for open source projects.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://keploy.io/oss-sponsorship",
+          "quote": "Up to $38k/year value",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/keploy/"
     },
     {
       "id": "kilo-code",
@@ -6163,6 +6629,50 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/openhands/"
     },
     {
+      "id": "pullfrog",
+      "name": "Pullfrog",
+      "category": "coding",
+      "url": "https://pullfrog.com/",
+      "summary": "GitHub pull-request review bot, free for personal and open-source repos.",
+      "free_type": "permanent",
+      "limits": "Unlimited runs on personal/public repos; BYO model key or subscription",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Private org repos: $30/month per organization after a 30-day trial.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://pullfrog.com/",
+          "quote": "Pullfrog is now free for personal and open-source usage",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://pullfrog.com/",
+          "quote": "Unlimited runs",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://pullfrog.com/",
+          "quote": "No card required.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/pullfrog/"
+    },
+    {
       "id": "qoder",
       "name": "Qoder",
       "category": "coding",
@@ -6201,6 +6711,44 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qoder/"
     },
     {
+      "id": "qodo",
+      "name": "Qodo",
+      "category": "coding",
+      "url": "https://www.qodo.ai/",
+      "summary": "AI code review and testing tools, free for open-source projects.",
+      "free_type": "permanent",
+      "limits": "Free for OSS projects; paid plans for teams",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "OSS access is requested through Qodo's open-source program.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.qodo.ai/solutions/open-source/",
+          "quote": "Qodo is Free for Open Source Projects",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.qodo.ai/solutions/open-source/",
+          "quote": "Automate pull request reviews for open source projects",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/qodo/"
+    },
+    {
       "id": "qwen-code",
       "name": "Qwen Code",
       "category": "coding",
@@ -6237,6 +6785,94 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:38.847Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/qwen-code/"
+    },
+    {
+      "id": "sonarcloud-oss",
+      "name": "SonarQube for OSS",
+      "category": "coding",
+      "url": "https://www.sonarsource.com/products/sonarcloud/",
+      "summary": "Free SonarQube and AI code review for public OSI-licensed repositories.",
+      "free_type": "permanent",
+      "limits": "OSS: free forever; Team free up to 50k LOC private",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Paid Team starts at $34/month for 100k LOC; OSS gets Pro-equivalent features.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.sonarsource.com/plans-and-pricing/",
+          "quote": "OSS maintainers Free forever Public, OSI-licensed repos get SonarQube for OSS and Gitar AI Code Review for OSS, with the same features as the paid Pro plan.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.sonarsource.com/plans-and-pricing/",
+          "quote": "Developers Free forever SonarQube Team Plan, free for your private projects up to 50k LOC. No card, no expiry.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/sonarcloud-oss/"
+    },
+    {
+      "id": "testmu",
+      "name": "TestMu AI",
+      "category": "coding",
+      "url": "https://www.testmuai.com/",
+      "summary": "AI agent testing platform with a free plan and free OSS licenses.",
+      "free_type": "permanent",
+      "limits": "Free: 500 credits once; OSS: unlimited free testing licenses",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "7-day trial adds 10,000 one-time credits; paid AI plans from $49/month.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.testmuai.com/open-source/",
+          "quote": "Unlimited open-source testing",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.testmuai.com/open-source/",
+          "quote": "Get free licenses to test your open-source projects",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.testmuai.com/pricing/",
+          "quote": "500 credits once",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.testmuai.com/pricing/",
+          "quote": "No card needed",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/testmu/"
     },
     {
       "id": "trae",
@@ -6353,6 +6989,50 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:39.157Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/warp/"
+    },
+    {
+      "id": "what-the-diff",
+      "name": "What the Diff",
+      "category": "coding",
+      "url": "https://whatthediff.ai/",
+      "summary": "AI pull-request descriptions and refactoring with 25,000 free tokens a month.",
+      "free_type": "permanent",
+      "limits": "25,000 tokens/month (~10 PRs); free plan rate limited",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Pro is $19/month; OSS projects can get a sponsored free plan.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://whatthediff.ai/pricing",
+          "quote": "25,000 tokens per month (~10 pull requests). No credit card required.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://whatthediff.ai/pricing",
+          "quote": "Unlimited repositories",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://whatthediff.ai/open-source",
+          "quote": "We're sponsoring What the Diff to support open source projects",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/what-the-diff/"
     },
     {
       "id": "windsurf-free",
@@ -9404,6 +10084,41 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/aws-activate/"
     },
     {
+      "id": "claude-oss",
+      "name": "Claude for Open Source",
+      "category": "credits",
+      "url": "https://claude.com/contact-sales/claude-for-oss",
+      "summary": "Anthropic program giving eligible OSS maintainers six months of Claude Ultra.",
+      "free_type": "credits",
+      "limits": "6 months of Claude Ultra",
+      "access": [
+        "web",
+        "app",
+        "cli"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Maintainer or contributor application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Eligibility covers maintainers and contributors with significant external impact.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://claude.com/contact-sales/claude-for-oss",
+          "quote": "6 months of Claude Ultra on us.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/claude-oss/"
+    },
+    {
       "id": "cloudflare-startups",
       "name": "Cloudflare for Startups",
       "category": "credits",
@@ -9437,6 +10152,46 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:39.561Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/cloudflare-startups/"
+    },
+    {
+      "id": "openai-codex-oss",
+      "name": "Codex for Open Source",
+      "category": "credits",
+      "url": "https://openai.com/form/codex-for-oss/",
+      "summary": "OpenAI program giving OSS maintainers six months of ChatGPT Pro and Codex credits.",
+      "free_type": "credits",
+      "limits": "6 months ChatGPT Pro; conditional Codex Security API credits",
+      "access": [
+        "web",
+        "cli",
+        "ide"
+      ],
+      "requires": {
+        "account": true,
+        "other": "OSS maintainer application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Selected maintainers only; Codex Security API credits depend on project needs.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://openai.com/form/codex-for-oss/",
+          "quote": "Selected maintainers receive: 6 months of ChatGPT Pro, which includes Codex",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://openai.com/form/codex-for-oss/",
+          "quote": "Maintainers of active open-source projects can apply.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/openai-codex-oss/"
     },
     {
       "id": "github-student-pack",
@@ -9474,6 +10229,44 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/github-student-pack/"
     },
     {
+      "id": "gmi-cloud-scale",
+      "name": "GMI Cloud SCALE",
+      "category": "credits",
+      "url": "https://www.gmicloud.ai/",
+      "summary": "Equity-free startup program with MaaS credits and up to $40K+ in total value.",
+      "free_type": "credits",
+      "limits": "Up to $40K+ structured credits; 1:1 matching as you scale",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Startup application; 6-week program"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "6-week equity-free program; Cohort 3 runs Spring 2027.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.gmicloud.ai/en/company/scale",
+          "quote": "Up to $40K+ in Structured Credits",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.gmicloud.ai/en/company/scale",
+          "quote": "100% Equity-Free",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/gmi-cloud-scale/"
+    },
+    {
       "id": "google-for-startups-cloud",
       "name": "Google for Startups Cloud Program",
       "category": "credits",
@@ -9507,6 +10300,122 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:39.710Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/google-for-startups-cloud/"
+    },
+    {
+      "id": "grok-startups",
+      "name": "Grok for Startups",
+      "category": "credits",
+      "url": "https://grok.com/startups",
+      "summary": "xAI startup program with a Grok credit grant across Grok, Build, Bot and API.",
+      "free_type": "credits",
+      "limits": "Not published; one credit grant across Grok products",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Startup application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Credit amount is not published; one balance covers Grok, Build, Bot and API.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://grok.com/startups",
+          "quote": "Accepted startups receive a credit grant that works across every Grok product",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://grok.com/startups",
+          "quote": "One credit balance for the full portfolio",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/grok-startups/"
+    },
+    {
+      "id": "heroku-oss",
+      "name": "Heroku Open Source Credit Program",
+      "category": "credits",
+      "url": "https://www.heroku.com/open-source-credit-program/",
+      "summary": "Heroku platform credits for OSS projects, typically $25-$500 per month for a year.",
+      "free_type": "credits",
+      "limits": "Platform credits for 12 months; typically $25-$500/month",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": true,
+        "other": "Verified Heroku account"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Allocation is discretionary and reviewed monthly; projects may re-apply yearly.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.heroku.com/open-source-credit-program/",
+          "quote": "provides one year of platform credits to qualifying Open Source Software projects hosted on Heroku",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.heroku.com/open-source-credit-program/",
+          "quote": "Salesforce expects most credit allocation amounts to range from $25 to $500 USD per month.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/heroku-oss/"
+    },
+    {
+      "id": "indent",
+      "name": "Indent",
+      "category": "credits",
+      "url": "https://indent.com/",
+      "summary": "AI coworker platform with $10k in startup credits for approved teams.",
+      "free_type": "credits",
+      "limits": "$10k Indent Credits; loaded on approval",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Startup application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Credits are loaded into the account on the day the startup is approved.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://indent.com/startups",
+          "quote": "$10k in Indent Credits",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://indent.com/startups",
+          "quote": "Loaded into your account the day you're approved.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/indent/"
     },
     {
       "id": "microsoft-for-startups",
@@ -9579,6 +10488,45 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/nvidia-inception/"
     },
     {
+      "id": "ona-oss",
+      "name": "Ona for Open Source",
+      "category": "credits",
+      "url": "https://ona.com/open-source",
+      "summary": "Ona program giving OSS maintainers up to $200 in monthly free credits.",
+      "free_type": "credits",
+      "limits": "Up to $200/month in free credits",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Maintainer/core contributor application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Applications are usually processed within a few days.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://ona.com/open-source",
+          "quote": "Up to $200 in monthly free credits",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://ona.com/open-source",
+          "quote": "Most applications are processed within a few days.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ona-oss/"
+    },
+    {
       "id": "oracle-cloud",
       "name": "Oracle Cloud Infrastructure",
       "category": "credits",
@@ -9624,6 +10572,92 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:39.799Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/oracle-cloud/"
+    },
+    {
+      "id": "render-startups",
+      "name": "Render for Startups",
+      "category": "credits",
+      "url": "https://render.com/startups",
+      "summary": "Render startup program with $500 to $25K in platform credits.",
+      "free_type": "credits",
+      "limits": "Startup credits $500-$25K by tier; valid 1 year",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "other": "Startup application"
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Credits are for Render hosting, not model inference.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://render.com/startups",
+          "quote": "$500 in startup credits",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://render.com/startups",
+          "quote": "All credits are valid for 1-year from time of approval",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://render.com/startups",
+          "quote": "$25K in startup credits for startups with $1M in funding or more",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/render-startups/"
+    },
+    {
+      "id": "upcloud",
+      "name": "UpCloud",
+      "category": "credits",
+      "url": "https://upcloud.com/",
+      "summary": "Cloud hosting with a free trial and startup program credits.",
+      "free_type": "credits",
+      "limits": "7-day trial + €10; startup credits €1,000-€25,000",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Card verification is required; startup credits need approval.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://upcloud.com/docs/getting-started/free-trial/",
+          "quote": "You also get €10 of free credit",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://upcloud.com/docs/getting-started/free-trial/",
+          "quote": "Just verify your identity with a credit card and billing information to enter the free trial.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://upcloud.com/upcloud-startup-program/",
+          "quote": "up to €25,000 free credits",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/upcloud/"
     },
     {
       "id": "anythingllm",
@@ -10600,6 +11634,49 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/n8n/"
     },
     {
+      "id": "nimble",
+      "name": "Nimble",
+      "category": "agents",
+      "url": "https://www.nimbleway.com/",
+      "summary": "Web search and data APIs for agents with 5,000 free requests a month.",
+      "free_type": "permanent",
+      "limits": "5,000 free requests/month; all APIs; no card",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Free plan is for evaluation; paid plans start at usage-based pricing.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.nimbleway.com/pricing",
+          "quote": "5,000 free requests per month",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.nimbleway.com/pricing",
+          "quote": "Try every API for free",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.nimbleway.com/pricing",
+          "quote": "No credit card required",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/nimble/"
+    },
+    {
       "id": "ocr-space",
       "name": "OCR.Space",
       "category": "agents",
@@ -11020,6 +12097,48 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/orkas/"
     },
     {
+      "id": "azion",
+      "name": "Azion",
+      "category": "hosting",
+      "url": "https://www.azion.com/",
+      "summary": "Edge platform with a free Hobby plan; AI Inference is preview by approval.",
+      "free_type": "permanent",
+      "limits": "Hobby: 1 TB transfer, 10M requests, 10 GB storage",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true
+      },
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "AI Inference Preview requires approval; free plan covers edge hosting and SQL preview.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://www.azion.com/en/pricing/",
+          "quote": "Hobby Free All features available",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.azion.com/en/pricing/",
+          "quote": "AI Inference Preview access Upon request (subject to approval)",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://www.azion.com/en/pricing/",
+          "quote": "Data Transfer 1 TB / month included",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/azion/"
+    },
+    {
       "id": "cloudflare-workers",
       "name": "Cloudflare Workers",
       "category": "hosting",
@@ -11364,6 +12483,54 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:40.771Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/litellm/"
+    },
+    {
+      "id": "manifest",
+      "name": "Manifest",
+      "category": "gateways",
+      "url": "https://manifest.build/",
+      "summary": "Open-source, self-hosted LLM gateway with 700+ models behind one endpoint.",
+      "free_type": "open-source",
+      "limits": null,
+      "access": [
+        "self-host",
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false
+      },
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/mnfst/llm-gateway"
+      },
+      "tos": "ok",
+      "data_use": "Self-hosted; prompts, keys and logs stay on your servers.",
+      "affiliation": "none",
+      "notes": "Docker image manifestdotbuild/manifest; optional hosted Manifest Cloud.",
+      "status": "active",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://manifest.build/",
+          "quote": "Open Source LLM Gateway for Self-Hosted AI Governance",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://manifest.build/",
+          "quote": "700+ models behind one endpoint",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://manifest.build/",
+          "quote": "Free and open source to self-host",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/manifest/"
     },
     {
       "id": "omniroute",

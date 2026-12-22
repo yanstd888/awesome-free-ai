@@ -1,0 +1,28 @@
+id: azion
+name: Azion
+category: hosting
+url: https://www.azion.com/
+summary: Edge platform with a free Hobby plan; AI Inference is preview by approval.
+free_type: permanent
+limits: 'Hobby: 1 TB transfer, 10M requests, 10 GB storage'
+access:
+- web
+requires:
+  account: true
+tos: ok
+data_use: null
+affiliation: none
+notes: AI Inference Preview requires approval; free plan covers edge hosting and SQL preview.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.azion.com/en/pricing/
+  quote: Hobby Free All features available
+  checked: '2026-12-22'
+- url: https://www.azion.com/en/pricing/
+  quote: AI Inference Preview access Upon request (subject to approval)
+  checked: '2026-12-22'
+- url: https://www.azion.com/en/pricing/
+  quote: Data Transfer 1 TB / month included
+  checked: '2026-12-22'

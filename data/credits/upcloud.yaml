@@ -1,0 +1,29 @@
+id: upcloud
+name: UpCloud
+category: credits
+url: https://upcloud.com/
+summary: Cloud hosting with a free trial and startup program credits.
+free_type: credits
+limits: 7-day trial + €10; startup credits €1,000-€25,000
+access:
+- web
+requires:
+  account: true
+  credit_card: true
+tos: ok
+data_use: null
+affiliation: none
+notes: Card verification is required; startup credits need approval.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://upcloud.com/docs/getting-started/free-trial/
+  quote: You also get €10 of free credit
+  checked: '2026-12-22'
+- url: https://upcloud.com/docs/getting-started/free-trial/
+  quote: Just verify your identity with a credit card and billing information to enter the free trial.
+  checked: '2026-12-22'
+- url: https://upcloud.com/upcloud-startup-program/
+  quote: up to €25,000 free credits
+  checked: '2026-12-22'

@@ -1,0 +1,27 @@
+id: ona-oss
+name: Ona for Open Source
+category: credits
+url: https://ona.com/open-source
+summary: Ona program giving OSS maintainers up to $200 in monthly free credits.
+free_type: credits
+limits: Up to $200/month in free credits
+access:
+- web
+- app
+requires:
+  account: true
+  other: Maintainer/core contributor application
+tos: ok
+data_use: null
+affiliation: none
+notes: Applications are usually processed within a few days.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://ona.com/open-source
+  quote: Up to $200 in monthly free credits
+  checked: '2026-12-22'
+- url: https://ona.com/open-source
+  quote: Most applications are processed within a few days.
+  checked: '2026-12-22'

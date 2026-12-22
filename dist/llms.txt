@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 262 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
+> Curated, machine-readable list of free AI services: 290 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -56,8 +56,10 @@
 - [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/): Free plan with three API keys, hosted chat and baseline rate limits, no card required. Limits: Not published; 3 API keys and baseline rate limits on the free plan. Verified 2026-12-18.
 - [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/): Turkish LLM gateway with a free model catalog; exact rate limits are not published. Limits: Not published; free models listed in the catalog. Base URL: https://llmtr.com/v1. Verified 2026-12-18.
 - [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/): Free Tier 1 access to smaller hosted models without a credit card. Limits: Tier 1 free; models under 100B; free daily quota, amount not published. Base URL: https://api.meganova.ai/v1. Verified 2026-12-19.
+- [MegaSeek](https://awesome-free-ai.yanstd.dev/s/megaseek/): OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. Limits: 100M tokens/day; 10 RPM; 3 concurrent; 200K context. Base URL: https://api.megaseek.dev/v1. Verified 2026-12-22.
 - [Merkium](https://awesome-free-ai.yanstd.dev/s/merkium/): Charon and Neptune are free; no credit card or billing step required. Limits: 30 requests/minute per API key; Charon and Neptune are free. Base URL: https://chat.merkium.nl/api/v1. Verified 2026-12-18.
 - [Mixlayer](https://awesome-free-ai.yanstd.dev/s/mixlayer/): Free model access without prepaid credit; paid models draw from account credit. Limits: Not published; free models need no prepaid credit. Verified 2026-12-18.
+- [Moark (Gitee AI)](https://awesome-free-ai.yanstd.dev/s/moark/): Gitee AI model plaza with a daily free API allowance across hosted models. Limits: 100 free calls/day per account across models. Base URL: https://api.moark.com/v1. Verified 2026-12-22.
 - [ModelScope API-Inference](https://awesome-free-ai.yanstd.dev/s/modelscope/): Free API inference for registered users on selected open models. Base URL: https://api-inference.modelscope.cn/v1. Verified 2026-12-16.
 - [Munito](https://awesome-free-ai.yanstd.dev/s/munito/): Free tier for phone-verified accounts on a hosted model API. Limits: Free tier for a verified phone number while capacity lasts; amount not published. Verified 2026-12-19.
 - [Nebius Token Factory](https://awesome-free-ai.yanstd.dev/s/nebius/): Nebius Token Factory serves open models; AI Cloud credits are available via the AI Builder Program. Limits: $25 in AI Cloud credits via the AI Builder Program. Base URL: https://api.tokenfactory.nebius.com/v1/. Verified 2026-12-16.
@@ -80,6 +82,7 @@
 - [Replicate](https://awesome-free-ai.yanstd.dev/s/replicate/): Free runs on select public models before billing setup is required. Limits: Free runs on select models; billing required after a short allowance. Verified 2026-12-19.
 - [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/): Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Base URL: https://router.requesty.ai/v1. Verified 2026-12-18.
 - [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/): Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Base URL: https://api.routeway.ai/v1. Verified 2026-12-21.
+- [Sail Research](https://awesome-free-ai.yanstd.dev/s/sail-research/): Open-model inference API with $5 in free credits every month. Limits: $5/month free credits; Starter $0 + compute. Verified 2026-12-22.
 - [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/): Free-tier API access to open models with daily rate limits. Limits: 20 RPM, 20 RPD, 200,000 tokens/day per model (Free Tier). Base URL: https://api.sambanova.ai/v1. Verified 2026-12-21.
 - [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/): Free token allowance on hosted open models in Europe. Limits: 1,000,000 tokens for new customers. Base URL: https://api.scaleway.ai/v1. Verified 2026-12-16.
 - [SEA-LION](https://awesome-free-ai.yanstd.dev/s/sea-lion/): Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute. Limits: 10 requests/minute; proof-of-concept only; no limit increase. Base URL: https://api.sea-lion.ai/v1. Verified 2026-12-19.
@@ -97,6 +100,7 @@
 - [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/): Every Vercel team gets $5/month in AI Gateway credits for free-tier models. Limits: $5/month credit, free-tier models only. Base URL: https://ai-gateway.vercel.sh/v1. Verified 2026-12-16.
 - [VLM Run](https://awesome-free-ai.yanstd.dev/s/vlm-run/): Vision-language API with a $0 Starter plan, $10 signup balance and a 10 request/min cap. Limits: Starter $0/mo; $10 one-time signup balance; up to 10 requests/min. Verified 2026-12-19.
 - [Volcengine Ark](https://awesome-free-ai.yanstd.dev/s/volcengine-ark/): Free trial inference quota for new Volcengine Ark users, applied per model. Limits: Trial inference quota per model; amount in console; excludes plugins and knowledge base. Verified 2026-12-19.
+- [Wallaby](https://awesome-free-ai.yanstd.dev/s/wallaby/): OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card. Limits: $0.50 trial credit; no card; never expires (~50 calls). Base URL: https://api.wallabytoken.com/v1/. Verified 2026-12-22.
 - [Z.AI / Zhipu Open Platform](https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/): GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. Limits: GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache. Base URL: https://open.bigmodel.cn/api/paas/v4. Verified 2026-12-16.
 - [Zro MoonMath](https://awesome-free-ai.yanstd.dev/s/zro-moonmath/): DeepSeek V4.1 Flash free every day with a resetting allowance; requests may be retained. Limits: Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily. Verified 2026-12-18.
 - [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/): Inference platform offering trial services free for a limited period. Limits: Trial Services may be free for a limited period; amount not published. Not verified yet.
@@ -128,23 +132,35 @@
 - [Amazon Q Developer Free](https://awesome-free-ai.yanstd.dev/s/amazon-q-developer/): Perpetual free tier with 50 agentic requests per month for AWS Builder ID or IAM users. Limits: 50 agentic requests/month; 1,000 lines of code/month for Java upgrades. Verified 2026-12-16.
 - [Bolt.new](https://awesome-free-ai.yanstd.dev/s/bolt-new/): Browser-based full-stack app builder with a free token allowance. Limits: 1M tokens per month; 300K tokens daily limit. Verified 2026-12-16.
 - [Cline](https://awesome-free-ai.yanstd.dev/s/cline/): Open-source coding agent for IDE and CLI with rotating free model promotions. Limits: Free model promotions: limited usage quota, rotating models. Verified 2026-12-16.
-- [CodeRabbit](https://awesome-free-ai.yanstd.dev/s/coderabbit/): AI code review tool with a 14-day Advanced trial and no credit card required. Limits: 14-day Advanced trial, then paid per review; no card required for trial. Verified 2026-12-19.
+- [CodeRabbit](https://awesome-free-ai.yanstd.dev/s/coderabbit/): AI code review with a 14-day Advanced trial and free reviews for OSS public repos. Limits: Free for OSS public repos; 14-day Advanced trial for private repos. Verified 2026-12-22.
 - [Continue](https://awesome-free-ai.yanstd.dev/s/continue/): Open-source coding agent for VS Code and JetBrains; repo read-only after Cursor acquisition. Verified 2026-12-16.
+- [Cubic](https://awesome-free-ai.yanstd.dev/s/cubic/): AI code review agent with a free plan and free reviews for public repositories. Limits: 20 AI reviews/month per org; public repos have fair-use allowance. Verified 2026-12-22.
+- [Ellipsis](https://awesome-free-ai.yanstd.dev/s/ellipsis/): AI code review agent with a free tier; open-source projects handled case by case. Limits: Free tier; OSS usage arranged case by case. Verified 2026-12-22.
+- [Factory](https://awesome-free-ai.yanstd.dev/s/factory/): AI coding agent with free access for open-source contributors. Limits: Not published; free access for OSS contributors. Verified 2026-12-22.
 - [GitHub Copilot Free](https://awesome-free-ai.yanstd.dev/s/github-copilot-free/): Free Copilot plan with 2,000 completions per month and entry-level models. Limits: 2,000 completions/month; entry-level models. Verified 2026-12-16.
+- [GitHub Copilot Pro for OSS](https://awesome-free-ai.yanstd.dev/s/github-copilot-pro-oss/): Free GitHub Copilot Pro for maintainers of popular open-source repositories. Limits: Copilot Pro free while eligible; rechecked monthly. Verified 2026-12-22.
 - [Goose](https://awesome-free-ai.yanstd.dev/s/goose/): Open-source desktop and CLI agent supporting 85+ model providers or local models. Verified 2026-12-16.
+- [Greptile](https://awesome-free-ai.yanstd.dev/s/greptile/): AI code review agent with 100 free credits and pay-as-you-go pricing. Limits: 100 free credits; then $1/credit. Verified 2026-12-22.
 - [JetBrains AI](https://awesome-free-ai.yanstd.dev/s/jetbrains-ai/): AI assistant in JetBrains IDEs with no completion cap and three free credits a month. Limits: Free: unlimited AI completion, 3 AI credits/month; commercial IDE editions only. Verified 2026-12-19.
+- [JetBrains Open Source License](https://awesome-free-ai.yanstd.dev/s/jetbrains-oss/): Free JetBrains All Products Pack and Team Tools licenses for open-source projects. Limits: Free All Products Pack + Team Tools for non-commercial OSS. Verified 2026-12-22.
 - [Jules](https://awesome-free-ai.yanstd.dev/s/jules/): Google's asynchronous coding agent with a daily free task allowance. Limits: 15 tasks/day; 3 concurrent tasks. Verified 2026-12-16.
+- [Keploy](https://awesome-free-ai.yanstd.dev/s/keploy/): Open-source API and integration testing agent with free OSS sponsorship. Limits: OSS sponsorship: full testing suite, up to $38k/year value. Verified 2026-12-22.
 - [Kilo Code](https://awesome-free-ai.yanstd.dev/s/kilo-code/): Open-source VS Code, JetBrains and CLI agent with free models via Kilo Gateway. Verified 2026-12-16.
 - [Kiro](https://awesome-free-ai.yanstd.dev/s/kiro/): Spec-driven AI IDE with a free tier of monthly credits. Limits: 50 credits/month; open-weight models and Claude Sonnet 4.5. Verified 2026-12-16.
 - [Lovable](https://awesome-free-ai.yanstd.dev/s/lovable/): AI app builder with a free plan (free grants, no credit card needed); paid plans add credits. Limits: Free grants (amount not published). Verified 2026-12-16.
 - [MiMo Code](https://awesome-free-ai.yanstd.dev/s/mimo-code/): Xiaomi's open-source terminal coding agent, free to install and run. Verified 2026-12-16.
 - [OpenCode](https://awesome-free-ai.yanstd.dev/s/opencode/): Open-source terminal, desktop and web coding agent; bring your own model provider. Verified 2026-12-16.
 - [OpenHands](https://awesome-free-ai.yanstd.dev/s/openhands/): Open-source software engineering agent; free to self-host, with a free hosted cloud. Verified 2026-12-16.
+- [Pullfrog](https://awesome-free-ai.yanstd.dev/s/pullfrog/): GitHub pull-request review bot, free for personal and open-source repos. Limits: Unlimited runs on personal/public repos; BYO model key or subscription. Verified 2026-12-22.
 - [Qoder](https://awesome-free-ai.yanstd.dev/s/qoder/): AI coding IDE with a free plan, limited completions and a 2-week Pro trial. Limits: Free: 2-week Pro trial with 300 Credits; limited completions & next edits. Verified 2026-12-16.
+- [Qodo](https://awesome-free-ai.yanstd.dev/s/qodo/): AI code review and testing tools, free for open-source projects. Limits: Free for OSS projects; paid plans for teams. Verified 2026-12-22.
 - [Qwen Code](https://awesome-free-ai.yanstd.dev/s/qwen-code/): Open-source terminal coding agent for Qwen; OAuth access needs a Qwen Plus or Pro subscription. Verified 2026-12-16.
+- [SonarQube for OSS](https://awesome-free-ai.yanstd.dev/s/sonarcloud-oss/): Free SonarQube and AI code review for public OSI-licensed repositories. Limits: OSS: free forever; Team free up to 50k LOC private. Verified 2026-12-22.
+- [TestMu AI](https://awesome-free-ai.yanstd.dev/s/testmu/): AI agent testing platform with a free plan and free OSS licenses. Limits: Free: 500 credits once; OSS: unlimited free testing licenses. Verified 2026-12-22.
 - [Trae](https://awesome-free-ai.yanstd.dev/s/trae/): AI IDE with a free plan (one-time usage allowance); paid plans start at $8/month. Limits: Free: one-time usage allowance that does not reset monthly. Verified 2026-12-16.
 - [v0 by Vercel](https://awesome-free-ai.yanstd.dev/s/v0/): AI UI and app generator with a free plan capped at 7 messages a day. Limits: 7 messages/day on the Free plan. Verified 2026-12-16.
 - [Warp](https://awesome-free-ai.yanstd.dev/s/warp/): Agentic terminal with a free Start plan at $0/month plus pay-as-you-go usage. Verified 2026-12-16.
+- [What the Diff](https://awesome-free-ai.yanstd.dev/s/what-the-diff/): AI pull-request descriptions and refactoring with 25,000 free tokens a month. Limits: 25,000 tokens/month (~10 PRs); free plan rate limited. Verified 2026-12-22.
 - [Windsurf Free](https://awesome-free-ai.yanstd.dev/s/windsurf-free/): Free plan with a light quota to code with agents and unlimited Tab completions. Limits: Light quota to code with agents; limited model availability; unlimited inline edits and Tab. Verified 2026-12-16.
 - [A7s Builder](https://awesome-free-ai.yanstd.dev/s/a7s-builder/): MIT-licensed open-source full-stack AI app builder and Cloudflare Workers starter; bring your own coding agent and model keys. Not verified yet.
 - [Mel](https://awesome-free-ai.yanstd.dev/s/mel/): Agentic terminal for Mac, Windows and Linux, free forever, with the AI agent on your own provider key. Limits: 1 parallel agent, 3 images per message, 30-day cross-session memory. Not verified yet.
@@ -242,12 +258,21 @@
 ## Free AI credits for students and startups
 
 - [AWS Activate](https://awesome-free-ai.yanstd.dev/s/aws-activate/): AWS credits for eligible startups. Limits: Up to $200,000 in AWS Activate Credits. Verified 2026-12-16.
+- [Claude for Open Source](https://awesome-free-ai.yanstd.dev/s/claude-oss/): Anthropic program giving eligible OSS maintainers six months of Claude Ultra. Limits: 6 months of Claude Ultra. Verified 2026-12-22.
 - [Cloudflare for Startups](https://awesome-free-ai.yanstd.dev/s/cloudflare-startups/): Cloudflare credits for eligible startups. Limits: Up to $350,000 in credits. Verified 2026-12-16.
+- [Codex for Open Source](https://awesome-free-ai.yanstd.dev/s/openai-codex-oss/): OpenAI program giving OSS maintainers six months of ChatGPT Pro and Codex credits. Limits: 6 months ChatGPT Pro; conditional Codex Security API credits. Verified 2026-12-22.
 - [GitHub Student Developer Pack](https://awesome-free-ai.yanstd.dev/s/github-student-pack/): Free developer tools for verified students, including Copilot access. Limits: Not published as one figure; partner offers vary. Verified 2026-12-16.
+- [GMI Cloud SCALE](https://awesome-free-ai.yanstd.dev/s/gmi-cloud-scale/): Equity-free startup program with MaaS credits and up to $40K+ in total value. Limits: Up to $40K+ structured credits; 1:1 matching as you scale. Verified 2026-12-22.
 - [Google for Startups Cloud Program](https://awesome-free-ai.yanstd.dev/s/google-for-startups-cloud/): Cloud and AI credits for eligible startups. Limits: Up to $350,000 in Cloud credits over two years. Verified 2026-12-16.
+- [Grok for Startups](https://awesome-free-ai.yanstd.dev/s/grok-startups/): xAI startup program with a Grok credit grant across Grok, Build, Bot and API. Limits: Not published; one credit grant across Grok products. Verified 2026-12-22.
+- [Heroku Open Source Credit Program](https://awesome-free-ai.yanstd.dev/s/heroku-oss/): Heroku platform credits for OSS projects, typically $25-$500 per month for a year. Limits: Platform credits for 12 months; typically $25-$500/month. Card required. Verified 2026-12-22.
+- [Indent](https://awesome-free-ai.yanstd.dev/s/indent/): AI coworker platform with $10k in startup credits for approved teams. Limits: $10k Indent Credits; loaded on approval. Verified 2026-12-22.
 - [Microsoft for Startups](https://awesome-free-ai.yanstd.dev/s/microsoft-for-startups/): Azure credits and tools for eligible startups. Limits: Up to $150K USD in Startup credits. Verified 2026-12-16.
 - [NVIDIA Inception](https://awesome-free-ai.yanstd.dev/s/nvidia-inception/): Free startup program with technical and partner benefits. Limits: Not published. Verified 2026-12-16.
+- [Ona for Open Source](https://awesome-free-ai.yanstd.dev/s/ona-oss/): Ona program giving OSS maintainers up to $200 in monthly free credits. Limits: Up to $200/month in free credits. Verified 2026-12-22.
 - [Oracle Cloud Infrastructure](https://awesome-free-ai.yanstd.dev/s/oracle-cloud/): Trial credits and Always Free cloud resources for Oracle Cloud Infrastructure. Limits: $300 credits for 30 days; Always Free resources never expire. Verified 2026-12-19.
+- [Render for Startups](https://awesome-free-ai.yanstd.dev/s/render-startups/): Render startup program with $500 to $25K in platform credits. Limits: Startup credits $500-$25K by tier; valid 1 year. Verified 2026-12-22.
+- [UpCloud](https://awesome-free-ai.yanstd.dev/s/upcloud/): Cloud hosting with a free trial and startup program credits. Limits: 7-day trial + €10; startup credits €1,000-€25,000. Card required. Verified 2026-12-22.
 
 ## Free tools to run AI models locally
 
@@ -278,6 +303,7 @@
 - [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/): Visual builder for agents and RAG apps. Verified 2026-12-16.
 - [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/): 4,000 free search queries for new users. Limits: 4,000 free queries. Verified 2026-12-18.
 - [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/): Workflow automation with AI nodes; free to self-host. Verified 2026-12-16.
+- [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/): Web search and data APIs for agents with 5,000 free requests a month. Limits: 5,000 free requests/month; all APIs; no card. Verified 2026-12-22.
 - [OCR.Space](https://awesome-free-ai.yanstd.dev/s/ocr-space/): Free OCR API key with 500 requests per day per IP address. Limits: 500 requests/day per IP; 1 MB file; 3 PDF pages. Verified 2026-12-18.
 - [Parallel AI](https://awesome-free-ai.yanstd.dev/s/parallel-ai/): Free web search through Parallel's MCP server, with no account needed. Limits: Not published; free MCP web search without an account. Verified 2026-12-18.
 - [ReMynd](https://awesome-free-ai.yanstd.dev/s/remynd/): Free desktop memory app with local screen and call capture, search, and MCP/CLI access for Claude Code, Codex and other agents. Limits: Free plan has no cloud storage or sync. Verified 2026-12-20.
@@ -290,6 +316,7 @@
 
 ## Free hosting for AI apps
 
+- [Azion](https://awesome-free-ai.yanstd.dev/s/azion/): Edge platform with a free Hobby plan; AI Inference is preview by approval. Limits: Hobby: 1 TB transfer, 10M requests, 10 GB storage. Verified 2026-12-22.
 - [Cloudflare Workers](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers/): Free serverless tier that pairs with Workers AI. Limits: 100,000 requests/day, 10 ms CPU time per request. Verified 2026-12-16.
 - [Deno Deploy](https://awesome-free-ai.yanstd.dev/s/deno-deploy/): Free tier for edge JavaScript and TypeScript apps. Limits: Free: 1M requests, 20 GiB egress, 10 hr Active CPU, 150 GiB-hr memory per month. Verified 2026-12-16.
 - [Hugging Face Spaces](https://awesome-free-ai.yanstd.dev/s/hf-spaces/): Free hosting for static Spaces and up to 2 Gradio Spaces on ZeroGPU. Limits: Static Spaces free; free accounts up to 2 Gradio Spaces on ZeroGPU; CPU Basic 2 vCPU / 16 GB free. Verified 2026-12-16.
@@ -304,5 +331,6 @@
 - [Experiential Labs](https://awesome-free-ai.yanstd.dev/s/experiential-labs/): AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage. Limits: Free: 1M tokens/day shared across core models, 5k logged requests/mo, 1 GB logs. Verified 2026-12-19.
 - [FreeLLMAPI](https://awesome-free-ai.yanstd.dev/s/freellmapi/): Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint. Verified 2026-12-16.
 - [LiteLLM](https://awesome-free-ai.yanstd.dev/s/litellm/): Python proxy and SDK unifying 100+ LLM APIs. Verified 2026-12-16.
+- [Manifest](https://awesome-free-ai.yanstd.dev/s/manifest/): Open-source, self-hosted LLM gateway with 700+ models behind one endpoint. Verified 2026-12-22.
 - [OmniRoute](https://awesome-free-ai.yanstd.dev/s/omniroute/): Full-stack AI gateway with a large provider catalog, many of them free. Verified 2026-12-16.
 - [Portkey AI Gateway](https://awesome-free-ai.yanstd.dev/s/portkey-gateway/): Open-source routing and guardrails gateway. Verified 2026-12-16.

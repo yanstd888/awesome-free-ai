@@ -1,0 +1,30 @@
+id: pullfrog
+name: Pullfrog
+category: coding
+url: https://pullfrog.com/
+summary: GitHub pull-request review bot, free for personal and open-source repos.
+free_type: permanent
+limits: Unlimited runs on personal/public repos; BYO model key or subscription
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+tos: ok
+data_use: null
+affiliation: none
+notes: 'Private org repos: $30/month per organization after a 30-day trial.'
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://pullfrog.com/
+  quote: Pullfrog is now free for personal and open-source usage
+  checked: '2026-12-22'
+- url: https://pullfrog.com/
+  quote: Unlimited runs
+  checked: '2026-12-22'
+- url: https://pullfrog.com/
+  quote: No card required.
+  checked: '2026-12-22'

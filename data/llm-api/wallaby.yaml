@@ -1,0 +1,33 @@
+id: wallaby
+name: Wallaby
+category: llm-api
+url: https://wallabytoken.com/
+summary: OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card.
+free_type: credits
+limits: $0.50 trial credit; no card; never expires (~50 calls)
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+api:
+  openai_compatible: true
+  base_url: https://api.wallabytoken.com/v1/
+  keyless: false
+tos: ok
+data_use: Provider FAQ says prompt content logging is disabled.
+affiliation: none
+notes: First top-up can be $5 for qualifying accounts; trial credit is one-time.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://wallabytoken.com/
+  quote: Get $0.50 free credit
+  checked: '2026-12-22'
+- url: https://wallabytoken.com/
+  quote: no card · no top-up · never expires
+  checked: '2026-12-22'
+- url: https://wallabytoken.com/
+  quote: Do you log my prompts? No
+  checked: '2026-12-22'

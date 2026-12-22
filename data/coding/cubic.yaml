@@ -1,0 +1,30 @@
+id: cubic
+name: Cubic
+category: coding
+url: https://www.cubic.dev/
+summary: AI code review agent with a free plan and free reviews for public repositories.
+free_type: permanent
+limits: 20 AI reviews/month per org; public repos have fair-use allowance
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+tos: ok
+data_use: null
+affiliation: none
+notes: 7-day trial; paid Team, Pro and Max plans add reviewed-line allowances.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://docs.cubic.dev/account/subscription
+  quote: The free plan includes 20 AI reviews per month, shared across repositories in your GitHub organization.
+  checked: '2026-12-22'
+- url: https://docs.cubic.dev/account/subscription
+  quote: Public repositories on the free plan use a separate public fair-use allowance.
+  checked: '2026-12-22'
+- url: https://www.cubic.dev/pricing-plans
+  quote: cubic is free for open source teams.
+  checked: '2026-12-22'

@@ -1,10 +1,10 @@
-id: "coderabbit"
-name: "CodeRabbit"
-category: "coding"
-url: "https://www.coderabbit.ai/"
-summary: "AI code review tool with a 14-day Advanced trial and no credit card required."
-free_type: trial
-limits: "14-day Advanced trial, then paid per review; no card required for trial"
+id: coderabbit
+name: CodeRabbit
+category: coding
+url: https://www.coderabbit.ai/
+summary: AI code review with a 14-day Advanced trial and free reviews for OSS public repos.
+free_type: permanent
+limits: Free for OSS public repos; 14-day Advanced trial for private repos
 access:
 - web
 - app
@@ -17,14 +17,20 @@ tos: ok
 data_use: null
 ninerouterx_id: null
 affiliation: none
-notes: "Trial is for Advanced; paid per review after."
+notes: OSS reviews need no application; paid per review after the trial.
 status: active
-last_verified: '2026-12-19'
+last_verified: '2026-12-22'
 added: '2026-12-19'
 evidence:
-- url: "https://www.coderabbit.ai/pricing"
-  quote: "Try Advanced free for 14 days, then pay per review."
+- url: https://www.coderabbit.ai/pricing
+  quote: Try Advanced free for 14 days, then pay per review.
   checked: '2026-12-19'
-- url: "https://www.coderabbit.ai/pricing"
-  quote: "No credit card"
+- url: https://www.coderabbit.ai/pricing
+  quote: No credit card
   checked: '2026-12-19'
+- url: https://www.coderabbit.ai/oss
+  quote: Free for OSS
+  checked: '2026-12-22'
+- url: https://www.coderabbit.ai/oss
+  quote: No. You can enable free CodeRabbit Review on supported public repositories without an application.
+  checked: '2026-12-22'

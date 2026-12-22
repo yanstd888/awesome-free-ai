@@ -1,0 +1,27 @@
+id: indent
+name: Indent
+category: credits
+url: https://indent.com/
+summary: AI coworker platform with $10k in startup credits for approved teams.
+free_type: credits
+limits: $10k Indent Credits; loaded on approval
+access:
+- web
+- app
+requires:
+  account: true
+  other: Startup application
+tos: ok
+data_use: null
+affiliation: none
+notes: Credits are loaded into the account on the day the startup is approved.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://indent.com/startups
+  quote: $10k in Indent Credits
+  checked: '2026-12-22'
+- url: https://indent.com/startups
+  quote: Loaded into your account the day you're approved.
+  checked: '2026-12-22'

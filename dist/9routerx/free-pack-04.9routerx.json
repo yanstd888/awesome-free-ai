@@ -2,6 +2,30 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-plugsky",
+      "url": "https://api.plugsky.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "plugsky",
+      "name": "Plugsky",
+      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-requesty",
+      "url": "https://router.requesty.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "requesty",
+      "name": "Requesty",
+      "note": "Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Signup: https://requesty.a",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-routeway",
       "url": "https://api.routeway.ai/v1",
       "api": [],
@@ -58,6 +82,18 @@
       "prefix": "vaaya",
       "name": "Vaaya",
       "note": "Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Signup: https://vaaya.ai/free-llm-api/key",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-wallaby",
+      "url": "https://api.wallabytoken.com/v1/",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "wallaby",
+      "name": "Wallaby",
+      "note": "OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card. Limits: $0.50 trial credit; no card; never expires (~50 calls). Signup: https://wallabytoken.com/",
       "type": "openai-compatible",
       "apiType": "chat"
     }

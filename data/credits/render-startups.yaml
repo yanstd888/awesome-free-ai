@@ -1,0 +1,29 @@
+id: render-startups
+name: Render for Startups
+category: credits
+url: https://render.com/startups
+summary: Render startup program with $500 to $25K in platform credits.
+free_type: credits
+limits: Startup credits $500-$25K by tier; valid 1 year
+access:
+- web
+requires:
+  account: true
+  other: Startup application
+tos: ok
+data_use: null
+affiliation: none
+notes: Credits are for Render hosting, not model inference.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://render.com/startups
+  quote: $500 in startup credits
+  checked: '2026-12-22'
+- url: https://render.com/startups
+  quote: All credits are valid for 1-year from time of approval
+  checked: '2026-12-22'
+- url: https://render.com/startups
+  quote: $25K in startup credits for startups with $1M in funding or more
+  checked: '2026-12-22'

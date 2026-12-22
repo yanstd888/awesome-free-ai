@@ -38,6 +38,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-megaseek",
+      "url": "https://api.megaseek.dev/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "megaseek",
+      "name": "MegaSeek",
+      "note": "OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. Limits: 100M tokens/day; 10 RPM; 3 concurrent; 200K context. Signup: https://megaseek.dev/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-merkium",
       "url": "https://chat.merkium.nl/api/v1",
       "api": [],
@@ -46,6 +58,18 @@
       "prefix": "merkium",
       "name": "Merkium",
       "note": "Charon and Neptune are free; no credit card or billing step required. Limits: 30 requests/minute per API key; Charon and Neptune are free. Signup: https://www.merkium.nl/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-moark",
+      "url": "https://api.moark.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "moark",
+      "name": "Moark (Gitee AI)",
+      "note": "Gitee AI model plaza with a daily free API allowance across hosted models. Limits: 100 free calls/day per account across models. Signup: https://moark.com/",
       "type": "openai-compatible",
       "apiType": "chat"
     },
@@ -70,30 +94,6 @@
       "prefix": "orcarouter",
       "name": "OrcaRouter",
       "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-plugsky",
-      "url": "https://api.plugsky.com/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "plugsky",
-      "name": "Plugsky",
-      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-requesty",
-      "url": "https://router.requesty.ai/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "requesty",
-      "name": "Requesty",
-      "note": "Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Signup: https://requesty.a",
       "type": "openai-compatible",
       "apiType": "chat"
     }

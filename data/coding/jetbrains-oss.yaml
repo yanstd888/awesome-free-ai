@@ -1,0 +1,26 @@
+id: jetbrains-oss
+name: JetBrains Open Source License
+category: coding
+url: https://www.jetbrains.com/shop/eform/opensource
+summary: Free JetBrains All Products Pack and Team Tools licenses for open-source projects.
+free_type: permanent
+limits: Free All Products Pack + Team Tools for non-commercial OSS
+access:
+- ide
+requires:
+  account: true
+  other: OSS project application
+tos: ok
+data_use: null
+affiliation: none
+notes: Separate from the jetbrains-ai free tier; license is for project contributors only.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.jetbrains.com/shop/eform/opensource
+  quote: JetBrains can support your open source project by providing free All Products Pack and Team Tools licenses
+  checked: '2026-12-22'
+- url: https://www.jetbrains.com/shop/eform/opensource
+  quote: will be used only for non-commercial open source development
+  checked: '2026-12-22'

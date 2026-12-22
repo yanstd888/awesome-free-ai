@@ -1,0 +1,33 @@
+id: testmu
+name: TestMu AI
+category: coding
+url: https://www.testmuai.com/
+summary: AI agent testing platform with a free plan and free OSS licenses.
+free_type: permanent
+limits: 'Free: 500 credits once; OSS: unlimited free testing licenses'
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+tos: ok
+data_use: null
+affiliation: none
+notes: 7-day trial adds 10,000 one-time credits; paid AI plans from $49/month.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.testmuai.com/open-source/
+  quote: Unlimited open-source testing
+  checked: '2026-12-22'
+- url: https://www.testmuai.com/open-source/
+  quote: Get free licenses to test your open-source projects
+  checked: '2026-12-22'
+- url: https://www.testmuai.com/pricing/
+  quote: 500 credits once
+  checked: '2026-12-22'
+- url: https://www.testmuai.com/pricing/
+  quote: No card needed
+  checked: '2026-12-22'

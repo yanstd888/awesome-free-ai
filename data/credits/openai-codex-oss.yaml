@@ -1,0 +1,28 @@
+id: openai-codex-oss
+name: Codex for Open Source
+category: credits
+url: https://openai.com/form/codex-for-oss/
+summary: OpenAI program giving OSS maintainers six months of ChatGPT Pro and Codex credits.
+free_type: credits
+limits: 6 months ChatGPT Pro; conditional Codex Security API credits
+access:
+- web
+- cli
+- ide
+requires:
+  account: true
+  other: OSS maintainer application
+tos: ok
+data_use: null
+affiliation: none
+notes: Selected maintainers only; Codex Security API credits depend on project needs.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://openai.com/form/codex-for-oss/
+  quote: 'Selected maintainers receive: 6 months of ChatGPT Pro, which includes Codex'
+  checked: '2026-12-22'
+- url: https://openai.com/form/codex-for-oss/
+  quote: Maintainers of active open-source projects can apply.
+  checked: '2026-12-22'

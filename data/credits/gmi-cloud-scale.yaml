@@ -1,0 +1,26 @@
+id: gmi-cloud-scale
+name: GMI Cloud SCALE
+category: credits
+url: https://www.gmicloud.ai/
+summary: Equity-free startup program with MaaS credits and up to $40K+ in total value.
+free_type: credits
+limits: Up to $40K+ structured credits; 1:1 matching as you scale
+access:
+- web
+requires:
+  account: true
+  other: Startup application; 6-week program
+tos: ok
+data_use: null
+affiliation: none
+notes: 6-week equity-free program; Cohort 3 runs Spring 2027.
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://www.gmicloud.ai/en/company/scale
+  quote: Up to $40K+ in Structured Credits
+  checked: '2026-12-22'
+- url: https://www.gmicloud.ai/en/company/scale
+  quote: 100% Equity-Free
+  checked: '2026-12-22'

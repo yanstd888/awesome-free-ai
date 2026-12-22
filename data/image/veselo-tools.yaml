@@ -13,7 +13,7 @@ requires:
   phone: false
 commercial_use: null
 tos: ok
-affiliation: none
+affiliation: maintainer
 notes: Submitted by the Veselo AI team (KOLAYDER69). Covers the 83 free tools section at veselo.ai/instrumenty (separate from the paid API).
 status: unverified
 last_verified: '2026-12-22'

@@ -1,0 +1,27 @@
+id: veselo-tools
+name: Veselo Free Tools
+category: image
+url: https://veselo.ai/instrumenty
+summary: Browser and server-side free utilities for photo background removal, upscaling, OCR, video, audio, and PDF without sign-up or watermarks.
+free_type: permanent
+limits: 50 server-side runs/day; 33 browser-side tools run locally with no request cap
+access:
+  - web
+requires:
+  account: false
+  credit_card: false
+  phone: false
+commercial_use: null
+tos: ok
+affiliation: none
+notes: Submitted by the Veselo AI team (KOLAYDER69). Covers the 83 free tools section at veselo.ai/instrumenty (separate from the paid API).
+status: unverified
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+  - url: https://veselo.ai/instrumenty
+    quote: "83 бесплатных онлайн-инструментов: фото, видео, звук, PDF, текст"
+    checked: '2026-12-22'
+  - url: https://github.com/KOLAYDER69/veselo-ai/blob/main/wiki/08-free-tools.md
+    quote: "33 инструментов работают локально в браузере; 50 инструментов работают на серверах Весело в РФ — до 50 бесплатных обработок в день"
+    checked: '2026-12-22'

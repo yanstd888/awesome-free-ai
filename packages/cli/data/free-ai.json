@@ -6,15 +6,15 @@
   "updated": "2026-12-22",
   "bot_checked_at": "2026-12-22T07:32:45.845Z",
   "counts": {
-    "total": 258,
+    "total": 260,
     "verified": 250,
     "by_category": {
       "llm-api": 92,
       "chat": 18,
       "coding": 24,
       "image": 18,
-      "video": 13,
-      "audio": 19,
+      "video": 14,
+      "audio": 20,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
       "credits": 7,
@@ -604,7 +604,7 @@
       "tos": "caution",
       "data_use": "De-identified data may be used to improve AI technology, including model design, training and optimization, without further notice.",
       "affiliation": "none",
-      "notes": "Free plan is 1,000 Credits, once per new customer. Invite code CZUCRV47 gives 2,000 Credits each to referee and referrer per the public reward config. Base URL from docs; unauthenticated inference returns 401.",
+      "notes": "Free plan is 1,000 Credits, once per new customer. Base URL from docs; unauthenticated inference returns 401.",
       "status": "active",
       "status_since": "2026-12-22",
       "last_verified": "2026-12-22",
@@ -618,11 +618,6 @@
         {
           "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
           "quote": "统一接入端点地址： https://maas-api.antdigital.com/v1",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://maas.antdigital.com/api/v1/referral/reward-config",
-          "quote": "\"refereeRewardCredit\":2000.000000,\"referrerRewardCredit\":2000.000000,\"available\":true",
           "checked": "2026-12-22"
         },
         {
@@ -7589,6 +7584,75 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/wan-video/"
     },
     {
+      "id": "clipreap",
+      "name": "ClipReap",
+      "category": "video",
+      "url": "https://freeaiclipper.com/",
+      "summary": "Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes.",
+      "summary_i18n": {
+        "zh-CN": "浏览器端 AI 视频切片工具，支持 YouTube、Twitch 录播与本地上传生成带字幕 9:16 竖屏短片，提供免登录预览与新账号 15 分钟免费额度。"
+      },
+      "free_type": "credits",
+      "limits": "Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Keeps pasted links, uploads, transcripts, and generated clips; free clips are deleted after 7 days (paid clips after 90 days) and user data is not sold.",
+      "tags": [
+        "video",
+        "clipping",
+        "shorts",
+        "subtitles"
+      ],
+      "affiliation": "none",
+      "notes": "Maintainer disclosure — submitted by the tool author. Guest preview runs without signing up (1 video/day up to 15 min where available); sign in to download 1 free 720p watermarked clip/video. New accounts get 15 free minutes once (including guest usage); no daily reset.",
+      "watch": {
+        "url": "https://freeaiclipper.com/pricing",
+        "contains": [
+          "Free trial, no card",
+          "15 free minutes once"
+        ]
+      },
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://freeaiclipper.com/pricing",
+          "quote": "Where available, preview one video a day without signing up, up to 15 minutes per device and internet connection. Sign in to download one free 720p clip per video with a moving watermark and end card.",
+          "note": "Pricing page documenting guest preview and free 720p clip download rules.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://freeaiclipper.com/pricing",
+          "quote": "New accounts get 15 free minutes once where available. Guest usage counts toward that allowance. It does not reset daily.",
+          "note": "Pricing page documenting one-time 15-minute account allowance.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://freeaiclipper.com/privacy-policy",
+          "quote": "Free clips are deleted after 7 days and clips made with minutes after 90 days.",
+          "note": "Privacy policy confirming clip retention windows.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://freeaiclipper.com/privacy-policy",
+          "quote": "We don't sell your data.",
+          "note": "Privacy policy confirming user data is not sold.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/clipreap/"
+    },
+    {
       "id": "marly-studio",
       "name": "Marly Studio",
       "category": "video",
@@ -8366,6 +8430,53 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:36.962Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/whisper/"
+    },
+    {
+      "id": "firevoice",
+      "name": "FireVoice",
+      "category": "audio",
+      "url": "https://firevoice.fabwaseem.com",
+      "summary": "Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer.",
+      "free_type": "open-source",
+      "limits": null,
+      "access": [
+        "self-host",
+        "app"
+      ],
+      "commercial_use": null,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/fabwaseem/firevoice"
+      },
+      "tos": "ok",
+      "notes": "Maintainer disclosure — submitted by the app author. Some optional downloadable speech models are non-commercial.",
+      "data_use": "Speech, cleanup and voices run locally; no audio, text or files uploaded. Optional anonymous usage statistics can be turned off.",
+      "affiliation": "none",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://github.com/fabwaseem/firevoice",
+          "quote": "MIT license",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://firevoice.fabwaseem.com",
+          "quote": "No audio, text or files uploaded",
+          "note": "Local processing; no audio, text or files uploaded.",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://firevoice.fabwaseem.com",
+          "quote": "Anonymous usage statistics are optional: FireVoice asks once, and you can turn them off in Settings. Never your words.",
+          "note": "Optional anonymous usage statistics.",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/firevoice/"
     },
     {
       "id": "chroma",

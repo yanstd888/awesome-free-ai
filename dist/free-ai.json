@@ -604,7 +604,7 @@
       "tos": "caution",
       "data_use": "De-identified data may be used to improve AI technology, including model design, training and optimization, without further notice.",
       "affiliation": "none",
-      "notes": "Free plan is 1,000 Credits, once per new customer. Invite code CZUCRV47 gives 2,000 Credits each to referee and referrer per the public reward config. Base URL from docs; unauthenticated inference returns 401.",
+      "notes": "Free plan is 1,000 Credits, once per new customer. Base URL from docs; unauthenticated inference returns 401.",
       "status": "active",
       "status_since": "2026-12-22",
       "last_verified": "2026-12-22",
@@ -618,11 +618,6 @@
         {
           "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
           "quote": "统一接入端点地址： https://maas-api.antdigital.com/v1",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://maas.antdigital.com/api/v1/referral/reward-config",
-          "quote": "\"refereeRewardCredit\":2000.000000,\"referrerRewardCredit\":2000.000000,\"available\":true",
           "checked": "2026-12-22"
         },
         {

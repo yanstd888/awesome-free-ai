@@ -38,6 +38,18 @@
       "apiType": "chat"
     },
     {
+      "prov": "openai-compatible-chat-ant-digital-dtmaas",
+      "url": "https://maas-api.antdigital.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "ant-digital-dtmaas",
+      "name": "Ant Digital DTMaaS",
+      "note": "OpenAI-compatible API with 1,000 free Credits for new customers. Limits: 1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video. Signup: https://maas.antdigital.com/pricing",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-anyapi",
       "url": "https://api.anyapi.ai/v1",
       "api": [],
@@ -82,18 +94,6 @@
       "prefix": "bytez",
       "name": "Bytez",
       "note": "Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. Limits: $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B. Signup: https://bytez.com",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-cheapllm",
-      "url": "https://cheapllm.shop/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "cheapllm",
-      "name": "CheapLLM",
-      "note": "qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. Limits: qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context. Signup: https://cheapllm.shop/",
       "type": "openai-compatible",
       "apiType": "chat"
     }

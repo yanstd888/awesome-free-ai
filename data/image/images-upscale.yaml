@@ -28,7 +28,7 @@ watch:
   url: https://www.images-upscale.com/en/image-upscaler-pricing
   contains:
     - Free
-status: unverified
+status: dead
 last_verified: null
 added: '2026-12-18'
 notes: Preserves 32-bit RGBA PNG transparency during 2x/4x GPU super-resolution; also includes 100% free local browser image utilities (lossless 300/600 DPI header writer, compressor, splitter).

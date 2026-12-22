@@ -24,10 +24,10 @@
 ```text
 AWESOME FREE AI                           2026-12-22
 ----------------------------------------------------
- 91  LLM APIs                                  $0.00
+ 92  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  24  Coding agents and IDEs                    $0.00
- 19  Image generation                          $0.00
+ 18  Image generation                          $0.00
  13  Video generation                          $0.00
  19  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-22
   7  Gateways and routers                      $0.00
 ----------------------------------------------------
 258  项服务，均有来源
-249  已人工核验
+250  已人工核验
 合计                                             $0.00
 ```
 
@@ -89,7 +89,7 @@ npm install -g 9routerx && 9routerx
 
 ## 大模型 API
 
-提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 91 项服务，30 项已内置于 9RouterX，90 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。 92 项服务，30 项已内置于 9RouterX，91 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | 服务 | 免费内容 | 限制 | 要求 | API | 9RouterX | 核验 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ npm install -g 9routerx && 9routerx
 | [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/) | 免费套餐每日提供额度，可用于 API、Agent 任务和浏览器对话。 | 15 RPM, 20K tokens/minute, 20K tokens/day | 需银行卡, Payment card verified through Stripe; never charged | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/) | 新账户可获得每个 Qwen 模型的免费 token 配额。 | 1M tokens per model, valid 90 days | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/) | Complimentary Token Lab API points for AMD Developer Program members. | Complimentary Token Lab points; amount not published | 未说明 |  |  | 2026-12-19 |
+| [Ant Digital DTMaaS](https://awesome-free-ai.yanstd.dev/s/ant-digital-dtmaas/) | OpenAI-compatible API with 1,000 free Credits for new customers. | 1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video | 未说明 | OpenAI 格式 | 导入文件 | 2026-12-22 |
 | [AnyAPI](https://awesome-free-ai.yanstd.dev/s/anyapi/) | 统一 API 网关，免费套餐每天 100K token。 | Free: 100K AnyTokens/day; all free models | 无需银行卡 | OpenAI 格式 | 导入文件 | 2026-12-16 |
 | [API Airforce](https://awesome-free-ai.yanstd.dev/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | 未说明 | OpenAI 格式 | 已内置 | 2026-12-16 |
 | [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/) | 每月免费 token 额度，适用于托管在欧盟的开源对话模型。 | 3M free tokens every 30 days, shared across 10 models | 需银行卡, Card added to unlock free tokens; nothing is charged | OpenAI 格式 | 导入文件 | 2026-12-16 |
@@ -249,7 +250,7 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 19 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 18 项服务，16 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -271,7 +272,6 @@ npm install -g 9routerx && 9routerx
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | 无需银行卡 | 尚未 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
-| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | 在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。 | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | 无需注册 | 不可用 |
 
 <a id="video"></a>
 
@@ -479,6 +479,7 @@ npm install -g 9routerx && 9routerx
 | Hyperbolic free tier | Free inference removed; the $1 phone-verification credit is only usable after funding $5. [source](https://hyperbolic.ai/docs/changelog) | 2026-11-25 |
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
 | Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
+| Images Upscale | Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days. [source](https://www.images-upscale.com/en/image-upscaler) | 2026-12-22 |
 
 ## 参与贡献
 

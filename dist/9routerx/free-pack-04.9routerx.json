@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-routeway",
+      "url": "https://api.routeway.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "routeway",
+      "name": "Routeway",
+      "note": "Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Signup: https://routeway.ai/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-sea-lion",
       "url": "https://api.sea-lion.ai/v1",
       "api": [],

@@ -17,6 +17,7 @@
 - [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/): Free tier with a daily credit allowance for the API, agent jobs and browser chat. Limits: 15 RPM, 20K tokens/minute, 20K tokens/day. Card required. Base URL: https://api.aionlabs.ai/v1. Verified 2026-12-16.
 - [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/): Free token quota per Qwen model for new accounts. Limits: 1M tokens per model, valid 90 days. Base URL: https://WORKSPACE_ID.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1. Verified 2026-12-16.
 - [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/): Complimentary Token Lab API points for AMD Developer Program members. Limits: Complimentary Token Lab points; amount not published. Verified 2026-12-19.
+- [Ant Digital DTMaaS](https://awesome-free-ai.yanstd.dev/s/ant-digital-dtmaas/): OpenAI-compatible API with 1,000 free Credits for new customers. Limits: 1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video. Base URL: https://maas-api.antdigital.com/v1. Verified 2026-12-22.
 - [AnyAPI](https://awesome-free-ai.yanstd.dev/s/anyapi/): Unified API gateway with a free plan of 100K tokens a day. Limits: Free: 100K AnyTokens/day; all free models. Base URL: https://api.anyapi.ai/v1. Verified 2026-12-16.
 - [API Airforce](https://awesome-free-ai.yanstd.dev/s/api-airforce/): Free API plan for basic models with a low per-minute and daily request cap. Limits: 1 request/min, 1,000 requests/day. Base URL: https://api.airforce/v1. Verified 2026-12-16.
 - [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/): Free monthly token allowance on open chat models hosted in the EU. Limits: 3M free tokens every 30 days, shared across 10 models. Card required. Base URL: https://api.axforge.ai/v1. Verified 2026-12-16.
@@ -168,7 +169,6 @@
 - [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/): Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. Verified 2026-12-16.
 - [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/): Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. Limits: 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up. Not verified yet.
 - [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/): Image generation and editing in the free Gemini app. Limits: Up to four images with a single prompt. Not verified yet.
-- [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/): Browser AI image upscaler and enhancer with 2 free daily credits and no account required. Limits: 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file). Not verified yet.
 
 ## Free AI video generators
 

@@ -24,10 +24,10 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ```text
 AWESOME FREE AI                           2026-12-22
 ----------------------------------------------------
- 91  LLM APIs                                  $0.00
+ 92  LLM APIs                                  $0.00
  18  Chat apps                                 $0.00
  24  Coding agents and IDEs                    $0.00
- 19  Image generation                          $0.00
+ 18  Image generation                          $0.00
  13  Video generation                          $0.00
  19  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-22
   7  Gateways and routers                      $0.00
 ----------------------------------------------------
 258  services, each with a source
-249  verified by a person
+250  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -89,7 +89,7 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 91 services. 30 built into 9RouterX. 90 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 92 services. 30 built into 9RouterX. 91 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/) | Free tier with a daily credit allowance for the API, agent jobs and browser chat. | 15 RPM, 20K tokens/minute, 20K tokens/day | card, Payment card verified through Stripe; never charged | OpenAI format | built in | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/) | Free token quota per Qwen model for new accounts. | 1M tokens per model, valid 90 days | not stated | OpenAI format | built in | 2026-12-16 |
 | [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/) | Complimentary Token Lab API points for AMD Developer Program members. | Complimentary Token Lab points; amount not published | not stated |  |  | 2026-12-19 |
+| [Ant Digital DTMaaS](https://awesome-free-ai.yanstd.dev/s/ant-digital-dtmaas/) | OpenAI-compatible API with 1,000 free Credits for new customers. | 1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video | not stated | OpenAI format | import file | 2026-12-22 |
 | [AnyAPI](https://awesome-free-ai.yanstd.dev/s/anyapi/) | Unified API gateway with a free plan of 100K tokens a day. | Free: 100K AnyTokens/day; all free models | no card | OpenAI format | import file | 2026-12-16 |
 | [API Airforce](https://awesome-free-ai.yanstd.dev/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | not stated | OpenAI format | built in | 2026-12-16 |
 | [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/) | Free monthly token allowance on open chat models hosted in the EU. | 3M free tokens every 30 days, shared across 10 models | card, Card added to unlock free tokens; nothing is charged | OpenAI format | import file | 2026-12-16 |
@@ -249,7 +250,7 @@ Editors, terminal agents and app builders with a free plan or bring-your-own-key
 
 ## Image generation
 
-Make and edit images for free, in the browser, through an API or on your own GPU. 19 services. 16 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/image/).
+Make and edit images for free, in the browser, through an API or on your own GPU. 18 services. 16 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -271,7 +272,6 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | not published |  | 2026-12-16 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | no card | not yet |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | not stated | down |
-| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | no signup | down |
 
 <a id="video"></a>
 
@@ -479,6 +479,7 @@ Services that used to be free, with the date and a source.
 | Hyperbolic free tier | Free inference removed; the $1 phone-verification credit is only usable after funding $5. [source](https://hyperbolic.ai/docs/changelog) | 2026-11-25 |
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
 | Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
+| Images Upscale | Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days. [source](https://www.images-upscale.com/en/image-upscaler) | 2026-12-22 |
 
 ## Contributing
 

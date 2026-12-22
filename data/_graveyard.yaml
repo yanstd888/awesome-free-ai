@@ -44,3 +44,7 @@
   ended: null
   what: ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms.
   source: https://cloud.intel.com
+- name: Images Upscale
+  ended: "2026-12-22"
+  what: Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days.
+  source: https://www.images-upscale.com/en/image-upscaler

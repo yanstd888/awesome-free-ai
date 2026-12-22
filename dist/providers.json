@@ -203,6 +203,28 @@
       "last_verified": "2026-12-19"
     },
     {
+      "id": "ant-digital-dtmaas",
+      "name": "Ant Digital DTMaaS",
+      "url": "https://maas.antdigital.com/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ant-digital-dtmaas/",
+      "signup_url": "https://maas.antdigital.com/pricing",
+      "base_url": "https://maas-api.antdigital.com/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "credits",
+      "limits": "1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video",
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "De-identified data may be used to improve AI technology, including model design, training and optimization, without further notice.",
+      "status": "active",
+      "last_verified": "2026-12-22"
+    },
+    {
       "id": "anyapi",
       "name": "AnyAPI",
       "url": "https://anyapi.ai",

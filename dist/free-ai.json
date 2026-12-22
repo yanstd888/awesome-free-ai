@@ -7,12 +7,12 @@
   "bot_checked_at": "2026-12-22T07:32:45.845Z",
   "counts": {
     "total": 258,
-    "verified": 249,
+    "verified": 250,
     "by_category": {
-      "llm-api": 91,
+      "llm-api": 92,
       "chat": 18,
       "coding": 24,
-      "image": 19,
+      "image": 18,
       "video": 13,
       "audio": 19,
       "embeddings-rag": 15,
@@ -576,6 +576,64 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-22T07:31:43.242Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/amd-token-lab/"
+    },
+    {
+      "id": "ant-digital-dtmaas",
+      "name": "Ant Digital DTMaaS",
+      "category": "llm-api",
+      "url": "https://maas.antdigital.com/",
+      "signup_url": "https://maas.antdigital.com/pricing",
+      "summary": "OpenAI-compatible API with 1,000 free Credits for new customers.",
+      "free_type": "credits",
+      "limits": "1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://maas-api.antdigital.com/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": "De-identified data may be used to improve AI technology, including model design, training and optimization, without further notice.",
+      "affiliation": "none",
+      "notes": "Free plan is 1,000 Credits, once per new customer. Invite code CZUCRV47 gives 2,000 Credits each to referee and referrer per the public reward config. Base URL from docs; unauthenticated inference returns 401.",
+      "status": "active",
+      "status_since": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://maas.antdigital.com/pricing",
+          "quote": "新客限1次 免费版 ¥0 1,000 Credit 免费领取 约 2,000 次对话 约 48 张高清图 约 10 秒视频",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://maas.antdigital.com/dt-maas-docs/quick-access",
+          "quote": "统一接入端点地址： https://maas-api.antdigital.com/v1",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://maas.antdigital.com/api/v1/referral/reward-config",
+          "quote": "\"refereeRewardCredit\":2000.000000,\"referrerRewardCredit\":2000.000000,\"available\":true",
+          "checked": "2026-12-22"
+        },
+        {
+          "url": "https://render.alipay.com/p/c/180021120000001622/index.html?agreementId=AG01001564",
+          "quote": "在符合法律法规要求对个人信息进行去标识化处理且相关使用方不能识别特定个人的前提下，我们可能会将本服务下所收集的信息用于研究、统计分析和预测，提高和优化人工智能技术（如用于模型设计、训练及优化）",
+          "checked": "2026-12-22"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/ant-digital-dtmaas/"
     },
     {
       "id": "anyapi",
@@ -7113,66 +7171,6 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/gemini-image/"
     },
     {
-      "id": "images-upscale",
-      "name": "Images Upscale",
-      "category": "image",
-      "url": "https://www.images-upscale.com/en/image-upscaler",
-      "summary": "Browser AI image upscaler and enhancer with 2 free daily credits and no account required.",
-      "summary_i18n": {
-        "zh-CN": "在线 AI 图片放大与修复工具，无需注册每日提供 2 个免费积分且无水印。"
-      },
-      "free_type": "permanent",
-      "limits": "2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file)",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": false,
-        "credit_card": false,
-        "phone": false
-      },
-      "models": [
-        "Real-ESRGAN",
-        "SeedVR2",
-        "BiRefNet v2"
-      ],
-      "tags": [
-        "image-upscaler",
-        "photo-enhancer",
-        "unblur",
-        "transparent-png"
-      ],
-      "tos": "ok",
-      "affiliation": "none",
-      "watch": {
-        "url": "https://www.images-upscale.com/en/image-upscaler-pricing",
-        "contains": [
-          "Free"
-        ]
-      },
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-18",
-      "notes": "Preserves 32-bit RGBA PNG transparency during 2x/4x GPU super-resolution; also includes 100% free local browser image utilities (lossless 300/600 DPI header writer, compressor, splitter).",
-      "evidence": [
-        {
-          "url": "https://www.images-upscale.com/llms.txt",
-          "quote": "Every visitor receives 2 free credits per day directly in the browser with no account sign-up and zero watermarks.",
-          "note": "Official machine-readable specification and free-tier terms.",
-          "checked": "2026-12-18"
-        },
-        {
-          "url": "https://www.images-upscale.com/en/image-upscaler-pricing",
-          "quote": "2 free credits every day",
-          "note": "Official pricing page confirming daily renewing free browser credits without subscription.",
-          "checked": "2026-12-18"
-        }
-      ],
-      "display_status": "down",
-      "bot_checked_at": "2026-12-22T07:31:41.841Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/images-upscale/"
-    },
-    {
       "id": "adobe-express-video",
       "name": "Adobe Express",
       "category": "video",
@@ -11231,6 +11229,12 @@
       "ended": null,
       "what": "ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms.",
       "source": "https://cloud.intel.com"
+    },
+    {
+      "name": "Images Upscale",
+      "ended": "2026-12-22",
+      "what": "Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days.",
+      "source": "https://www.images-upscale.com/en/image-upscaler"
     }
   ]
 }

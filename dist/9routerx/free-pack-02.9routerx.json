@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-cheapllm",
+      "url": "https://cheapllm.shop/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "cheapllm",
+      "name": "CheapLLM",
+      "note": "qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. Limits: qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context. Signup: https://cheapllm.shop/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-dahl-inference",
       "url": "https://inference.dahl.global/v1",
       "api": [],
@@ -82,18 +94,6 @@
       "prefix": "inpherio",
       "name": "Inpherio",
       "note": "UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps. Limits: 25 free calls/day total; up to 20 calls/hour per free model. Signup: https://inpherio.co.uk/regis",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-kado",
-      "url": "https://api.kado.so/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "kado",
-      "name": "Kado",
-      "note": "Permanent free LLM gateway with a daily request and token cap and no paid tier. Limits: 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day. Signup: https://kado.so",
       "type": "openai-compatible",
       "apiType": "chat"
     }

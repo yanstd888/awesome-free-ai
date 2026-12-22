@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-kado",
+      "url": "https://api.kado.so/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "kado",
+      "name": "Kado",
+      "note": "Permanent free LLM gateway with a daily request and token cap and no paid tier. Limits: 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day. Signup: https://kado.so",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-llmtr",
       "url": "https://llmtr.com/v1",
       "api": [],
@@ -82,18 +94,6 @@
       "prefix": "requesty",
       "name": "Requesty",
       "note": "Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Signup: https://requesty.a",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-routeway",
-      "url": "https://api.routeway.ai/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "routeway",
-      "name": "Routeway",
-      "note": "Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. Limits: 20 requests/minute and 200 requests/day on ':free' models. Signup: https://routeway.ai/",
       "type": "openai-compatible",
       "apiType": "chat"
     }

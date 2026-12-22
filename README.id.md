@@ -24,10 +24,10 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 ```text
 AWESOME FREE AI                           2026-12-22
 ----------------------------------------------------
- 91  API LLM                                   $0.00
+ 92  API LLM                                   $0.00
  18  Aplikasi chat                             $0.00
  24  Agent coding dan IDE                      $0.00
- 19  Pembuatan gambar                          $0.00
+ 18  Pembuatan gambar                          $0.00
  13  Pembuatan video                           $0.00
  19  Audio                                     $0.00
  15  Embeddings dan RAG                        $0.00
@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-22
   7  Gateway dan router                        $0.00
 ----------------------------------------------------
 258  layanan, semuanya bersumber
-249  diverifikasi manusia
+250  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -89,7 +89,7 @@ Gateway open-source lain ada di bagian [gateway dan router](#gateways).
 
 ## API LLM
 
-API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 91 layanan. 30 bawaan 9RouterX. 90 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI. 92 layanan. 30 bawaan 9RouterX. 91 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | Layanan | Yang gratis | Batas | Syarat | API | 9RouterX | Dicek |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -102,6 +102,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 | [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/) | Paket gratis dengan jatah kredit harian untuk API, tugas agent, dan chat browser. | 15 RPM, 20K tokens/minute, 20K tokens/day | kartu, Payment card verified through Stripe; never charged | format OpenAI | bawaan | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/) | Kuota token gratis per model Qwen untuk akun baru. | 1M tokens per model, valid 90 days | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/) | Complimentary Token Lab API points for AMD Developer Program members. | Complimentary Token Lab points; amount not published | belum diketahui |  |  | 2026-12-19 |
+| [Ant Digital DTMaaS](https://awesome-free-ai.yanstd.dev/s/ant-digital-dtmaas/) | OpenAI-compatible API with 1,000 free Credits for new customers. | 1,000 Credits once (新客限1次); ≈2,000 chats, 48 HD images or 10s video | belum diketahui | format OpenAI | file impor | 2026-12-22 |
 | [AnyAPI](https://awesome-free-ai.yanstd.dev/s/anyapi/) | Gateway API terpadu dengan paket gratis 100K token per hari. | Free: 100K AnyTokens/day; all free models | tanpa kartu | format OpenAI | file impor | 2026-12-16 |
 | [API Airforce](https://awesome-free-ai.yanstd.dev/s/api-airforce/) | Free API plan for basic models with a low per-minute and daily request cap. | 1 request/min, 1,000 requests/day | belum diketahui | format OpenAI | bawaan | 2026-12-16 |
 | [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/) | Jatah token gratis bulanan untuk model chat terbuka yang di-host di UE. | 3M free tokens every 30 days, shared across 10 models | kartu, Card added to unlock free tokens; nothing is charged | format OpenAI | file impor | 2026-12-16 |
@@ -249,7 +250,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 19 layanan. 16 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 18 layanan. 16 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -271,7 +272,6 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 19 layanan. 1
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | tanpa kartu | belum |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | down |
-| [Images Upscale](https://awesome-free-ai.yanstd.dev/s/images-upscale/) | Browser AI image upscaler and enhancer with 2 free daily credits and no account required. | 2 free credits per day (2x upscale = 1 credit, 4x upscale = 2 credits; up to 25 MB per file) | tanpa daftar | down |
 
 <a id="video"></a>
 
@@ -479,6 +479,7 @@ Layanan yang dulu gratis, lengkap dengan tanggal dan sumber.
 | Hyperbolic free tier | Free inference removed; the $1 phone-verification credit is only usable after funding $5. [source](https://hyperbolic.ai/docs/changelog) | 2026-11-25 |
 | Mistral La Plateforme Experiment plan | No free API tokens; Free mode covers Vibe and Studio only and API requests fail with HTTP 402. [source](https://docs.mistral.ai/admin/billing-usage/usage-limits) |  |
 | Intel Tiber AI Cloud | ai.cloud.intel.com no longer resolves; cloud.intel.com shows no free-tier or credit terms. [source](https://cloud.intel.com) |  |
+| Images Upscale | Site returns HTTP 502 Bad Gateway from Railway; unreachable for three days. [source](https://www.images-upscale.com/en/image-upscaler) | 2026-12-22 |
 
 ## Kontribusi
 

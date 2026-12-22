@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 260 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
+> Curated, machine-readable list of free AI services: 261 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-22.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -168,6 +168,7 @@
 - [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/): Image and video moderation API with 2,000 free operations every month. Limits: Free: 2,000 operations/month, max 500/day. Verified 2026-12-19.
 - [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/): Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. Verified 2026-12-16.
 - [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/): Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. Limits: 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up. Not verified yet.
+- [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/): 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. Limits: 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour. Not verified yet.
 - [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/): Image generation and editing in the free Gemini app. Limits: Up to four images with a single prompt. Not verified yet.
 
 ## Free AI video generators

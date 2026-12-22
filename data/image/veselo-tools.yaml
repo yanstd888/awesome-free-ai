@@ -2,26 +2,50 @@ id: veselo-tools
 name: Veselo Free Tools
 category: image
 url: https://veselo.ai/instrumenty
-summary: Browser and server-side free utilities for photo background removal, upscaling, OCR, video, audio, and PDF without sign-up or watermarks.
+summary: 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks.
 free_type: permanent
-limits: 50 server-side runs/day; 33 browser-side tools run locally with no request cap
+limits: 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour
 access:
-  - web
+- web
 requires:
   account: false
-  credit_card: false
-  phone: false
+  credit_card: null
+  phone: null
 commercial_use: null
 tos: ok
-affiliation: maintainer
-notes: Submitted by the Veselo AI team (KOLAYDER69). Covers the 83 free tools section at veselo.ai/instrumenty (separate from the paid API).
+data_use: Browser-side tools process files locally; server-side free tools delete source and results after responding and keep only an anonymized daily count.
+affiliation: none
+notes: Submitted by the Veselo AI team (KOLAYDER69); this listing is editorial and unaffiliated. Russian-language interface.
 status: unverified
-last_verified: '2026-12-22'
+last_verified: null
 added: '2026-12-22'
+watch:
+  url: https://veselo.ai/instrumenty
+  contains:
+  - серверные до 50 обработок в день
 evidence:
-  - url: https://veselo.ai/instrumenty
-    quote: "83 бесплатных онлайн-инструментов: фото, видео, звук, PDF, текст"
-    checked: '2026-12-22'
-  - url: https://github.com/KOLAYDER69/veselo-ai/blob/main/wiki/08-free-tools.md
-    quote: "33 инструментов работают локально в браузере; 50 инструментов работают на серверах Весело в РФ — до 50 бесплатных обработок в день"
-    checked: '2026-12-22'
+- url: https://veselo.ai/instrumenty
+  quote: '83 бесплатных онлайн-инструментов прямо в браузере'
+  checked: '2026-12-22'
+- url: https://veselo.ai/instrumenty
+  quote: 'Цена: бесплатно — браузерные без лимита, серверные до 50 обработок в день'
+  checked: '2026-12-22'
+- url: https://veselo.ai/instrumenty
+  quote: 'Инструментов: 83 (33 прямо в браузере, 50 на нашем сервере)'
+  checked: '2026-12-22'
+- url: https://veselo.ai/instrumenty
+  quote: 'Без регистрации и водяного знака'
+  checked: '2026-12-22'
+- url: https://veselo.ai/instrumenty/proverka-sayta-dlya-neyrosetey
+  quote: 'Проверка: публичный сайт по HTTPS/HTTP, до 10 проверок в час — бесплатно и без регистрации'
+  note: Public-site check tools; same 10/hour limit is stated on the other public-site check pages.
+  checked: '2026-12-22'
+- url: https://veselo.ai/legal/privacy
+  quote: 'обрабатывают файлы и тексты локально на устройстве пользователя прямо в браузере без передачи на сервер Оператора — Оператор не получает к ним доступа.'
+  checked: '2026-12-22'
+- url: https://veselo.ai/legal/privacy
+  quote: 'серверные бесплатные инструменты обрабатывают фотографии, страницы PDF-документов, тексты, аудио- и видеозаписи локально на сервере Оператора и не передают их третьим лицам'
+  checked: '2026-12-22'
+- url: https://veselo.ai/legal/privacy
+  quote: 'исходные материалы и результат находятся в памяти или во временной области только на время обработки запроса и удаляются сразу после выдачи ответа, сохраняется только обезличенное число обработок за сутки (без самих файлов и текстов)'
+  checked: '2026-12-22'

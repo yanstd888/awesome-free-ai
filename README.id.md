@@ -29,7 +29,7 @@ AWESOME FREE AI                           2026-12-22
  24  Agent coding dan IDE                      $0.00
  18  Pembuatan gambar                          $0.00
  14  Pembuatan video                           $0.00
- 20  Audio                                     $0.00
+ 21  Audio                                     $0.00
  15  Embeddings dan RAG                        $0.00
   6  GPU dan notebook                          $0.00
   7  Program kredit                            $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-22
   6  Hosting aplikasi AI                       $0.00
   7  Gateway dan router                        $0.00
 ----------------------------------------------------
-260  layanan, semuanya bersumber
-250  diverifikasi manusia
+261  layanan, semuanya bersumber
+251  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 260 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 261 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -300,10 +300,11 @@ Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 
 
 ## Audio
 
-Text-to-speech, speech-to-text, suara, dan musik. 20 layanan. 19 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, suara, dan musik. 21 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
+| [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | tanpa kartu | 2026-12-22 |
 | [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | API speech-to-text dan audio intelligence dengan trial gratis, lalu bayar sesuai pakai. | Not published; free trial then pay-as-you-go | belum diketahui | 2026-12-18 |
 | [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published | tanpa daftar | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Paket gratis: 20 ribu kredit/bulan plus kredit agen prabayar $1/bulan. | 20K credits/month; $1 prepaid agent credit/month | belum diketahui | 2026-12-18 |

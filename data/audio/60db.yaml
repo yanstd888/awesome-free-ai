@@ -1,0 +1,57 @@
+id: 60db
+name: 60db
+category: audio
+url: https://60db.ai/
+signup_url: https://app.60db.ai/
+summary: Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan.
+free_type: permanent
+limits: 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.60db.ai/v1
+  keyless: false
+  models_endpoint_public: false
+commercial_use: true
+tos: caution
+data_use: Aggregated and de-identified usage data and Customer Content may be used to improve products; Token Factory training collection is on by default.
+ninerouterx_id: null
+affiliation: none
+notes: Submitted by a 60db employee; this listing is editorial and unaffiliated. Free plan is $0 forever; 1 credit = 1 TTS character.
+watch:
+  url: https://60db.ai/pricing
+  contains:
+  - Start free with 3,000 credits
+status: active
+last_verified: '2026-12-22'
+added: '2026-12-22'
+evidence:
+- url: https://60db.ai/pricing
+  quote: 'Yes. The Free plan includes 3,000 credits each month across all 60db services, with no credit card required.'
+  checked: '2026-12-22'
+- url: https://60db.ai/pricing.md
+  quote: '| Free | $0 | $0 | 3,000 | no | 1 / 2 | Try every model and API. |'
+  note: Pricing table row for the Free plan.
+  checked: '2026-12-22'
+- url: https://docs.60db.ai/authentication
+  quote: '| Free | 10 | 1,000 |'
+  note: Rate Limiting table row; requests per minute and requests per day.
+  checked: '2026-12-22'
+- url: https://60db.ai/llms.txt
+  quote: 'Base URL https://api.60db.ai/v1 (OpenAI) or https://api.60db.ai (Anthropic Messages); same 60dB API key.'
+  checked: '2026-12-22'
+- url: https://60db.ai/pricing
+  quote: 'Optional Zero Data Retention: data collection for training is on by default; turn it off any time'
+  checked: '2026-12-22'
+- url: https://60db.ai/privacy-policy
+  quote: 'aggregated and de-identified usage data and Customer Content may be used to improve our products'
+  checked: '2026-12-22'
+- url: https://60db.ai/pricing
+  quote: 'Commercial license'
+  note: Listed under "Included with every plan".
+  checked: '2026-12-22'

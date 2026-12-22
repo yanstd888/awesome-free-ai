@@ -1,0 +1,46 @@
+id: clipreap
+name: ClipReap
+category: video
+url: https://freeaiclipper.com/
+signup_url: https://freeaiclipper.com/pricing
+summary: Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes.
+summary_i18n:
+  zh-CN: 浏览器端 AI 视频切片工具，支持 YouTube、Twitch 录播与本地上传生成带字幕 9:16 竖屏短片，提供免登录预览与新账号 15 分钟免费额度。
+free_type: credits
+limits: "Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video + 15 free minutes once"
+access:
+  - web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+tos: ok
+data_use: Keeps pasted links, uploads, transcripts, and generated clips; free clips are deleted after 7 days (paid clips after 90 days) and user data is not sold.
+tags:
+  - video
+  - clipping
+  - shorts
+  - subtitles
+affiliation: none
+notes: Maintainer disclosure — submitted by the tool author. Guest preview runs without signing up (1 video/day up to 15 min where available); sign in to download 1 free 720p watermarked clip/video and receive 15 free minutes once.
+watch:
+  url: https://freeaiclipper.com/pricing
+  contains:
+    - Free trial, no card
+    - 15 free minutes once
+status: unverified
+last_verified: null
+added: '2026-12-22'
+evidence:
+  - url: https://freeaiclipper.com/pricing
+    quote: "Where available, preview one video a day without signing up, up to 15 minutes per device and internet connection. Sign in to download one free 720p clip per video with a moving watermark and end card."
+    note: Pricing page documenting guest preview and free 720p clip download rules.
+    checked: '2026-12-22'
+  - url: https://freeaiclipper.com/pricing
+    quote: "New accounts get 15 free minutes once where available. Guest usage counts toward that allowance. It does not reset daily."
+    note: Pricing page documenting one-time 15-minute account allowance.
+    checked: '2026-12-22'
+  - url: https://freeaiclipper.com/privacy-policy
+    quote: "Free clips are deleted after 7 days and clips made with minutes after 90 days."
+    note: Privacy policy confirming clip retention windows and that user data is not sold.
+    checked: '2026-12-22'

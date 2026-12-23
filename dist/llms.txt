@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 292 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-23.
+> Curated, machine-readable list of free AI services: 293 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-23.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -208,7 +208,7 @@
 ## Free AI voice, speech and music tools
 
 - [60db](https://awesome-free-ai.yanstd.dev/s/60db/): Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. Limits: 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups. Base URL: https://api.60db.ai/v1. Verified 2026-12-22.
-- [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/): Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go. Limits: Not published; free trial then pay-as-you-go. Verified 2026-12-18.
+- [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/): Speech-to-text and audio-intelligence API with a free tier of 185 hours pre-recorded and 333 hours streaming. Limits: Free tier: up to 185 hours pre-recorded + 333 hours streaming transcription. Verified 2026-12-23.
 - [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/): Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. Limits: Not published. Verified 2026-12-20.
 - [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/): Free plan includes 20K credits/month plus $1/month in prepaid agent credit. Limits: 20K credits/month; $1 prepaid agent credit/month. Verified 2026-12-18.
 - [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/): Open-source multilingual TTS with a low-latency Turbo variant. Verified 2026-12-16.
@@ -329,6 +329,7 @@
 
 - [9RouterX](https://awesome-free-ai.yanstd.dev/s/9routerx/): Single Go binary AI gateway with 3-tier failover and a built-in free model catalog. Verified 2026-12-16.
 - [Bifrost](https://awesome-free-ai.yanstd.dev/s/bifrost/): High-performance open-source LLM gateway. Verified 2026-12-16.
+- [dl.new](https://awesome-free-ai.yanstd.dev/s/dl-new/): DeepSeek V4.1 Flash gateway with a free 10M-token weekly plan and OpenAI-compatible API. Limits: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching); resets Monday 00:00 UTC. Base URL: https://api.dl.new/v1. Verified 2026-12-23.
 - [Experiential Labs](https://awesome-free-ai.yanstd.dev/s/experiential-labs/): AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage. Limits: Free: 1M tokens/day shared across core models, 5k logged requests/mo, 1 GB logs. Verified 2026-12-19.
 - [FreeLLMAPI](https://awesome-free-ai.yanstd.dev/s/freellmapi/): Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint. Verified 2026-12-16.
 - [LiteLLM](https://awesome-free-ai.yanstd.dev/s/litellm/): Python proxy and SDK unifying 100+ LLM APIs. Verified 2026-12-16.

@@ -2,29 +2,43 @@ id: assemblyai
 name: AssemblyAI
 category: audio
 url: https://www.assemblyai.com/
-summary: Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go.
+summary: Speech-to-text and audio-intelligence API with a free tier of 185 hours pre-recorded and 333 hours streaming.
 summary_i18n:
-  id: API speech-to-text dan audio intelligence dengan trial gratis, lalu bayar sesuai pakai.
+  id: API speech-to-text dan audio intelligence dengan free tier 185 jam pre-recorded dan 333 jam streaming.
 free_type: trial
-limits: Not published; free trial then pay-as-you-go
+limits: 'Free tier: up to 185 hours pre-recorded + 333 hours streaming transcription'
 access:
 - api
 requires:
   account: true
-  credit_card: null
+  credit_card: false
   phone: null
 affiliation: none
 tos: ok
-notes: The trial amount is not published. No commitment is required.
+notes: No credit card required. Free plan allows up to 5 new streaming connections per minute.
 watch:
   url: https://www.assemblyai.com/pricing
   contains:
-  - Try our API for free
+  - 185 hours of pre-recorded transcription
+  - 333 hours of streaming transcription
 status: active
 status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2026-12-23'
 added: '2026-12-18'
 evidence:
 - url: https://www.assemblyai.com/pricing
-  quote: Try our API for free
-  checked: '2026-12-18'
+  quote: The free tier includes up to 185 hours of pre-recorded transcription and up to 333 hours of streaming transcription.
+  note: Free-tier allowance.
+  checked: '2026-12-23'
+- url: https://www.assemblyai.com/pricing
+  quote: Start free, pay-as-you-go after that – no commitments required.
+  note: No commitment required.
+  checked: '2026-12-23'
+- url: https://www.assemblyai.com/pricing
+  quote: Yes. You can create an account and start transcribing immediately with no credit card required.
+  note: No credit card required.
+  checked: '2026-12-23'
+- url: https://www.assemblyai.com/pricing
+  quote: On the free plan, you can open up to 5 new streaming connections per minute.
+  note: Free-plan streaming connection limit.
+  checked: '2026-12-23'

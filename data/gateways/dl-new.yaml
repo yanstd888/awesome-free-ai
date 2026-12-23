@@ -1,0 +1,44 @@
+id: dl-new
+name: dl.new
+category: gateways
+url: https://dl.new/
+summary: DeepSeek V4.1 Flash gateway with a free 10M-token weekly plan and OpenAI-compatible API.
+free_type: permanent
+limits: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching); resets Monday 00:00 UTC
+access:
+- api
+- web
+- cli
+api:
+  openai_compatible: true
+  base_url: https://api.dl.new/v1
+requires:
+  account: true
+  credit_card: false
+  phone: null
+tos: ok
+data_use: Upstream API data not used for training unless the customer opts in; abuse logs kept up to 30 days.
+affiliation: none
+notes: No card; GitHub sign-in; one free account per person. Requests pause at the weekly limit, no overage.
+watch:
+  url: https://dl.new/free
+  contains:
+  - 10M DeepSeek V4.1 Flash tokens a week
+  - reset every Monday 00:00 UTC
+status: active
+status_since: '2026-12-23'
+last_verified: '2026-12-23'
+added: '2026-12-23'
+evidence:
+- url: https://dl.new/free
+  quote: 10M DeepSeek V4.1 Flash tokens a week (95.5% caching applied), reset every Monday 00:00 UTC
+  checked: '2026-12-23'
+- url: https://dl.new/free
+  quote: No card, sign in with GitHub.
+  checked: '2026-12-23'
+- url: https://dl.new/free
+  quote: Requests pause until Monday, or you move to a paid plan. We never charge overage.
+  checked: '2026-12-23'
+- url: https://dl.new/free
+  quote: It works with any OpenAI-style client at https://api.dl.new/v1
+  checked: '2026-12-23'

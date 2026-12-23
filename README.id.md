@@ -36,10 +36,10 @@ AWESOME FREE AI                           2026-12-23
  11  Jalankan model lokal                      $0.00
  23  Agent dan otomasi                         $0.00
   7  Hosting aplikasi AI                       $0.00
-  9  Gateway dan router                        $0.00
+ 10  Gateway dan router                        $0.00
 ----------------------------------------------------
-292  layanan, semuanya bersumber
-280  diverifikasi manusia
+293  layanan, semuanya bersumber
+281  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 292 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 293 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -323,7 +323,7 @@ Text-to-speech, speech-to-text, suara, dan musik. 21 layanan. 20 diverifikasi ma
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | tanpa kartu | 2026-12-22 |
-| [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | API speech-to-text dan audio intelligence dengan trial gratis, lalu bayar sesuai pakai. | Not published; free trial then pay-as-you-go | belum diketahui | 2026-12-18 |
+| [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | API speech-to-text dan audio intelligence dengan free tier 185 jam pre-recorded dan 333 jam streaming. | Free tier: up to 185 hours pre-recorded + 333 hours streaming transcription | tanpa kartu | 2026-12-23 |
 | [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published | tanpa daftar | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Paket gratis: 20 ribu kredit/bulan plus kredit agen prabayar $1/bulan. | 20K credits/month; $1 prepaid agent credit/month | belum diketahui | 2026-12-18 |
 | [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
@@ -480,12 +480,13 @@ Tempat gratis untuk deploy demo AI dan aplikasi kecil. 7 layanan. 7 diverifikasi
 
 ## Gateway dan router
 
-Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad. 9 layanan. 8 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/gateways/).
+Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad. 10 layanan. 9 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/gateways/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
 | [9RouterX](https://awesome-free-ai.yanstd.dev/s/9routerx/) (dari maintainer) | Single Go binary AI gateway with 3-tier failover and a built-in free model catalog. | MIT | 2026-12-16 |
 | [Bifrost](https://awesome-free-ai.yanstd.dev/s/bifrost/) | High-performance open-source LLM gateway. | Apache-2.0 | 2026-12-16 |
+| [dl.new](https://awesome-free-ai.yanstd.dev/s/dl-new/) | DeepSeek V4.1 Flash gateway with a free 10M-token weekly plan and OpenAI-compatible API. |  | 2026-12-23 |
 | [Experiential Labs](https://awesome-free-ai.yanstd.dev/s/experiential-labs/) | AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage. |  | 2026-12-19 |
 | [FreeLLMAPI](https://awesome-free-ai.yanstd.dev/s/freellmapi/) | Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint. | MIT | 2026-12-16 |
 | [LiteLLM](https://awesome-free-ai.yanstd.dev/s/litellm/) | Python proxy and SDK unifying 100+ LLM APIs. | MIT | 2026-12-16 |

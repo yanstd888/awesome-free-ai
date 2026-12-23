@@ -36,10 +36,10 @@ AWESOME FREE AI                           2026-12-23
  11  Run models locally                        $0.00
  23  Agents and automation                     $0.00
   7  Host AI apps                              $0.00
-  9  Gateways and routers                      $0.00
+ 10  Gateways and routers                      $0.00
 ----------------------------------------------------
-292  项服务，均有来源
-280  已人工核验
+293  项服务，均有来源
+281  已人工核验
 合计                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-23
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 292 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 293 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -323,7 +323,7 @@ npm install -g 9routerx && 9routerx
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
 | [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | 无需银行卡 | 2026-12-22 |
-| [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go. | Not published; free trial then pay-as-you-go | 未说明 | 2026-12-18 |
+| [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | Speech-to-text and audio-intelligence API with a free tier of 185 hours pre-recorded and 333 hours streaming. | Free tier: up to 185 hours pre-recorded + 333 hours streaming transcription | 无需银行卡 | 2026-12-23 |
 | [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published | 无需注册 | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Free plan includes 20K credits/month plus $1/month in prepaid agent credit. | 20K credits/month; $1 prepaid agent credit/month | 未说明 | 2026-12-18 |
 | [Chatterbox TTS](https://awesome-free-ai.yanstd.dev/s/chatterbox/) | Open-source multilingual TTS with a low-latency Turbo variant. | 未公布 |  | 2026-12-16 |
@@ -480,12 +480,13 @@ npm install -g 9routerx && 9routerx
 
 ## 网关与路由
 
-将多个免费额度合并到一个端点的开源工具，按字母排序。 9 项服务，8 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/gateways/).
+将多个免费额度合并到一个端点的开源工具，按字母排序。 10 项服务，9 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/gateways/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
 | [9RouterX](https://awesome-free-ai.yanstd.dev/s/9routerx/) （维护者项目） | Single Go binary AI gateway with 3-tier failover and a built-in free model catalog. | MIT | 2026-12-16 |
 | [Bifrost](https://awesome-free-ai.yanstd.dev/s/bifrost/) | High-performance open-source LLM gateway. | Apache-2.0 | 2026-12-16 |
+| [dl.new](https://awesome-free-ai.yanstd.dev/s/dl-new/) | DeepSeek V4.1 Flash gateway with a free 10M-token weekly plan and OpenAI-compatible API. |  | 2026-12-23 |
 | [Experiential Labs](https://awesome-free-ai.yanstd.dev/s/experiential-labs/) | AI model gateway with a $0 plan giving 1M tokens a day, request logs and log storage. |  | 2026-12-19 |
 | [FreeLLMAPI](https://awesome-free-ai.yanstd.dev/s/freellmapi/) | Proxy that stacks free LLM tiers behind one OpenAI-compatible endpoint. | MIT | 2026-12-16 |
 | [LiteLLM](https://awesome-free-ai.yanstd.dev/s/litellm/) | Python proxy and SDK unifying 100+ LLM APIs. | MIT | 2026-12-16 |

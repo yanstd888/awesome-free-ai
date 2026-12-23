@@ -1,0 +1,41 @@
+id: "x-apikey"
+name: "X-APIKEY"
+category: "llm-api"
+url: "https://x-apikey.com/free-token"
+signup_url: "https://x-apikey.com/free-token"
+summary: "OpenAI-compatible gateway with a daily check-in token grant for two text models."
+free_type: permanent
+limits: "Daily check-in: 100 requests/day and 3,000,000 tokens/model/day per model; resets 00:00 UTC+7"
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: true
+  base_url: "https://api.x-apikey.com/v1"
+  keyless: false
+  models_endpoint_public: false
+models:
+- deepseek-v4.1-flash-1017
+- hy4-flash
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "Daily check-in requires CAPTCHA. Referral adds +50 requests and +2,000,000 tokens. Other usage is self-serve pay-as-you-go from about $1 USD; live catalog at https://x-apikey.com/api/pricing"
+watch:
+  url: "https://x-apikey.com/free-token"
+  contains: ["Free Token"]
+status: unverified
+last_verified: null
+added: '2026-12-23'
+evidence:
+- url: "https://x-apikey.com/free-token"
+  quote: "Daily check-in unlocks 100 requests/day and 3,000,000 tokens/model/day per model, resetting 00:00 UTC+7."
+  checked: '2026-12-23'
+- url: "https://x-apikey.com/api/pricing"
+  note: "Live JSON catalog: 51 rows; includes deepseek-v4.1-flash-1017 and hy4-flash."
+  checked: '2026-12-23'

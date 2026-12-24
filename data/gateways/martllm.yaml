@@ -1,0 +1,20 @@
+id: martllm
+name: MartLLM
+category: gateways
+url: https://github.com/AL-Global-Org/martllm-claude-plugin
+summary: MIT Claude Code plugin and MCP gateway over 1,462 image, video, speech and music models, quoting each price before it runs.
+free_type: open-source
+access:
+- self-host
+open_source:
+  license: MIT
+  repo: https://github.com/AL-Global-Org/martllm-claude-plugin
+tos: ok
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-24'
+evidence:
+- url: https://github.com/AL-Global-Org/martllm-claude-plugin/blob/main/LICENSE
+  quote: "MIT License"
+  checked: '2026-12-24'

@@ -25,7 +25,7 @@ Jeder kostenlose KI-Dienst in einer Liste: kostenlose LLM-APIs, KI-Chat-Apps, Co
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  LLM-APIs                                  $0.00
- 18  Chat-Apps                                 $0.00
+ 19  Chat-Apps                                 $0.00
  36  Coding-Agenten und IDEs                   $0.00
  20  Bildgenerierung                           $0.00
  14  Videogenerierung                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-24
   7  KI-Apps hosten                            $0.00
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
-295  Dienste, jeder mit Quelle
-281  von Menschen geprüft
+296  Dienste, jeder mit Quelle
+282  von Menschen geprüft
 GESAMT                                         $0.00
 ```
 
@@ -47,7 +47,7 @@ GESAMT                                         $0.00
 
 ## Auf der Website suchen
 
-Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 295 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
+Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 296 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Auf der Awesome-Free-AI-Website nach Video suchen und die Kategorie Coding-Agenten öffnen" width="100%"></a>
 
@@ -194,10 +194,11 @@ API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguth
 
 ## Chat-Apps
 
-Kostenlose KI-Assistenten für Browser oder Smartphone. 18 Dienste. 17 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/chat/).
+Kostenlose KI-Assistenten für Browser oder Smartphone. 19 Dienste. 18 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Dienst | Was kostenlos ist | Limits | Voraussetzungen | Geprüft |
 | --- | --- | --- | --- | --- |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | nicht angegeben | 2026-12-24 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | nicht angegeben | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | Free plan with limited usage every 5 hours and every week on Claude. | Limited usage every 5 hours and every week | nicht angegeben | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | nicht angegeben | 2026-12-17 |

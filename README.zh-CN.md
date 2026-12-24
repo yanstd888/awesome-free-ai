@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  大模型 API                                $0.00
- 18  聊天应用                                  $0.00
+ 19  聊天应用                                  $0.00
  36  编程智能体与 IDE                          $0.00
  20  图像生成                                  $0.00
  14  视频生成                                  $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-24
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-295  项服务，均有来源
-281  已人工核验
+296  项服务，均有来源
+282  已人工核验
 合计                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 295 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 296 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -194,10 +194,11 @@ npm install -g 9routerx && 9routerx
 
 ## 聊天应用
 
-可在浏览器或手机上免费使用的 AI 助手。 18 项服务，17 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
+可在浏览器或手机上免费使用的 AI 助手。 19 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | 未说明 | 2026-12-24 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | 免费套餐：GPT-6 文本对话不限量，上传、图像生成、语音和深度研究有额度限制。 | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | 未说明 | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | 免费套餐：Claude 每 5 小时及每周的使用额度有限。 | Limited usage every 5 hours and every week | 未说明 | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | 未说明 | 2026-12-17 |

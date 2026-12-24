@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  API LLM                                   $0.00
- 18  Чаты                                      $0.00
+ 19  Чаты                                      $0.00
  36  Агенты для кода и IDE                     $0.00
  20  Генерация изображений                     $0.00
  14  Генерация видео                           $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-24
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-295  сервисов, у каждого есть источник
-281  проверено человеком
+296  сервисов, у каждого есть источник
+282  проверено человеком
 ИТОГО                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 295 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 296 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -194,10 +194,11 @@ npm install -g 9routerx && 9routerx
 
 ## Чаты
 
-Бесплатные ИИ-помощники для браузера и телефона. 18 сервисов. 17 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/chat/).
+Бесплатные ИИ-помощники для браузера и телефона. 19 сервисов. 18 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Сервис | Что бесплатно | Лимиты | Требования | Проверено |
 | --- | --- | --- | --- | --- |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | не указано | 2026-12-24 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | не указано | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | Free plan with limited usage every 5 hours and every week on Claude. | Limited usage every 5 hours and every week | не указано | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | не указано | 2026-12-17 |

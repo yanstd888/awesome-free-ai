@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 295 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-24.
+> Curated, machine-readable list of free AI services: 296 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-24.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -107,6 +107,7 @@
 
 ## Free AI chat apps
 
+- [Alook](https://awesome-free-ai.yanstd.dev/s/alook/): Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. Limits: Free plan: 3 AI agents, 1 machine; unlimited servers and human members. Verified 2026-12-24.
 - [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/): Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. Limits: Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research. Verified 2026-12-16.
 - [Claude](https://awesome-free-ai.yanstd.dev/s/claude/): Free plan with limited usage every 5 hours and every week on Claude. Limits: Limited usage every 5 hours and every week. Verified 2026-12-16.
 - [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/): Web and app chat with DeepSeek's latest models, including reasoning mode. Limits: Not published. Verified 2026-12-17.

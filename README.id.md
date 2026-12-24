@@ -25,7 +25,7 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  API LLM                                   $0.00
- 18  Aplikasi chat                             $0.00
+ 19  Aplikasi chat                             $0.00
  36  Agent coding dan IDE                      $0.00
  20  Pembuatan gambar                          $0.00
  14  Pembuatan video                           $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-24
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-295  layanan, semuanya bersumber
-281  diverifikasi manusia
+296  layanan, semuanya bersumber
+282  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 295 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 296 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -194,10 +194,11 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 
 ## Aplikasi chat
 
-Asisten AI gratis di browser atau ponsel. 18 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/chat/).
+Asisten AI gratis di browser atau ponsel. 19 layanan. 18 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | belum diketahui | 2026-12-24 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | Paket gratis dengan chat teks tanpa batas di GPT-6 dan batas untuk unggahan, pembuatan gambar, suara, dan riset mendalam. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | belum diketahui | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | Paket gratis dengan pemakaian terbatas setiap 5 jam dan setiap minggu di Claude. | Limited usage every 5 hours and every week | belum diketahui | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | belum diketahui | 2026-12-17 |

@@ -25,7 +25,7 @@ Tous les services d'IA gratuits dans une seule liste : API LLM gratuites, applic
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  API LLM                                   $0.00
- 18  Applications de chat                      $0.00
+ 19  Applications de chat                      $0.00
  36  Agents de code et IDE                     $0.00
  20  Génération d'images                       $0.00
  14  Génération de vidéos                      $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-24
   7  Héberger des apps IA                      $0.00
  10  Passerelles et routeurs                   $0.00
 ----------------------------------------------------
-295  services, chacun avec une source
-281  vérifiés par une personne
+296  services, chacun avec une source
+282  vérifiés par une personne
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Chercher sur le site
 
-Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 295 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
+Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 296 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Recherche de « video » sur le site Awesome Free AI, puis ouverture de la catégorie agents de code" width="100%"></a>
 
@@ -194,10 +194,11 @@ Clés API avec offre gratuite, modèles gratuits ou crédit d'inscription. La pl
 
 ## Applications de chat
 
-Assistants IA gratuits à utiliser dans le navigateur ou sur le téléphone. 18 services. 17 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/chat/).
+Assistants IA gratuits à utiliser dans le navigateur ou sur le téléphone. 19 services. 18 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Service | Ce qui est gratuit | Limites | Prérequis | Vérifié |
 | --- | --- | --- | --- | --- |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | non précisé | 2026-12-24 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | non précisé | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | Free plan with limited usage every 5 hours and every week on Claude. | Limited usage every 5 hours and every week | non précisé | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | non précisé | 2026-12-17 |

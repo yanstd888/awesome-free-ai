@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2026-12-24
 ----------------------------------------------------
  96  LLM API                                   $0.00
- 18  채팅 앱                                   $0.00
+ 19  채팅 앱                                   $0.00
  36  코딩 에이전트와 IDE                       $0.00
  20  이미지 생성                               $0.00
  14  비디오 생성                               $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-24
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-295  개 서비스, 모두 출처 있음
-281  사람이 확인함
+296  개 서비스, 모두 출처 있음
+282  사람이 확인함
 합계                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-24
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 295개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 296개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -194,10 +194,11 @@ npm install -g 9routerx && 9routerx
 
 ## 채팅 앱
 
-브라우저나 휴대폰에서 쓰는 무료 AI 어시스턴트. 18개 서비스. 17개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/chat/).
+브라우저나 휴대폰에서 쓰는 무료 AI 어시스턴트. 19개 서비스. 18개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | 미기재 | 2026-12-24 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | 미기재 | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | Free plan with limited usage every 5 hours and every week on Claude. | Limited usage every 5 hours and every week | 미기재 | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | 미기재 | 2026-12-17 |

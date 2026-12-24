@@ -6,11 +6,11 @@
   "updated": "2026-12-24",
   "bot_checked_at": "2026-12-24T07:26:19.191Z",
   "counts": {
-    "total": 295,
-    "verified": 281,
+    "total": 296,
+    "verified": 282,
     "by_category": {
       "llm-api": 96,
-      "chat": 18,
+      "chat": 19,
       "coding": 36,
       "image": 20,
       "video": 14,
@@ -4945,6 +4945,72 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-24T07:25:57.411Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/friendli-ai/"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "category": "chat",
+      "url": "https://alook.ai",
+      "signup_url": "https://alook.ai/sign-in",
+      "summary": "Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine.",
+      "free_type": "permanent",
+      "limits": "Free plan: 3 AI agents, 1 machine; unlimited servers and human members",
+      "access": [
+        "web",
+        "app",
+        "cli",
+        "self-host"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": "Shared messages are stored to run the service; content is not used to train models (Terms).",
+      "ninerouterx_id": null,
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/alookai/alook"
+      },
+      "affiliation": "none",
+      "watch": {
+        "url": "https://alook.ai/pricing",
+        "contains": [
+          "3 agents",
+          "1 machine"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-24",
+      "added": "2026-12-24",
+      "evidence": [
+        {
+          "url": "https://alook.ai/pricing",
+          "quote": "People and rooms are always free. Pay only for more AI agents or machines — zero token markup.",
+          "checked": "2026-12-24"
+        },
+        {
+          "url": "https://alook.ai/pricing",
+          "quote": "Free ($0) gives 3 agents / 1 machine",
+          "note": "Pricing FAQ; unlimited servers and human members are also free.",
+          "checked": "2026-12-24"
+        },
+        {
+          "url": "https://alook.ai/terms",
+          "quote": "does not give us ownership of your content or permission to sell it, use it to train models, or use it for unrelated marketing",
+          "checked": "2026-12-24"
+        },
+        {
+          "url": "https://github.com/alookai/alook",
+          "quote": "Apache-2.0 open source with zero feature locks",
+          "checked": "2026-12-24"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/alook/"
     },
     {
       "id": "chatgpt",

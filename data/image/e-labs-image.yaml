@@ -1,0 +1,43 @@
+id: e-labs-image
+name: E-Labs Free AI Image Generator
+category: image
+url: https://www.elabsai.com/features/free-ai-image-generator/
+summary: Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool.
+free_type: permanent
+limits: 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC
+access:
+  - web
+requires:
+  account: true
+  credit_card: false
+  phone: null
+models:
+  - FLUX.1 Schnell
+commercial_use: null
+tos: caution
+data_use: The privacy page says model providers have different retention and training practices.
+tags:
+  - image
+  - browser
+affiliation: none
+notes: Submitted by the maker of E-Labs. The daily pool is shared, so free images can run out before the day ends; after that, generation is paid.
+watch:
+  url: https://www.elabsai.com/features/free-ai-image-generator/
+  contains:
+    - 5 free images a day
+status: unverified
+last_verified: null
+added: '2026-12-24'
+evidence:
+  - url: https://www.elabsai.com/features/free-ai-image-generator/
+    quote: Sign in to make 5 free AI images a day with FLUX.1 Schnell while the daily free pool lasts.
+    checked: '2026-12-24'
+  - url: https://www.elabsai.com/features/free-ai-image-generator/
+    quote: Resets at midnight UTC
+    checked: '2026-12-24'
+  - url: https://www.elabsai.com/pricing
+    quote: No card needed.
+    checked: '2026-12-24'
+  - url: https://www.elabsai.com/privacy
+    quote: Model providers have different retention and training practices
+    checked: '2026-12-24'

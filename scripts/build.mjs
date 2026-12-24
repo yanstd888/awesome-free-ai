@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds every generated file from data/:
-//   README.md, README.id.md, README.zh-CN.md
+//   README.md plus one README per language in README_FILE
 //   dist/free-ai.json, dist/providers.json, dist/llms.txt, dist/badges/*.json, dist/9routerx/*
 //   public/  static site for GitHub Pages, including one Open Graph image per page
 // Output is deterministic: the same data gives byte-identical files.
@@ -10,10 +10,11 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, rmSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import {
-  ROOT, REPO_URL, SITE_URL, RAW_URL, LANGS, REPO_SLUG, ORG_INFO,
+  ROOT, REPO_URL, SITE_URL, RAW_URL, LANGS, REPO_SLUG, ORG_INFO, README_FILE,
   loadEntries, loadCategories, loadMeta, loadHealth,
   displayStatus, sortEntries, publicEntries,
 } from './lib/data.mjs';
+import { displayWidth } from './lib/text.mjs';
 import { renderSite } from './lib/site.mjs';
 
 const CHECK = process.argv.includes('--check');
@@ -97,13 +98,13 @@ function table(cat, list, lang) {
 /** A monospaced receipt of the catalog: one line per category, every price $0.00. */
 function receiptBlock(lang) {
   const width = 52;
-  const line = (left, right) => `${left}${' '.repeat(Math.max(1, width - left.length - right.length))}${right}`;
+  const line = (left, right) => `${left}${' '.repeat(Math.max(1, width - displayWidth(left) - displayWidth(right)))}${right}`;
   const verified = verifiedOf(entries).length;
   const head = t(lang, 'receipt_head');
   const lines = [
     line(head, updated),
     '-'.repeat(width),
-    ...liveCats.map((c) => line(`${String(byCat.get(c.id).length).padStart(3)}  ${loc(c.title, lang === 'zh-CN' ? 'en' : lang)}`, '$0.00')),
+    ...liveCats.map((c) => line(`${String(byCat.get(c.id).length).padStart(3)}  ${loc(c.title, lang)}`, '$0.00')),
     '-'.repeat(width),
     line(`${String(entries.length).padStart(3)}  ${t(lang, 'receipt_services')}`, ''),
     line(`${String(verified).padStart(3)}  ${t(lang, 'receipt_verified')}`, ''),
@@ -113,7 +114,6 @@ function receiptBlock(lang) {
 }
 
 // ------------------------------------------------------------------ README
-const README_FILE = { en: 'README.md', id: 'README.id.md', 'zh-CN': 'README.zh-CN.md' };
 
 function readme(lang) {
   const L = (k, v) => t(lang, k, v);

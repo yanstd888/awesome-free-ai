@@ -17,30 +17,30 @@
 
 **[网站](https://awesome-free-ai.yanstd.dev/)** | [JSON 数据](dist/free-ai.json) | [llms.txt](dist/llms.txt) | [9RouterX 导入](dist/9routerx/) | [Telegram 每周更新](https://t.me/aiclub_id)
 
-<sub>语言: <a href="README.md">English</a>, <a href="README.id.md">Bahasa Indonesia</a>, <b>中文</b></sub>
+<sub>语言: <a href="README.md">English</a>, <a href="README.id.md">Bahasa Indonesia</a>, <b>中文</b>, <a href="README.hi.md">हिन्दी</a>, <a href="README.pt-BR.md">Português (Brasil)</a>, <a href="README.ja.md">日本語</a>, <a href="README.de.md">Deutsch</a>, <a href="README.ru.md">Русский</a>, <a href="README.fr.md">Français</a>, <a href="README.ko.md">한국어</a></sub>
 
 ## 收据
 
 ```text
 AWESOME FREE AI                           2026-12-23
 ----------------------------------------------------
- 96  LLM APIs                                  $0.00
- 18  Chat apps                                 $0.00
- 36  Coding agents and IDEs                    $0.00
- 20  Image generation                          $0.00
- 14  Video generation                          $0.00
- 22  Audio                                     $0.00
- 15  Embeddings and RAG                        $0.00
-  6  GPUs and notebooks                        $0.00
- 16  Credit programs                           $0.00
- 11  Run models locally                        $0.00
- 24  Agents and automation                     $0.00
-  7  Host AI apps                              $0.00
- 10  Gateways and routers                      $0.00
+ 96  大模型 API                                $0.00
+ 18  聊天应用                                  $0.00
+ 36  编程智能体与 IDE                          $0.00
+ 20  图像生成                                  $0.00
+ 14  视频生成                                  $0.00
+ 22  音频                                      $0.00
+ 15  向量与 RAG                                $0.00
+  6  GPU 与笔记本                              $0.00
+ 16  赠金计划                                  $0.00
+ 11  本地运行模型                              $0.00
+ 24  智能体与自动化                            $0.00
+  7  托管 AI 应用                              $0.00
+ 10  网关与路由                                $0.00
 ----------------------------------------------------
 295  项服务，均有来源
 281  已人工核验
-合计                                             $0.00
+合计                                           $0.00
 ```
 
 **跳转:** [大模型 API](#llm-api), [聊天应用](#chat), [编程智能体与 IDE](#coding), [图像生成](#image), [视频生成](#video), [音频](#audio), [向量与 RAG](#embeddings-rag), [GPU 与笔记本](#gpu-notebooks), [赠金计划](#credits), [本地运行模型](#local), [智能体与自动化](#agents), [托管 AI 应用](#hosting), [网关与路由](#gateways), [已不再免费](#graveyard)

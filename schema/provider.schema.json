@@ -31,7 +31,14 @@
       "additionalProperties": false,
       "properties": {
         "id": { "type": "string", "maxLength": 200 },
-        "zh-CN": { "type": "string", "maxLength": 120 }
+        "zh-CN": { "type": "string", "maxLength": 120 },
+        "hi": { "type": "string", "maxLength": 120 },
+        "pt-BR": { "type": "string", "maxLength": 120 },
+        "ja": { "type": "string", "maxLength": 120 },
+        "de": { "type": "string", "maxLength": 120 },
+        "ru": { "type": "string", "maxLength": 120 },
+        "fr": { "type": "string", "maxLength": 120 },
+        "ko": { "type": "string", "maxLength": 120 }
       }
     },
     "free_type": {

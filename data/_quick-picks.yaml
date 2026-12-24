@@ -1,23 +1,23 @@
 # Shown in the "Quick picks" table at the top of the README.
 # Maintainers choose these by hand. A pick must be status: active to be shown.
-- need: { en: Coding in the terminal, id: Coding di terminal, zh-CN: 终端编程 }
+- need: { en: Coding in the terminal, id: Coding di terminal, zh-CN: 终端编程, hi: "टर्मिनल में कोडिंग", pt-BR: "Programar no terminal", ja: "ターミナルでコーディング", de: "Coding im Terminal", ru: "Кодинг в терминале", fr: "Coder dans le terminal", ko: "터미널에서 코딩" }
   id: gemini-cli
-  why: { en: Open source with a free Gemini quota, id: Open-source dengan kuota Gemini gratis, zh-CN: 开源并带免费 Gemini 额度 }
-- need: { en: Free LLM API, id: API LLM gratis, zh-CN: 免费大模型 API }
+  why: { en: Open source with a free Gemini quota, id: Open-source dengan kuota Gemini gratis, zh-CN: 开源并带免费 Gemini 额度, hi: "ओपन-सोर्स, मुफ़्त Gemini कोटा के साथ", pt-BR: "Open source com cota grátis do Gemini", ja: "オープンソースで Gemini の無料枠付き", de: "Open Source mit kostenlosem Gemini-Kontingent", ru: "Открытый код и бесплатный лимит Gemini", fr: "Open source avec quota Gemini gratuit", ko: "오픈소스이며 무료 Gemini 할당량 제공" }
+- need: { en: Free LLM API, id: API LLM gratis, zh-CN: 免费大模型 API, hi: "मुफ़्त LLM API", pt-BR: "API LLM grátis", ja: "無料 LLM API", de: "Kostenlose LLM-API", ru: "Бесплатный API LLM", fr: "API LLM gratuite", ko: "무료 LLM API" }
   id: google-ai-studio
-  why: { en: Daily free requests on Gemini Flash models, id: Request gratis harian untuk model Gemini Flash, zh-CN: Gemini Flash 每日免费请求 }
-- need: { en: Fastest free API, id: API gratis tercepat, zh-CN: 最快的免费 API }
+  why: { en: Daily free requests on Gemini Flash models, id: Request gratis harian untuk model Gemini Flash, zh-CN: Gemini Flash 每日免费请求, hi: "Gemini Flash मॉडल पर रोज़ मुफ़्त अनुरोध", pt-BR: "Requisições grátis diárias nos modelos Gemini Flash", ja: "Gemini Flash モデルの毎日の無料リクエスト", de: "Täglich kostenlose Anfragen für Gemini-Flash-Modelle", ru: "Ежедневные бесплатные запросы к моделям Gemini Flash", fr: "Requêtes gratuites quotidiennes sur les modèles Gemini Flash", ko: "Gemini Flash 모델의 매일 무료 요청" }
+- need: { en: Fastest free API, id: API gratis tercepat, zh-CN: 最快的免费 API, hi: "सबसे तेज़ मुफ़्त API", pt-BR: "API grátis mais rápida", ja: "最速の無料 API", de: "Schnellste kostenlose API", ru: "Самый быстрый бесплатный API", fr: "API gratuite la plus rapide", ko: "가장 빠른 무료 API" }
   id: groq
-  why: { en: LPU inference with a daily free allowance, id: Inferensi LPU dengan jatah gratis harian, zh-CN: LPU 推理与每日免费额度 }
-- need: { en: Image generation, id: Pembuatan gambar, zh-CN: 图像生成 }
+  why: { en: LPU inference with a daily free allowance, id: Inferensi LPU dengan jatah gratis harian, zh-CN: LPU 推理与每日免费额度, hi: "रोज़ के मुफ़्त कोटे के साथ LPU अनुमान", pt-BR: "Inferência LPU com cota grátis diária", ja: "LPU 推論と毎日の無料枠", de: "LPU-Inferenz mit täglichem kostenlosem Kontingent", ru: "Инференс на LPU с ежедневным бесплатным лимитом", fr: "Inférence LPU avec quota gratuit quotidien", ko: "매일 무료 할당량이 있는 LPU 추론" }
+- need: { en: Image generation, id: Pembuatan gambar, zh-CN: 图像生成, hi: "इमेज जनरेशन", pt-BR: "Geração de imagens", ja: "画像生成", de: "Bildgenerierung", ru: "Генерация изображений", fr: "Génération d'images", ko: "이미지 생성" }
   id: gemini-image
-  why: { en: Generate and edit images in the free Gemini app, id: Buat dan edit gambar di aplikasi Gemini gratis, zh-CN: 在免费 Gemini 应用中生成和编辑图像 }
-- need: { en: Video generation, id: Pembuatan video, zh-CN: 视频生成 }
+  why: { en: Generate and edit images in the free Gemini app, id: Buat dan edit gambar di aplikasi Gemini gratis, zh-CN: 在免费 Gemini 应用中生成和编辑图像, hi: "मुफ़्त Gemini ऐप में इमेज बनाएँ और संपादित करें", pt-BR: "Gere e edite imagens no app Gemini grátis", ja: "無料 Gemini アプリで画像を生成・編集", de: "Bilder in der kostenlosen Gemini-App erstellen und bearbeiten", ru: "Создавайте и редактируйте изображения в бесплатном приложении Gemini", fr: "Générer et modifier des images dans l'app Gemini gratuite", ko: "무료 Gemini 앱에서 이미지를 생성하고 편집" }
+- need: { en: Video generation, id: Pembuatan video, zh-CN: 视频生成, hi: "वीडियो जनरेशन", pt-BR: "Geração de vídeo", ja: "動画生成", de: "Videogenerierung", ru: "Генерация видео", fr: "Génération de vidéos", ko: "비디오 생성" }
   id: kling
-  why: { en: Daily free credits for short clips, id: Kredit gratis harian untuk klip pendek, zh-CN: 每日免费额度生成短片 }
-- need: { en: Text-to-speech, id: Text-to-speech, zh-CN: 文本转语音 }
+  why: { en: Daily free credits for short clips, id: Kredit gratis harian untuk klip pendek, zh-CN: 每日免费额度生成短片, hi: "छोटे क्लिप के लिए रोज़ मुफ़्त क्रेडिट", pt-BR: "Créditos grátis diários para clipes curtos", ja: "ショートクリップ用の毎日の無料クレジット", de: "Tägliche kostenlose Guthaben für kurze Clips", ru: "Ежедневные бесплатные кредиты на короткие клипы", fr: "Crédits gratuits quotidiens pour de courts clips", ko: "짧은 클립용 매일 무료 크레딧" }
+- need: { en: Text-to-speech, id: Text-to-speech, zh-CN: 文本转语音, hi: "टेक्स्ट-टू-स्पीच", pt-BR: "Texto para fala", ja: "テキスト読み上げ", de: "Text-to-Speech", ru: "Озвучка текста", fr: "Synthèse vocale", ko: "텍스트 음성 변환" }
   id: elevenlabs
-  why: { en: Monthly free credits for personal projects, id: Kredit gratis bulanan untuk proyek pribadi, zh-CN: 个人项目每月免费额度 }
-- need: { en: Free GPU, id: GPU gratis, zh-CN: 免费 GPU }
+  why: { en: Monthly free credits for personal projects, id: Kredit gratis bulanan untuk proyek pribadi, zh-CN: 个人项目每月免费额度, hi: "निजी प्रोजेक्ट के लिए हर महीने मुफ़्त क्रेडिट", pt-BR: "Créditos grátis mensais para projetos pessoais", ja: "個人プロジェクト向けの毎月の無料クレジット", de: "Monatliche kostenlose Guthaben für persönliche Projekte", ru: "Ежемесячные бесплатные кредиты для личных проектов", fr: "Crédits gratuits mensuels pour des projets personnels", ko: "개인 프로젝트용 매월 무료 크레딧" }
+- need: { en: Free GPU, id: GPU gratis, zh-CN: 免费 GPU, hi: "मुफ़्त GPU", pt-BR: "GPU grátis", ja: "無料 GPU", de: "Kostenlose GPU", ru: "Бесплатная GPU", fr: "GPU gratuite", ko: "무료 GPU" }
   id: kaggle-notebooks
-  why: { en: Predictable weekly GPU quota, id: Kuota GPU mingguan yang jelas, zh-CN: 稳定的每周 GPU 配额 }
+  why: { en: Predictable weekly GPU quota, id: Kuota GPU mingguan yang jelas, zh-CN: 稳定的每周 GPU 配额, hi: "भरोसेमंद साप्ताहिक GPU कोटा", pt-BR: "Cota de GPU semanal previsível", ja: "安定した毎週の GPU 枠", de: "Verlässliches wöchentliches GPU-Kontingent", ru: "Предсказуемый недельный лимит GPU", fr: "Quota GPU hebdomadaire prévisible", ko: "예측 가능한 주간 GPU 할당량" }

@@ -5,141 +5,323 @@
     en: LLM APIs
     id: API LLM
     zh-CN: 大模型 API
+    hi: "LLM API"
+    pt-BR: "APIs de LLM"
+    ja: "LLM API"
+    de: "LLM-APIs"
+    ru: "API LLM"
+    fr: "API LLM"
+    ko: "LLM API"
   h1: Free LLM APIs
   noun: free LLM APIs
   blurb:
     en: API keys with a free tier, free models or signup credit. Most are OpenAI-compatible.
     id: API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar kompatibel OpenAI.
     zh-CN: 提供免费额度、免费模型或注册赠金的 API。大多兼容 OpenAI。
+    hi: "मुफ़्त टियर, मुफ़्त मॉडल या साइनअप क्रेडिट वाली API कुंजियाँ. ज़्यादातर OpenAI-संगत हैं."
+    pt-BR: "Chaves de API com nível grátis, modelos grátis ou crédito de cadastro. Quase todas são compatíveis com OpenAI."
+    ja: "無料枠、無料モデル、登録クレジット付きの API キー。多くは OpenAI 互換。"
+    de: "API-Schlüssel mit kostenlosem Kontingent, kostenlosen Modellen oder Anmeldeguthaben. Die meisten sind OpenAI-kompatibel."
+    ru: "Ключи API с бесплатным лимитом, бесплатными моделями или бонусом за регистрацию. Большинство совместимы с OpenAI."
+    fr: "Clés API avec offre gratuite, modèles gratuits ou crédit d'inscription. La plupart sont compatibles OpenAI."
+    ko: "무료 한도, 무료 모델 또는 가입 크레딧이 있는 API 키. 대부분 OpenAI 호환."
 - id: chat
   title:
     en: Chat apps
     id: Aplikasi chat
     zh-CN: 聊天应用
+    hi: "चैट ऐप"
+    pt-BR: "Apps de chat"
+    ja: "チャットアプリ"
+    de: "Chat-Apps"
+    ru: "Чаты"
+    fr: "Applications de chat"
+    ko: "채팅 앱"
   h1: Free AI chat apps
   noun: free AI chat apps
   blurb:
     en: Free AI assistants you use in the browser or on your phone.
     id: Asisten AI gratis di browser atau ponsel.
     zh-CN: 可在浏览器或手机上免费使用的 AI 助手。
+    hi: "ब्राउज़र या फ़ोन पर इस्तेमाल होने वाले मुफ़्त AI सहायक."
+    pt-BR: "Assistentes de IA grátis para usar no navegador ou no celular."
+    ja: "ブラウザやスマホで使える無料の AI アシスタント。"
+    de: "Kostenlose KI-Assistenten für Browser oder Smartphone."
+    ru: "Бесплатные ИИ-помощники для браузера и телефона."
+    fr: "Assistants IA gratuits à utiliser dans le navigateur ou sur le téléphone."
+    ko: "브라우저나 휴대폰에서 쓰는 무료 AI 어시스턴트."
 - id: coding
   title:
     en: Coding agents and IDEs
     id: Agent coding dan IDE
     zh-CN: 编程智能体与 IDE
+    hi: "कोडिंग एजेंट और IDE"
+    pt-BR: "Agentes de código e IDEs"
+    ja: "コーディングエージェントと IDE"
+    de: "Coding-Agenten und IDEs"
+    ru: "Агенты для кода и IDE"
+    fr: "Agents de code et IDE"
+    ko: "코딩 에이전트와 IDE"
   h1: Free AI coding agents and IDEs
   noun: free AI coding tools
   blurb:
     en: Editors, terminal agents and app builders with a free plan or bring-your-own-key.
     id: Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendiri.
     zh-CN: 提供免费套餐或可自带密钥的编辑器、终端智能体和应用生成器。
+    hi: "मुफ़्त प्लान या अपनी कुंजी के साथ एडिटर, टर्मिनल एजेंट और ऐप बिल्डर."
+    pt-BR: "Editores, agentes de terminal e criadores de apps com plano grátis ou sua própria chave."
+    ja: "無料プランまたは自分のキーで使えるエディター、ターミナルエージェント、アプリビルダー。"
+    de: "Editoren, Terminal-Agenten und App-Builder mit kostenlosem Tarif oder eigenem Schlüssel."
+    ru: "Редакторы, терминальные агенты и конструкторы приложений с бесплатным тарифом или своим ключом."
+    fr: "Éditeurs, agents de terminal et générateurs d'apps avec offre gratuite ou clé personnelle."
+    ko: "무료 요금제 또는 자체 키로 쓰는 편집기, 터미널 에이전트, 앱 빌더."
 - id: image
   title:
     en: Image generation
     id: Pembuatan gambar
     zh-CN: 图像生成
+    hi: "इमेज जनरेशन"
+    pt-BR: "Geração de imagens"
+    ja: "画像生成"
+    de: "Bildgenerierung"
+    ru: "Генерация изображений"
+    fr: "Génération d'images"
+    ko: "이미지 생성"
   h1: Free AI image generators
   noun: free AI image generators
   blurb:
     en: Make and edit images for free, in the browser, through an API or on your own GPU.
     id: Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri.
     zh-CN: 通过浏览器、API 或本地 GPU 免费生成和编辑图像。
+    hi: "ब्राउज़र, API या अपने GPU पर मुफ़्त में इमेज बनाएँ और संपादित करें."
+    pt-BR: "Crie e edite imagens grátis, no navegador, por API ou na sua própria GPU."
+    ja: "ブラウザ、API、自分の GPU で画像を無料で作成・編集。"
+    de: "Erstelle und bearbeite Bilder kostenlos im Browser, per API oder auf eigener GPU."
+    ru: "Создавайте и редактируйте изображения бесплатно в браузере, через API или на своей GPU."
+    fr: "Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur votre propre GPU."
+    ko: "브라우저, API 또는 내 GPU로 이미지를 무료로 만들고 편집."
 - id: video
   title:
     en: Video generation
     id: Pembuatan video
     zh-CN: 视频生成
+    hi: "वीडियो जनरेशन"
+    pt-BR: "Geração de vídeo"
+    ja: "動画生成"
+    de: "Videogenerierung"
+    ru: "Генерация видео"
+    fr: "Génération de vidéos"
+    ko: "비디오 생성"
   h1: Free AI video generators
   noun: free AI video generators
   blurb:
     en: Daily or monthly free video credits, one-time trials, and open models.
     id: Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka.
     zh-CN: 每日或每月免费视频额度、一次性试用和开源模型。
+    hi: "रोज़ या हर महीने मुफ़्त वीडियो क्रेडिट, एक बार का ट्रायल और ओपन मॉडल."
+    pt-BR: "Créditos de vídeo grátis diários ou mensais, testes únicos e modelos abertos."
+    ja: "毎日または毎月の無料動画クレジット、一度きりのトライアル、オープンモデル。"
+    de: "Tägliche oder monatliche kostenlose Videoguthaben, Einmal-Tests und offene Modelle."
+    ru: "Ежедневные или ежемесячные бесплатные видео-кредиты, одноразовые пробные периоды и открытые модели."
+    fr: "Crédits vidéo gratuits quotidiens ou mensuels, essais uniques et modèles ouverts."
+    ko: "매일 또는 매월 무료 비디오 크레딧, 일회성 체험, 오픈 모델."
 - id: audio
   title:
     en: Audio
     id: Audio
     zh-CN: 音频
+    hi: "ऑडियो"
+    pt-BR: "Áudio"
+    ja: "音声"
+    de: "Audio"
+    ru: "Аудио"
+    fr: "Audio"
+    ko: "오디오"
   h1: Free AI voice, speech and music tools
   noun: free AI audio tools
   blurb:
     en: Text-to-speech, speech-to-text, voice and music.
     id: Text-to-speech, speech-to-text, suara, dan musik.
     zh-CN: 文本转语音、语音转文本、声音与音乐。
+    hi: "टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत."
+    pt-BR: "Texto para fala, fala para texto, voz e música."
+    ja: "テキスト読み上げ、音声認識、ボイス、音楽。"
+    de: "Text-to-Speech, Speech-to-Text, Stimme und Musik."
+    ru: "Озвучка текста, распознавание речи, голос и музыка."
+    fr: "Synthèse vocale, transcription, voix et musique."
+    ko: "텍스트 음성 변환, 음성 인식, 음성, 음악."
 - id: embeddings-rag
   title:
     en: Embeddings and RAG
     id: Embeddings dan RAG
     zh-CN: 向量与 RAG
+    hi: "एम्बेडिंग और RAG"
+    pt-BR: "Embeddings e RAG"
+    ja: "埋め込みと RAG"
+    de: "Embeddings und RAG"
+    ru: "Эмбеддинги и RAG"
+    fr: "Embeddings et RAG"
+    ko: "임베딩과 RAG"
   h1: Free embedding APIs and vector databases
   noun: free embedding and RAG services
   blurb:
     en: Embedding and rerank APIs and free vector databases.
     id: API embedding dan rerank serta vector database gratis.
     zh-CN: 向量嵌入、重排 API 与免费向量数据库。
+    hi: "एम्बेडिंग और रीरैंक APIs तथा मुफ़्त वेक्टर डेटाबेस."
+    pt-BR: "APIs de embedding e rerank e bancos vetoriais grátis."
+    ja: "埋め込み・リランク API と無料のベクトルデータベース。"
+    de: "Embedding- und Rerank-APIs sowie kostenlose Vektordatenbanken."
+    ru: "API эмбеддингов и реранжирования, а также бесплатные векторные базы."
+    fr: "API d'embedding et de rerank, et bases vectorielles gratuites."
+    ko: "임베딩·리랭크 API와 무료 벡터 데이터베이스."
 - id: gpu-notebooks
   title:
     en: GPUs and notebooks
     id: GPU dan notebook
     zh-CN: GPU 与笔记本
+    hi: "GPU और नोटबुक"
+    pt-BR: "GPUs e notebooks"
+    ja: "GPU とノートブック"
+    de: "GPUs und Notebooks"
+    ru: "GPU и ноутбуки"
+    fr: "GPU et notebooks"
+    ko: "GPU와 노트북"
   h1: Free GPUs and notebooks for AI
   noun: free GPU options
   blurb:
     en: Free GPU time to run your own code.
     id: Waktu GPU gratis untuk menjalankan kode sendiri.
     zh-CN: 运行自己代码的免费 GPU 时长。
+    hi: "अपना कोड चलाने के लिए मुफ़्त GPU समय."
+    pt-BR: "Tempo de GPU grátis para rodar seu próprio código."
+    ja: "自分のコードを動かす無料 GPU 時間。"
+    de: "Kostenlose GPU-Zeit, um eigenen Code auszuführen."
+    ru: "Бесплатное время на GPU для запуска своего кода."
+    fr: "Du temps GPU gratuit pour exécuter votre propre code."
+    ko: "내 코드를 실행할 무료 GPU 시간."
 - id: credits
   title:
     en: Credit programs
     id: Program kredit
     zh-CN: 赠金计划
+    hi: "क्रेडिट कार्यक्रम"
+    pt-BR: "Programas de crédito"
+    ja: "クレジットプログラム"
+    de: "Credit-Programme"
+    ru: "Программы кредитов"
+    fr: "Programmes de crédits"
+    ko: "크레딧 프로그램"
   h1: Free AI credits for students and startups
   noun: credit programs
   blurb:
     en: Credits for students and startups. Eligibility rules apply.
     id: Kredit untuk pelajar dan startup. Ada syarat kelayakan.
     zh-CN: 面向学生和初创公司的赠金，需满足资格。
+    hi: "छात्रों और स्टार्टअप के लिए क्रेडिट. पात्रता नियम लागू."
+    pt-BR: "Créditos para estudantes e startups. Valem regras de elegibilidade."
+    ja: "学生とスタートアップ向けのクレジット。対象条件あり。"
+    de: "Guthaben für Studierende und Startups. Es gelten Teilnahmebedingungen."
+    ru: "Кредиты для студентов и стартапов. Действуют условия участия."
+    fr: "Crédits pour étudiants et startups. Conditions d'éligibilité."
+    ko: "학생과 스타트업을 위한 크레딧. 자격 조건이 있습니다."
 - id: local
   title:
     en: Run models locally
     id: Jalankan model lokal
     zh-CN: 本地运行模型
+    hi: "मॉडल लोकल चलाएँ"
+    pt-BR: "Rodar modelos localmente"
+    ja: "モデルをローカルで実行"
+    de: "Modelle lokal ausführen"
+    ru: "Запуск моделей локально"
+    fr: "Exécuter des modèles en local"
+    ko: "로컬에서 모델 실행"
   h1: Free tools to run AI models locally
   noun: local AI tools
   blurb:
     en: Free tools to run open models on your own machine.
     id: Tool gratis untuk menjalankan model terbuka di mesin sendiri.
     zh-CN: 在本机运行开源模型的免费工具。
+    hi: "अपनी मशीन पर ओपन मॉडल चलाने के मुफ़्त टूल."
+    pt-BR: "Ferramentas grátis para rodar modelos abertos na sua própria máquina."
+    ja: "自分のマシンでオープンモデルを動かす無料ツール。"
+    de: "Kostenlose Tools, um offene Modelle auf dem eigenen Rechner auszuführen."
+    ru: "Бесплатные инструменты для запуска открытых моделей на своём компьютере."
+    fr: "Outils gratuits pour exécuter des modèles ouverts sur votre machine."
+    ko: "내 컴퓨터에서 오픈 모델을 실행하는 무료 도구."
 - id: agents
   title:
     en: Agents and automation
     id: Agent dan otomasi
     zh-CN: 智能体与自动化
+    hi: "एजेंट और ऑटोमेशन"
+    pt-BR: "Agentes e automação"
+    ja: "エージェントと自動化"
+    de: "Agenten und Automatisierung"
+    ru: "Агенты и автоматизация"
+    fr: "Agents et automatisation"
+    ko: "에이전트와 자동화"
   h1: Free AI agent and automation builders
   noun: agent and automation builders
   blurb:
     en: Open-source builders for agents and AI workflows.
     id: Builder open-source untuk agent dan alur kerja AI.
     zh-CN: 用于构建智能体和 AI 工作流的开源工具。
+    hi: "एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल."
+    pt-BR: "Ferramentas open-source para construir agentes e fluxos de IA."
+    ja: "エージェントと AI ワークフローを作るオープンソースツール。"
+    de: "Open-Source-Baukästen für Agenten und KI-Workflows."
+    ru: "Открытые инструменты для сборки агентов и ИИ-процессов."
+    fr: "Outils open source pour créer des agents et des workflows IA."
+    ko: "에이전트와 AI 워크플로를 만드는 오픈소스 빌더."
 - id: hosting
   title:
     en: Host AI apps
     id: Hosting aplikasi AI
     zh-CN: 托管 AI 应用
+    hi: "AI ऐप होस्ट करें"
+    pt-BR: "Hospedar apps de IA"
+    ja: "AI アプリをホスト"
+    de: "KI-Apps hosten"
+    ru: "Хостинг ИИ-приложений"
+    fr: "Héberger des apps IA"
+    ko: "AI 앱 호스팅"
   h1: Free hosting for AI apps
   noun: free hosting options
   blurb:
     en: Free places to deploy AI demos and small apps.
     id: Tempat gratis untuk deploy demo AI dan aplikasi kecil.
     zh-CN: 免费部署 AI 演示和小型应用的平台。
+    hi: "AI डेमो और छोटे ऐप तैनात करने की मुफ़्त जगहें."
+    pt-BR: "Lugares grátis para publicar demos de IA e apps pequenos."
+    ja: "AI デモや小さなアプリを無料で公開できる場所。"
+    de: "Kostenlose Orte für KI-Demos und kleine Apps."
+    ru: "Бесплатные площадки для деплоя ИИ-демо и небольших приложений."
+    fr: "Des hébergements gratuits pour déployer des démos IA et de petites apps."
+    ko: "AI 데모와 작은 앱을 무료로 배포할 곳."
 - id: gateways
   title:
     en: Gateways and routers
     id: Gateway dan router
     zh-CN: 网关与路由
+    hi: "गेटवे और राउटर"
+    pt-BR: "Gateways e roteadores"
+    ja: "ゲートウェイとルーター"
+    de: "Gateways und Router"
+    ru: "Шлюзы и роутеры"
+    fr: "Passerelles et routeurs"
+    ko: "게이트웨이와 라우터"
   h1: Open-source LLM gateways and routers
   noun: open-source gateways
   blurb:
     en: Open-source tools that combine free tiers behind one endpoint. Listed alphabetically.
     id: Tool open-source yang menggabungkan free tier di balik satu endpoint. Urut abjad.
     zh-CN: 将多个免费额度合并到一个端点的开源工具，按字母排序。
+    hi: "कई मुफ़्त टियर को एक एंडपॉइंट के पीछे जोड़ने वाले ओपन-सोर्स टूल. वर्णानुक्रम में."
+    pt-BR: "Ferramentas open-source que combinam níveis grátis atrás de um endpoint. Em ordem alfabética."
+    ja: "無料枠を 1 つのエンドポイントにまとめるオープンソースツール。アルファベット順。"
+    de: "Open-Source-Tools, die kostenlose Kontingente hinter einem Endpunkt bündeln. Alphabetisch sortiert."
+    ru: "Открытые инструменты, объединяющие бесплатные лимиты за одной точкой входа. В алфавитном порядке."
+    fr: "Outils open source qui réunissent des offres gratuites derrière un seul endpoint. Par ordre alphabétique."
+    ko: "무료 한도를 하나의 엔드포인트 뒤에 모으는 오픈소스 도구. 알파벳순."

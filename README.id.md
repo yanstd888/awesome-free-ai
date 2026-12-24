@@ -15,9 +15,9 @@ Semua layanan AI gratis dalam satu daftar: API LLM gratis, aplikasi chat AI, age
 [![Last bot check](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyanstd888%2Fawesome-free-ai%2Fmain%2Fdist%2Fbadges%2Fchecked.json&style=flat-square)](https://github.com/yanstd888/awesome-free-ai/actions/workflows/health-check.yml)
 [![Telegram](https://img.shields.io/badge/telegram-%40aiclub__id-4B37D1?style=flat-square&logo=telegram&logoColor=white)](https://t.me/aiclub_id)
 
-**[Website](https://awesome-free-ai.yanstd.dev/)** | [Data JSON](dist/free-ai.json) | [llms.txt](dist/llms.txt) | [Impor 9RouterX](dist/9routerx/) | [Update mingguan di Telegram](https://t.me/aiclub_id)
+**[Situs web](https://awesome-free-ai.yanstd.dev/)** | [Data JSON](dist/free-ai.json) | [llms.txt](dist/llms.txt) | [Impor 9RouterX](dist/9routerx/) | [Update mingguan di Telegram](https://t.me/aiclub_id)
 
-<sub>Baca dalam: <a href="README.md">English</a>, <b>Bahasa Indonesia</b>, <a href="README.zh-CN.md">中文</a></sub>
+<sub>Baca dalam: <a href="README.md">English</a>, <b>Bahasa Indonesia</b>, <a href="README.zh-CN.md">中文</a>, <a href="README.hi.md">हिन्दी</a>, <a href="README.pt-BR.md">Português (Brasil)</a>, <a href="README.ja.md">日本語</a>, <a href="README.de.md">Deutsch</a>, <a href="README.ru.md">Русский</a>, <a href="README.fr.md">Français</a>, <a href="README.ko.md">한국어</a></sub>
 
 ## Struknya
 
@@ -215,7 +215,7 @@ Asisten AI gratis di browser atau ponsel. 18 layanan. 17 diverifikasi manusia. [
 | [Poe](https://awesome-free-ai.yanstd.dev/s/poe/) | Daily free points to chat with many models and bots on Poe. | Non-paying users receive points daily, which reset at the end of each 24-hour period. | belum diketahui | 2026-12-16 |
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | Asisten Qwen gratis dengan chat, pencarian, pembuatan gambar dan video. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | tanpa daftar | 2026-12-16 |
-| [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB. | Your limit refreshes every 5 hours until you reach your weekly limit. | belum diketahui | down |
+| [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB. | Your limit refreshes every 5 hours until you reach your weekly limit. | belum diketahui | tidak tersedia |
 
 <a id="coding"></a>
 
@@ -289,7 +289,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 20 layanan. 1
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | tanpa kartu | belum |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour | tanpa daftar | belum |
-| [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | down |
+| [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | tidak tersedia |
 
 <a id="video"></a>
 
@@ -536,7 +536,7 @@ Layanan AI gratis terbaru setiap Senin di [Telegram @aiclub_id](https://t.me/aic
 
 <a href="https://star-history.com/#yanstd888/awesome-free-ai&Date"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yanstd888/awesome-free-ai&type=Date&theme=dark"><img alt="Star history of yanstd888/awesome-free-ai" src="https://api.star-history.com/svg?repos=yanstd888/awesome-free-ai&type=Date" width="600"></picture></a>
 
-## Disclaimer
+## Penafian
 
 Jangan menyalahgunakan free tier, nanti provider menghapusnya. Batas sering berubah; halaman resmi provider selalu jadi acuan akhir.
 

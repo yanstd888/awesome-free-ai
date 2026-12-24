@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Checks the links in the README files (or the files given) without extra packages.
-//   npm run links                         README.md, README.id.md, README.zh-CN.md
+//   npm run links                         every README in README_FILE
 //   npm run links -- CONTRIBUTING.md      other files
 //   npm run links -- --include-own        also this repo's own site and GitHub URLs
 //                                          (only useful after task 01, once they exist)
@@ -12,12 +12,12 @@
 // Exits 1 only for broken links and missing files.
 import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
-import { ROOT, SITE_URL, REPO_URL, RAW_URL } from './lib/data.mjs';
+import { ROOT, SITE_URL, REPO_URL, RAW_URL, README_FILE } from './lib/data.mjs';
 
 const argv = process.argv.slice(2);
 const includeOwn = argv.includes('--include-own');
 const files = argv.filter((a) => !a.startsWith('--'));
-const targets = (files.length ? files : ['README.md', 'README.id.md', 'README.zh-CN.md']).map((f) => resolve(ROOT, f));
+const targets = (files.length ? files : Object.values(README_FILE)).map((f) => resolve(ROOT, f));
 const own = [SITE_URL, REPO_URL, RAW_URL, REPO_URL.replace('https://github.com/', 'https://img.shields.io/github/')];
 
 const external = new Map(); // url -> first file it was seen in

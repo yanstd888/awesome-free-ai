@@ -17,7 +17,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 
 **[Website](https://awesome-free-ai.yanstd.dev/)** | [JSON data](dist/free-ai.json) | [llms.txt](dist/llms.txt) | [9RouterX import](dist/9routerx/) | [Weekly updates on Telegram](https://t.me/aiclub_id)
 
-<sub>Read in: <b>English</b>, <a href="README.id.md">Bahasa Indonesia</a>, <a href="README.zh-CN.md">中文</a></sub>
+<sub>Read in: <b>English</b>, <a href="README.id.md">Bahasa Indonesia</a>, <a href="README.zh-CN.md">中文</a>, <a href="README.hi.md">हिन्दी</a>, <a href="README.pt-BR.md">Português (Brasil)</a>, <a href="README.ja.md">日本語</a>, <a href="README.de.md">Deutsch</a>, <a href="README.ru.md">Русский</a>, <a href="README.fr.md">Français</a>, <a href="README.ko.md">한국어</a></sub>
 
 ## The receipt
 

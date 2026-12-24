@@ -16,7 +16,20 @@ export const REPO_URL = process.env.REPO_URL || `https://github.com/${REPO_SLUG}
 export const SITE_URL = (process.env.SITE_URL || (CONFIG.custom_domain ? `https://${CONFIG.custom_domain}` : `https://${OWNER.toLowerCase()}.github.io/${REPO}`)).replace(/\/+$/, '');
 export const RAW_URL = process.env.RAW_URL || `https://raw.githubusercontent.com/${REPO_SLUG}/${CONFIG.branch || 'main'}`;
 export const ORG_INFO = CONFIG.organization;
-export const LANGS = ['en', 'id', 'zh-CN'];
+// Language switcher order; add the matching README file in README_FILE.
+export const LANGS = ['en', 'id', 'zh-CN', 'hi', 'pt-BR', 'ja', 'de', 'ru', 'fr', 'ko'];
+export const README_FILE = {
+  en: 'README.md',
+  id: 'README.id.md',
+  'zh-CN': 'README.zh-CN.md',
+  hi: 'README.hi.md',
+  'pt-BR': 'README.pt-BR.md',
+  ja: 'README.ja.md',
+  de: 'README.de.md',
+  ru: 'README.ru.md',
+  fr: 'README.fr.md',
+  ko: 'README.ko.md',
+};
 
 // An entry whose human verification is older than this is shown as "not verified".
 export const STALE_DAYS = 60;

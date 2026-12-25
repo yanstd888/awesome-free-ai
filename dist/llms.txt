@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 299 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-25.
+> Curated, machine-readable list of free AI services: 300 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-25.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -25,7 +25,6 @@
 - [Baidu Qianfan](https://awesome-free-ai.yanstd.dev/s/baidu-qianfan/): Baidu's model platform with a new-user quota of 1M free tokens valid for three months. Limits: New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed. Verified 2026-12-19.
 - [Baseten](https://awesome-free-ai.yanstd.dev/s/baseten/): New workspaces receive testing and deployment credits; no perpetual free plan. Verified 2026-12-16.
 - [BazaarLink](https://awesome-free-ai.yanstd.dev/s/bazaarlink/): Free API key for six free models with shared per-account daily limits. Limits: 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent. Base URL: https://api.bazaarlink.ai/v1. Verified 2026-12-20.
-- [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/): Free API credit for uncensored model inference with zero prompt retention. Limits: $0.20 one-time API credit. Verified 2026-12-19.
 - [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/): Free-tier chat models with per-IP limits and no wallet or payment required. Limits: 10 requests/minute and 100/hour per IP on free chat models. Base URL: https://blockrun.ai/api/v1. Verified 2026-12-18.
 - [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/): Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. Limits: $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B. Base URL: https://api.bytez.com/models/v2/openai/v1. Verified 2026-12-19.
 - [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/): Inference API with a $5 free trial credit and token-based rate limits. Limits: Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM. Base URL: https://api.cerebras.ai/v1. Verified 2026-12-20.
@@ -53,7 +52,6 @@
 - [Kilo Gateway](https://awesome-free-ai.yanstd.dev/s/kilo-gateway/): Free model pool through Kilo Gateway, with an Auto Free router across free models. Base URL: https://ai-gateway.kilo.ai/api/v1. Verified 2026-12-16.
 - [KiosAPI](https://awesome-free-ai.yanstd.dev/s/kiosapi/): OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. Limits: 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request. Base URL: https://api.kiosapi.id/v1. Verified 2026-12-16.
 - [KRAFTON Raon](https://awesome-free-ai.yanstd.dev/s/krafton-raon/): KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included. Limits: Not published; free for a limited time; per-user token/request limits may apply. Verified 2026-12-18.
-- [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/): Free plan with three API keys, hosted chat and baseline rate limits, no card required. Limits: Not published; 3 API keys and baseline rate limits on the free plan. Verified 2026-12-18.
 - [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/): Turkish LLM gateway with a free model catalog; exact rate limits are not published. Limits: Not published; free models listed in the catalog. Base URL: https://llmtr.com/v1. Verified 2026-12-18.
 - [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/): Free Tier 1 access to smaller hosted models without a credit card. Limits: Tier 1 free; models under 100B; free daily quota, amount not published. Base URL: https://api.meganova.ai/v1. Verified 2026-12-19.
 - [MegaSeek](https://awesome-free-ai.yanstd.dev/s/megaseek/): OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. Limits: 100M tokens/day; 10 RPM; 3 concurrent; 200K context. Base URL: https://api.megaseek.dev/v1. Verified 2026-12-22.
@@ -93,7 +91,7 @@
 - [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/): Daily free token allowance for an LLM API, with per-key and per-network rate limits. Limits: 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096. Verified 2026-12-19.
 - [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/): Free one-year token quota for language models on Tencent TokenHub, shared across models. Limits: 1M tokens per language model, valid 1 year; shared across models; one claim per model. Verified 2026-12-19.
 - [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/): One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. Base URL: https://api.together.xyz/v1. Verified 2026-12-16.
-- [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/): Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. Limits: Free allowance resets every rolling 7 days; amount not published. Verified 2026-12-19.
+- [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/): Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. Limits: Free allowance resets every rolling 7 days; amount not published. Verified 2026-12-25.
 - [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/): Free tier for one abliterated model with no daily cap and email verification. Limits: Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output. Verified 2026-12-19.
 - [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/): Document AI API with free File Search; model inference is billed. Limits: File Search storage, processing and search free; model inference billed. Base URL: https://api.upstage.ai/v1. Verified 2026-12-16.
 - [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/): Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. Limits: 200,000 tokens/day, 30 requests/minute. Base URL: https://vaaya.ai/api/llm/v1. Verified 2026-12-16.
@@ -103,6 +101,8 @@
 - [Wallaby](https://awesome-free-ai.yanstd.dev/s/wallaby/): OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card. Limits: $0.50 trial credit; no card; never expires (~50 calls). Base URL: https://api.wallabytoken.com/v1/. Verified 2026-12-22.
 - [Z.AI / Zhipu Open Platform](https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/): GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. Limits: GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache. Base URL: https://open.bigmodel.cn/api/paas/v4. Verified 2026-12-16.
 - [Zro MoonMath](https://awesome-free-ai.yanstd.dev/s/zro-moonmath/): DeepSeek V4.1 Flash free every day with a resetting allowance; requests may be retained. Limits: Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily. Verified 2026-12-18.
+- [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/): Free trial credit for uncensored model inference with zero prompt retention. Limits: $0.20 trial credit, valid 30 days. Not verified yet.
+- [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/): Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. Limits: Not published; free plan with baseline rate limits. Not verified yet.
 - [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/): Inference platform offering trial services free for a limited period. Limits: Trial Services may be free for a limited period; amount not published. Not verified yet.
 
 ## Free AI chat apps
@@ -233,6 +233,7 @@
 - [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/): Open-source speech recognition model to run locally. Verified 2026-12-16.
 - [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/): Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). Limits: 200 AI credits/day. Not verified yet.
 - [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/): Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. Not verified yet.
+- [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/): Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. Not verified yet.
 
 ## Free embedding APIs and vector databases
 

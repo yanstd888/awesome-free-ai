@@ -380,28 +380,6 @@
       "last_verified": "2026-12-20"
     },
     {
-      "id": "bf16",
-      "name": "BF16",
-      "url": "https://bf16.ai/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/bf16/",
-      "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "credits",
-      "limits": "$0.20 one-time API credit",
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
-      "status": "active",
-      "last_verified": "2026-12-19"
-    },
-    {
       "id": "blockrun",
       "name": "BlockRun",
       "url": "https://blockrun.ai/",
@@ -993,28 +971,6 @@
         "phone": null
       },
       "tos": "caution",
-      "data_use": null,
-      "status": "active",
-      "last_verified": "2026-12-18"
-    },
-    {
-      "id": "llm-kiwi",
-      "name": "LLM.kiwi",
-      "url": "https://llm.kiwi/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/",
-      "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "permanent",
-      "limits": "Not published; 3 API keys and baseline rate limits on the free plan",
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "ok",
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-18"
@@ -1893,7 +1849,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-19"
+      "last_verified": "2026-12-25"
     },
     {
       "id": "uncensoredlabs",
@@ -2088,6 +2044,50 @@
       "data_use": "Requests using the daily allowance may be retained.",
       "status": "active",
       "last_verified": "2026-12-18"
+    },
+    {
+      "id": "bf16",
+      "name": "BF16",
+      "url": "https://bf16.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bf16/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "$0.20 trial credit, valid 30 days",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
+      "status": "changed",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "id": "llm-kiwi",
+      "name": "LLM.kiwi",
+      "url": "https://llm.kiwi/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/",
+      "signup_url": null,
+      "base_url": null,
+      "openai_compatible": false,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Not published; free plan with baseline rate limits",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": null,
+      "status": "changed",
+      "last_verified": "2026-12-25"
     },
     {
       "id": "friendli-ai",

@@ -6,15 +6,15 @@
   "updated": "2026-12-25",
   "bot_checked_at": "2026-12-25T07:40:45.523Z",
   "counts": {
-    "total": 299,
-    "verified": 282,
+    "total": 300,
+    "verified": 280,
     "by_category": {
       "llm-api": 96,
       "chat": 20,
       "coding": 36,
       "image": 22,
       "video": 14,
-      "audio": 22,
+      "audio": 23,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
       "credits": 16,
@@ -985,46 +985,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-25T07:39:35.987Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/bazaarlink/"
-    },
-    {
-      "id": "bf16",
-      "name": "BF16",
-      "category": "llm-api",
-      "url": "https://bf16.ai/",
-      "summary": "Free API credit for uncensored model inference with zero prompt retention.",
-      "free_type": "credits",
-      "limits": "$0.20 one-time API credit",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
-      "affiliation": "none",
-      "notes": "Uncensored model inference; homepage says prompts are not retained or used for training.",
-      "watch": {
-        "url": "https://bf16.ai/",
-        "contains": [
-          "$0.20 in free API credit"
-        ]
-      },
-      "status": "active",
-      "last_verified": "2026-12-19",
-      "added": "2026-12-19",
-      "evidence": [
-        {
-          "url": "https://bf16.ai/",
-          "quote": "Claim $0.20 in free API credit, grab a key in 20 seconds",
-          "checked": "2026-12-19"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-25T07:39:36.028Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/bf16/"
     },
     {
       "id": "blockrun",
@@ -2473,49 +2433,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-25T07:39:38.879Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/krafton-raon/"
-    },
-    {
-      "id": "llm-kiwi",
-      "name": "LLM.kiwi",
-      "category": "llm-api",
-      "url": "https://llm.kiwi/",
-      "summary": "Free plan with three API keys, hosted chat and baseline rate limits, no card required.",
-      "summary_i18n": {
-        "id": "Paket gratis: tiga API key, chat hosted, dan rate limit dasar tanpa kartu."
-      },
-      "free_type": "permanent",
-      "limits": "Not published; 3 API keys and baseline rate limits on the free plan",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "affiliation": "none",
-      "tos": "ok",
-      "notes": "Exact request and token limits are not published. Pro plan is EUR 29.99/month.",
-      "watch": {
-        "url": "https://llm.kiwi/pricing",
-        "contains": [
-          "3 active API keys"
-        ]
-      },
-      "status": "active",
-      "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
-      "added": "2026-12-18",
-      "evidence": [
-        {
-          "url": "https://llm.kiwi/pricing",
-          "quote": "3 active API keys.",
-          "checked": "2026-12-18"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-25T07:39:39.157Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/"
     },
     {
       "id": "llmtr",
@@ -4470,22 +4387,22 @@
       "watch": {
         "url": "https://tokenharbor.ai/pricing",
         "contains": [
-          "Free allowance on a rolling 7-day period"
+          "Free allowance Resets on a rolling 7-day period"
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-25",
       "added": "2026-12-19",
       "evidence": [
         {
           "url": "https://tokenharbor.ai/pricing",
-          "quote": "Free allowance on a rolling 7-day period",
-          "checked": "2026-12-19"
+          "quote": "Free allowance Resets on a rolling 7-day period",
+          "checked": "2026-12-25"
         },
         {
           "url": "https://tokenharbor.ai/pricing",
           "quote": "No card required.",
-          "checked": "2026-12-19"
+          "checked": "2026-12-25"
         }
       ],
       "display_status": "active",
@@ -4912,6 +4829,90 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-25T07:39:48.202Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/zro-moonmath/"
+    },
+    {
+      "id": "bf16",
+      "name": "BF16",
+      "category": "llm-api",
+      "url": "https://bf16.ai/",
+      "summary": "Free trial credit for uncensored model inference with zero prompt retention.",
+      "free_type": "trial",
+      "limits": "$0.20 trial credit, valid 30 days",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
+      "affiliation": "none",
+      "notes": "Uncensored model inference; homepage says prompts are not retained or used for training. Trial credit requires email verification and is valid for 30 days.",
+      "watch": {
+        "url": "https://bf16.ai/",
+        "contains": [
+          "$0.20 in trial credit"
+        ]
+      },
+      "status": "changed",
+      "status_since": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "added": "2026-12-19",
+      "evidence": [
+        {
+          "url": "https://bf16.ai/",
+          "quote": "Eligible new accounts get $0.20 in trial credit once the email address is verified. It is valid for 30 days.",
+          "checked": "2026-12-25"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-25T07:39:36.028Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/bf16/"
+    },
+    {
+      "id": "llm-kiwi",
+      "name": "LLM.kiwi",
+      "category": "llm-api",
+      "url": "https://llm.kiwi/",
+      "summary": "Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required.",
+      "summary_i18n": {
+        "id": "Chat hosted dan API kompatibel OpenAI gratis dengan rate limit dasar, tanpa kartu."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; free plan with baseline rate limits",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Exact request and token limits are not published; higher limits and more API keys are available on request.",
+      "watch": {
+        "url": "https://llm.kiwi/pricing",
+        "contains": [
+          "Free to use. Contact us for higher limits."
+        ]
+      },
+      "status": "changed",
+      "status_since": "2026-12-25",
+      "last_verified": "2026-12-25",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://llm.kiwi/pricing",
+          "quote": "Free to use. Contact us for higher limits.",
+          "checked": "2026-12-25"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-25T07:39:39.157Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/"
     },
     {
       "id": "friendli-ai",
@@ -9696,6 +9697,53 @@
       "display_status": "unverified",
       "bot_checked_at": "2026-12-25T07:39:25.135Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/firevoice/"
+    },
+    {
+      "id": "narrata",
+      "name": "Narrata",
+      "category": "audio",
+      "url": "https://kernel-hunter.github.io/narrata/",
+      "signup_url": "https://kernel-hunter.github.io/narrata/",
+      "summary": "Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser.",
+      "free_type": "open-source",
+      "limits": null,
+      "open_source": {
+        "license": "MIT",
+        "repo": "https://github.com/Kernel-Hunter/narrata"
+      },
+      "access": [
+        "web",
+        "self-host"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "tags": [
+        "text-to-speech",
+        "read-aloud",
+        "open-source",
+        "browser"
+      ],
+      "affiliation": "none",
+      "notes": "Disclosure: submitted by the maker of Narrata. English voices only. The voice model is downloaded once, after which it works offline.",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-25",
+      "evidence": [
+        {
+          "url": "https://github.com/Kernel-Hunter/narrata",
+          "quote": "nothing you read is uploaded, there is no account, and after a one-time download it works offline. It is a free, open-source (MIT) alternative to Speechify",
+          "checked": "2026-12-25"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/narrata/"
     },
     {
       "id": "chroma",

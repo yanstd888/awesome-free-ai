@@ -29,7 +29,7 @@ AWESOME FREE AI                           2026-12-25
  36  코딩 에이전트와 IDE                       $0.00
  22  이미지 생성                               $0.00
  14  비디오 생성                               $0.00
- 22  오디오                                    $0.00
+ 23  오디오                                    $0.00
  15  임베딩과 RAG                              $0.00
   6  GPU와 노트북                              $0.00
  16  크레딧 프로그램                           $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-25
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-299  개 서비스, 모두 출처 있음
-282  사람이 확인함
+300  개 서비스, 모두 출처 있음
+280  사람이 확인함
 합계                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-25
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 299개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 300개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -89,7 +89,7 @@ npm install -g 9routerx && 9routerx
 
 ## LLM API
 
-무료 한도, 무료 모델 또는 가입 크레딧이 있는 API 키. 대부분 OpenAI 호환. 96개 서비스. 30개는 9RouterX에 내장. 95개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+무료 한도, 무료 모델 또는 가입 크레딧이 있는 API 키. 대부분 OpenAI 호환. 96개 서비스. 30개는 9RouterX에 내장. 93개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | API | 9RouterX | 확인 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -110,7 +110,6 @@ npm install -g 9routerx && 9routerx
 | [Baidu Qianfan](https://awesome-free-ai.yanstd.dev/s/baidu-qianfan/) | Baidu's model platform with a new-user quota of 1M free tokens valid for three months. | New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed | 미기재 |  |  | 2026-12-19 |
 | [Baseten](https://awesome-free-ai.yanstd.dev/s/baseten/) | New workspaces receive testing and deployment credits; no perpetual free plan. | 미공개 | 미기재 |  | 내장 | 2026-12-16 |
 | [BazaarLink](https://awesome-free-ai.yanstd.dev/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent | 카드 불필요 | OpenAI 형식 | 내장 | 2026-12-20 |
-| [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free API credit for uncensored model inference with zero prompt retention. | $0.20 one-time API credit | 미기재 |  |  | 2026-12-19 |
 | [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Free-tier chat models with per-IP limits and no wallet or payment required. | 10 requests/minute and 100/hour per IP on free chat models | 가입 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-18 |
 | [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/) | Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. | $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B | 미기재 | OpenAI 형식 | 가져오기 파일 | 2026-12-19 |
 | [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | Inference API with a $5 free trial credit and token-based rate limits. | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | Verified payment method | OpenAI 형식 | 내장 | 2026-12-20 |
@@ -138,7 +137,6 @@ npm install -g 9routerx && 9routerx
 | [Kilo Gateway](https://awesome-free-ai.yanstd.dev/s/kilo-gateway/) | Free model pool through Kilo Gateway, with an Auto Free router across free models. | 미공개 | 카드 불필요 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [KiosAPI](https://awesome-free-ai.yanstd.dev/s/kiosapi/) | OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. | 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [KRAFTON Raon](https://awesome-free-ai.yanstd.dev/s/krafton-raon/) | KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included. | Not published; free for a limited time; per-user token/request limits may apply | 미기재 |  |  | 2026-12-18 |
-| [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free plan with three API keys, hosted chat and baseline rate limits, no card required. | Not published; 3 API keys and baseline rate limits on the free plan | 카드 불필요 |  |  | 2026-12-18 |
 | [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Turkish LLM gateway with a free model catalog; exact rate limits are not published. | Not published; free models listed in the catalog | 미기재 | OpenAI 형식 | 가져오기 파일 | 2026-12-18 |
 | [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/) | Free Tier 1 access to smaller hosted models without a credit card. | Tier 1 free; models under 100B; free daily quota, amount not published | 카드 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-19 |
 | [MegaSeek](https://awesome-free-ai.yanstd.dev/s/megaseek/) | OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. | 100M tokens/day; 10 RPM; 3 concurrent; 200K context | 카드 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-22 |
@@ -178,7 +176,7 @@ npm install -g 9routerx && 9routerx
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | 미기재 |  |  | 2026-12-19 |
 | [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Free one-year token quota for language models on Tencent TokenHub, shared across models. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | 미기재 |  |  | 2026-12-19 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. | 미공개 | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
-| [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | 카드 불필요 |  |  | 2026-12-19 |
+| [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | 카드 불필요 |  |  | 2026-12-25 |
 | [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | 미기재 |  |  | 2026-12-19 |
 | [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. | 200,000 tokens/day, 30 requests/minute | 카드 불필요, GitHub account at least 90 days old | OpenAI 형식 | 가져오기 파일 | 2026-12-16 |
@@ -188,6 +186,8 @@ npm install -g 9routerx && 9routerx
 | [Wallaby](https://awesome-free-ai.yanstd.dev/s/wallaby/) | OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card. | $0.50 trial credit; no card; never expires (~50 calls) | 카드 불필요 | OpenAI 형식 | 가져오기 파일 | 2026-12-22 |
 | [Z.AI / Zhipu Open Platform](https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/) | GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | 미기재 | OpenAI 형식 | 내장 | 2026-12-16 |
 | [Zro MoonMath](https://awesome-free-ai.yanstd.dev/s/zro-moonmath/) | DeepSeek V4.1 Flash free every day with a resetting allowance; requests may be retained. | Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily | 미기재 |  |  | 2026-12-18 |
+| [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | 카드 불필요 |  |  | 2026-12-25 |
+| [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. | Not published; free plan with baseline rate limits | 카드 불필요 |  |  | 2026-12-25 |
 | [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | 미기재 |  |  | 아직 |
 
 <a id="chat"></a>
@@ -322,7 +322,7 @@ npm install -g 9routerx && 9routerx
 
 ## 오디오
 
-텍스트 음성 변환, 음성 인식, 음성, 음악. 22개 서비스. 20개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/audio/).
+텍스트 음성 변환, 음성 인식, 음성, 음악. 23개 서비스. 20개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -348,6 +348,7 @@ npm install -g 9routerx && 9routerx
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | 미공개 |  | 2026-12-16 |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | 미기재 | 아직 |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | 미공개 |  | 아직 |
+| [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | 미공개 |  | 아직 |
 
 <a id="embeddings-rag"></a>
 

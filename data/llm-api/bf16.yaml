@@ -2,25 +2,26 @@ id: bf16
 name: "BF16"
 category: llm-api
 url: https://bf16.ai/
-summary: "Free API credit for uncensored model inference with zero prompt retention."
-free_type: credits
-limits: "$0.20 one-time API credit"
+summary: "Free trial credit for uncensored model inference with zero prompt retention."
+free_type: trial
+limits: "$0.20 trial credit, valid 30 days"
 access: [api]
 requires:
   account: true
-  credit_card: null
+  credit_card: false
   phone: null
 tos: caution
 data_use: "No prompt retention or training; only billing and operational metadata is stored."
 affiliation: none
-notes: "Uncensored model inference; homepage says prompts are not retained or used for training."
+notes: "Uncensored model inference; homepage says prompts are not retained or used for training. Trial credit requires email verification and is valid for 30 days."
 watch:
   url: https://bf16.ai/
-  contains: ["$0.20 in free API credit"]
-status: active
-last_verified: '2026-12-19'
+  contains: ["$0.20 in trial credit"]
+status: changed
+status_since: '2026-12-25'
+last_verified: '2026-12-25'
 added: '2026-12-19'
 evidence:
   - url: https://bf16.ai/
-    quote: "Claim $0.20 in free API credit, grab a key in 20 seconds"
-    checked: '2026-12-19'
+    quote: "Eligible new accounts get $0.20 in trial credit once the email address is verified. It is valid for 30 days."
+    checked: '2026-12-25'

@@ -2,11 +2,11 @@ id: llm-kiwi
 name: LLM.kiwi
 category: llm-api
 url: https://llm.kiwi/
-summary: Free plan with three API keys, hosted chat and baseline rate limits, no card required.
+summary: Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required.
 summary_i18n:
-  id: 'Paket gratis: tiga API key, chat hosted, dan rate limit dasar tanpa kartu.'
+  id: 'Chat hosted dan API kompatibel OpenAI gratis dengan rate limit dasar, tanpa kartu.'
 free_type: permanent
-limits: Not published; 3 API keys and baseline rate limits on the free plan
+limits: Not published; free plan with baseline rate limits
 access:
 - api
 requires:
@@ -15,16 +15,16 @@ requires:
   phone: null
 affiliation: none
 tos: ok
-notes: Exact request and token limits are not published. Pro plan is EUR 29.99/month.
+notes: Exact request and token limits are not published; higher limits and more API keys are available on request.
 watch:
   url: https://llm.kiwi/pricing
   contains:
-  - 3 active API keys
-status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+  - Free to use. Contact us for higher limits.
+status: changed
+status_since: '2026-12-25'
+last_verified: '2026-12-25'
 added: '2026-12-18'
 evidence:
 - url: https://llm.kiwi/pricing
-  quote: 3 active API keys.
-  checked: '2026-12-18'
+  quote: Free to use. Contact us for higher limits.
+  checked: '2026-12-25'

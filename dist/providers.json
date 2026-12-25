@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "Free LLM API providers. ninerouterx_id is set when 9RouterX has the provider built in.",
   "providers": [
     {

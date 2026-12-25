@@ -1,0 +1,35 @@
+id: narrata
+name: Narrata
+category: audio
+url: https://kernel-hunter.github.io/narrata/
+signup_url: https://kernel-hunter.github.io/narrata/
+summary: Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser.
+free_type: open-source
+limits: null
+open_source:
+  license: MIT
+  repo: https://github.com/Kernel-Hunter/narrata
+access:
+- web
+- self-host
+requires:
+  account: false
+  credit_card: false
+  phone: false
+commercial_use: null
+tos: ok
+data_use: null
+tags:
+- text-to-speech
+- read-aloud
+- open-source
+- browser
+affiliation: none
+notes: "Disclosure: submitted by the maker of Narrata. English voices only. The voice model is downloaded once, after which it works offline."
+status: unverified
+last_verified: null
+added: '2026-12-25'
+evidence:
+- url: https://github.com/Kernel-Hunter/narrata
+  quote: "nothing you read is uploaded, there is no account, and after a one-time download it works offline. It is a free, open-source (MIT) alternative to Speechify"
+  checked: '2026-12-25'

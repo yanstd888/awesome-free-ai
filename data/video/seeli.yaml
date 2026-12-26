@@ -1,0 +1,33 @@
+id: seeli
+name: Seeli.ai
+category: video
+url: https://seeli.ai/
+summary: AI video studio with free script and storyboard planning plus sign-up credits for rendering.
+free_type: trial
+limits: "100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits"
+access: [web]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+tos: ok
+data_use: "Uploads generally expire after 24 hours and results are usually available for 30 days, per the privacy policy."
+tags: [video, storyboard, credits]
+affiliation: none
+notes: "Maintainer disclosure: submitted by an affiliated contributor in issue #347. Planning turn and shot limits from the issue are not published on the pricing page, so they are not listed. Seeli states it is an independent studio, not affiliated with ByteDance or Alibaba Cloud. Paid credit packs start at $19.9 and never expire."
+watch:
+  url: https://seeli.ai/pricing
+  contains: ["100 free sign-up credits"]
+status: active
+last_verified: '2026-12-26'
+added: '2026-12-26'
+evidence:
+  - url: https://seeli.ai/pricing
+    quote: "Seeli includes 100 free sign-up credits and 0-credit shot planning."
+    checked: '2026-12-26'
+  - url: https://seeli.ai/pricing
+    quote: "New accounts (sign-up bonus) | 100 free credits | Added automatically on sign-up"
+    checked: '2026-12-26'
+  - url: https://seeli.ai/pricing
+    quote: "HappyWan 45s 480p Fast (Native Audio) | 50 cr (5s)"
+    checked: '2026-12-26'

@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-26
  96  API LLM                                   $0.00
  20  Applications de chat                      $0.00
  36  Agents de code et IDE                     $0.00
- 22  Génération d'images                       $0.00
+ 23  Génération d'images                       $0.00
  16  Génération de vidéos                      $0.00
  23  Audio                                     $0.00
  15  Embeddings et RAG                         $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-26
   7  Héberger des apps IA                      $0.00
  10  Passerelles et routeurs                   $0.00
 ----------------------------------------------------
-302  services, chacun avec une source
-286  vérifiés par une personne
+303  services, chacun avec une source
+287  vérifiés par une personne
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Chercher sur le site
 
-Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 302 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
+Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 303 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Recherche de « video » sur le site Awesome Free AI, puis ouverture de la catégorie agents de code" width="100%"></a>
 
@@ -268,7 +268,7 @@ Assistants IA gratuits à utiliser dans le navigateur ou sur le téléphone. 20 
 
 ## Génération d'images
 
-Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur votre propre GPU. 22 services. 21 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/image/).
+Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur votre propre GPU. 23 services. 22 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Service | Ce qui est gratuit | Limites | Prérequis | Vérifié |
 | --- | --- | --- | --- | --- |
@@ -282,6 +282,7 @@ Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur v
 | [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | non précisé | 2026-12-16 |
 | [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | sans carte | 2026-12-26 |
 | [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | non publié |  | 2026-12-16 |
+| [ImgAI](https://awesome-free-ai.yanstd.dev/s/imgai/) | Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance. | 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits | non précisé | 2026-12-26 |
 | [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | non précisé | 2026-12-16 |
 | [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | non précisé | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://awesome-free-ai.yanstd.dev/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | non précisé | 2026-12-16 |

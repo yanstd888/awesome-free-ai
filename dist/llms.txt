@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 302 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-26.
+> Curated, machine-readable list of free AI services: 303 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-26.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -179,6 +179,7 @@
 - [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/): Daily free credits for image generation in CapCut's Dreamina. Limits: Free daily credits. Verified 2026-12-16.
 - [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/): Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. Limits: 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC. Verified 2026-12-26.
 - [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/): Open-weight image models to run locally; check each model's license. Verified 2026-12-16.
+- [ImgAI](https://awesome-free-ai.yanstd.dev/s/imgai/): Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance. Limits: 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits. Verified 2026-12-26.
 - [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/): Image generation with a free signup tier; limits are not published. Limits: Not published. Verified 2026-12-16.
 - [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/): Image and video generation with a free plan of 150 daily generations. Limits: 150 generations per day on the Free plan. Verified 2026-12-16.
 - [Microsoft Designer / Bing Image Creator](https://awesome-free-ai.yanstd.dev/s/microsoft-designer/): Free image generation with a Microsoft account. Limits: Not published; subscription may be required for frequent use. Verified 2026-12-16.

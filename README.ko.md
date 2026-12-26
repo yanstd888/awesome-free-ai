@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-26
  96  LLM API                                   $0.00
  20  채팅 앱                                   $0.00
  36  코딩 에이전트와 IDE                       $0.00
- 22  이미지 생성                               $0.00
+ 23  이미지 생성                               $0.00
  16  비디오 생성                               $0.00
  23  오디오                                    $0.00
  15  임베딩과 RAG                              $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-26
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-302  개 서비스, 모두 출처 있음
-286  사람이 확인함
+303  개 서비스, 모두 출처 있음
+287  사람이 확인함
 합계                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-26
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 302개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 303개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -268,7 +268,7 @@ npm install -g 9routerx && 9routerx
 
 ## 이미지 생성
 
-브라우저, API 또는 내 GPU로 이미지를 무료로 만들고 편집. 22개 서비스. 21개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/image/).
+브라우저, API 또는 내 GPU로 이미지를 무료로 만들고 편집. 23개 서비스. 22개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -282,6 +282,7 @@ npm install -g 9routerx && 9routerx
 | [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | 미기재 | 2026-12-16 |
 | [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | 카드 불필요 | 2026-12-26 |
 | [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | 미공개 |  | 2026-12-16 |
+| [ImgAI](https://awesome-free-ai.yanstd.dev/s/imgai/) | Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance. | 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits | 미기재 | 2026-12-26 |
 | [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | 미기재 | 2026-12-16 |
 | [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | 미기재 | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://awesome-free-ai.yanstd.dev/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | 미기재 | 2026-12-16 |

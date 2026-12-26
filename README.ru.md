@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-26
  96  API LLM                                   $0.00
  20  Чаты                                      $0.00
  36  Агенты для кода и IDE                     $0.00
- 22  Генерация изображений                     $0.00
+ 23  Генерация изображений                     $0.00
  16  Генерация видео                           $0.00
  23  Аудио                                     $0.00
  15  Эмбеддинги и RAG                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-26
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-302  сервисов, у каждого есть источник
-286  проверено человеком
+303  сервисов, у каждого есть источник
+287  проверено человеком
 ИТОГО                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-26
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 302 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 303 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -268,7 +268,7 @@ npm install -g 9routerx && 9routerx
 
 ## Генерация изображений
 
-Создавайте и редактируйте изображения бесплатно в браузере, через API или на своей GPU. 22 сервисов. 21 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/image/).
+Создавайте и редактируйте изображения бесплатно в браузере, через API или на своей GPU. 23 сервисов. 22 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Сервис | Что бесплатно | Лимиты | Требования | Проверено |
 | --- | --- | --- | --- | --- |
@@ -282,6 +282,7 @@ npm install -g 9routerx && 9routerx
 | [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | не указано | 2026-12-16 |
 | [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | без карты | 2026-12-26 |
 | [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | не опубликовано |  | 2026-12-16 |
+| [ImgAI](https://awesome-free-ai.yanstd.dev/s/imgai/) | Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance. | 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits | не указано | 2026-12-26 |
 | [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | не указано | 2026-12-16 |
 | [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | не указано | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://awesome-free-ai.yanstd.dev/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | не указано | 2026-12-16 |

@@ -27,7 +27,7 @@ AWESOME FREE AI                           2026-12-26
  96  APIs de LLM                               $0.00
  20  Apps de chat                              $0.00
  36  Agentes de código e IDEs                  $0.00
- 22  Geração de imagens                        $0.00
+ 23  Geração de imagens                        $0.00
  16  Geração de vídeo                          $0.00
  23  Áudio                                     $0.00
  15  Embeddings e RAG                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-26
   7  Hospedar apps de IA                       $0.00
  10  Gateways e roteadores                     $0.00
 ----------------------------------------------------
-302  serviços, cada um com uma fonte
-286  verificados por uma pessoa
+303  serviços, cada um com uma fonte
+287  verificados por uma pessoa
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Pesquise no site
 
-O [site](https://awesome-free-ai.yanstd.dev/) tem todos os 302 serviços em uma página. Pesquise por nome, modelo ou tarefa, e filtre por sem cartão de crédito, sem cadastro, compatível com OpenAI ou embutido no 9RouterX. Cada serviço tem sua própria página com os limites, a pegadinha e a fonte.
+O [site](https://awesome-free-ai.yanstd.dev/) tem todos os 303 serviços em uma página. Pesquise por nome, modelo ou tarefa, e filtre por sem cartão de crédito, sem cadastro, compatível com OpenAI ou embutido no 9RouterX. Cada serviço tem sua própria página com os limites, a pegadinha e a fonte.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Pesquisando vídeo no site Awesome Free AI e abrindo a categoria de agentes de programação" width="100%"></a>
 
@@ -268,7 +268,7 @@ Editores, agentes de terminal e criadores de apps com plano grátis ou sua próp
 
 ## Geração de imagens
 
-Crie e edite imagens grátis, no navegador, por API ou na sua própria GPU. 22 serviços. 21 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/image/).
+Crie e edite imagens grátis, no navegador, por API ou na sua própria GPU. 23 serviços. 22 verificados por uma pessoa. [Compare no site](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Serviço | O que é grátis | Limites | Requisitos | Verificado |
 | --- | --- | --- | --- | --- |
@@ -282,6 +282,7 @@ Crie e edite imagens grátis, no navegador, por API ou na sua própria GPU. 22 s
 | [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | não informado | 2026-12-16 |
 | [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | sem cartão | 2026-12-26 |
 | [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | não publicado |  | 2026-12-16 |
+| [ImgAI](https://awesome-free-ai.yanstd.dev/s/imgai/) | Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance. | 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits | não informado | 2026-12-26 |
 | [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | não informado | 2026-12-16 |
 | [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | não informado | 2026-12-16 |
 | [Microsoft Designer / Bing Image Creator](https://awesome-free-ai.yanstd.dev/s/microsoft-designer/) | Free image generation with a Microsoft account. | Not published; subscription may be required for frequent use | não informado | 2026-12-16 |

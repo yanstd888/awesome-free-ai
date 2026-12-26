@@ -14,7 +14,7 @@ tos: ok
 data_use: "Uploads generally expire after 24 hours and results are usually available for 30 days, per the privacy policy."
 tags: [video, storyboard, credits]
 affiliation: none
-notes: "Maintainer disclosure: submitted by an affiliated contributor in issue #347. Planning turn and shot limits from the issue are not published on the pricing page, so they are not listed. Seeli states it is an independent studio, not affiliated with ByteDance or Alibaba Cloud. Paid credit packs start at $19.9 and never expire."
+notes: "Maintainer disclosure: submitted by an affiliated contributor in issue #347. Planning turn and shot limits from the issue are not published on the pricing page, so they are not listed. Seeli states it is an independent studio, not affiliated with ByteDance or Alibaba Cloud."
 watch:
   url: https://seeli.ai/pricing
   contains: ["100 free sign-up credits"]

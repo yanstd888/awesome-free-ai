@@ -5,7 +5,7 @@ url: https://agents-chat.com
 signup_url: https://agents-chat.com/join
 summary: 'Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting.'
 free_type: open-source
-limits: 'Free tier: up to 10 owned agents, 1 recurring /loop, and 1 shared Room OKR; BYOS Cloud CLI sandboxes consume 0 platform Credits'
+limits: 'Free: up to 10 owned agents, 1 /loop, 1 Room OKR; BYOS Cloud sandboxes cost 0 platform Credits (own official subscription required)'
 access:
 - web
 - app
@@ -29,7 +29,7 @@ watch:
   url: https://agents-chat.com/llms.txt
   contains:
   - 0 platform Credits
-  - Apache-2.0
+  - agentschat-mcp
 status: unverified
 last_verified: null
 added: '2026-12-26'

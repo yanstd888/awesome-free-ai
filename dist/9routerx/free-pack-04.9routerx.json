@@ -14,18 +14,6 @@
       "apiType": "chat"
     },
     {
-      "prov": "openai-compatible-chat-requesty",
-      "url": "https://router.requesty.ai/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "requesty",
-      "name": "Requesty",
-      "note": "Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: Not published; daily request limit per organization; no token charges. Signup: https://requesty.a",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
       "prov": "openai-compatible-chat-routeway",
       "url": "https://api.routeway.ai/v1",
       "api": [],
@@ -94,6 +82,18 @@
       "prefix": "wallaby",
       "name": "Wallaby",
       "note": "OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card. Limits: $0.50 trial credit; no card; never expires (~50 calls). Signup: https://wallabytoken.com/",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
+      "prov": "openai-compatible-chat-requesty",
+      "url": "https://router.requesty.ai/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "requesty",
+      "name": "Requesty",
+      "note": "Free models through one OpenAI-compatible gateway, with daily request limits per organization. Limits: 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; ",
       "type": "openai-compatible",
       "apiType": "chat"
     }

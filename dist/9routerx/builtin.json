@@ -55,7 +55,7 @@
       "name": "Cerebras Inference",
       "ninerouterx_id": "cerebras",
       "signup_url": "https://cloud.cerebras.ai",
-      "limits": "Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM",
+      "limits": "Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap",
       "status": "active"
     },
     {
@@ -207,7 +207,7 @@
       "name": "SiliconFlow",
       "ninerouterx_id": "siliconflow",
       "signup_url": "https://cloud.siliconflow.cn/account/ak",
-      "limits": "Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
+      "limits": "Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
       "status": "active"
     },
     {

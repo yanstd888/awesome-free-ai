@@ -7,7 +7,7 @@
   "bot_checked_at": "2026-12-26T07:17:25.903Z",
   "counts": {
     "total": 302,
-    "verified": 282,
+    "verified": 286,
     "by_category": {
       "llm-api": 96,
       "chat": 20,
@@ -113,14 +113,15 @@
       "signup_url": "https://100milionseek.top/signup?ref=eoz5q4zs",
       "summary": "OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up.",
       "free_type": "trial",
-      "limits": "100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output",
+      "limits": "100M tokens once, no refill; 5 concurrent; 198K input, 64K output",
       "access": [
         "api"
       ],
       "requires": {
         "account": true,
         "credit_card": false,
-        "phone": null
+        "phone": null,
+        "other": "Linked GitHub or Telegram account"
       },
       "api": {
         "openai_compatible": true,
@@ -131,7 +132,7 @@
       "affiliation": "none",
       "tos": "caution",
       "data_use": "Prompts and responses may be used to improve the service and build AI training datasets, shared with third parties after identifiers are removed; kept up to 90 days.",
-      "notes": "Email sign-up plus Cloudflare Turnstile; one account per person; the 100M free allowance is one-time and does not refill. Referral signup gives the referrer bonus tokens; the invitee allowance is unchanged.",
+      "notes": "Email sign-up plus Cloudflare Turnstile; one account per person; free access needs a linked GitHub or Telegram account and may be unavailable over VPN/proxy; the 100M free allowance is one-time and does not refill. Referral signup gives the referrer bonus tokens; the invitee allowance is unchanged.",
       "watch": {
         "url": "https://100milionseek.top/docs",
         "contains": [
@@ -140,48 +141,48 @@
       },
       "status": "active",
       "status_since": "2026-12-17",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-26",
       "added": "2026-12-17",
       "evidence": [
         {
           "url": "https://100milionseek.top/?ref=eoz5q4zs",
           "quote": "Get 100M free tokens to start. No card.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/docs",
           "quote": "A free account gets 100,000,000 tokens once, at sign-up; they do not refill.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/docs",
           "quote": "Up to 5 requests per account can run at the same time.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/docs",
           "quote": "https://100milionseek.top/v1",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/privacy",
           "quote": "Abuse and security investigations, improving the service, and building datasets for training AI models.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/privacy",
           "quote": "Datasets may be shared with third parties, including companies outside your country, after keys, credentials and direct identifiers are removed.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/signup?ref=eoz5q4zs",
           "quote": "You were invited: signing up through this link gives your friend bonus tokens. Your own allowance is the same.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://100milionseek.top/terms",
           "quote": "Every account gets a one-time free allowance of 100,000,000 tokens.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -382,9 +383,9 @@
       "name": "AIHubMix",
       "category": "llm-api",
       "url": "https://aihubmix.com/",
-      "summary": "41 free models; 10 trial calls, then daily quotas after a one-time $1 top-up.",
+      "summary": "42 free models; 10 trial calls, then daily quotas after a one-time $1 top-up.",
       "summary_i18n": {
-        "id": "41 model gratis; 10 panggilan uji, lalu kuota harian setelah top-up $1 sekali."
+        "id": "42 model gratis; 10 panggilan uji, lalu kuota harian setelah top-up $1 sekali."
       },
       "free_type": "trial",
       "limits": "10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day",
@@ -413,13 +414,13 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://aihubmix.com/models/free",
           "quote": "Every account starts with 10 trial calls, no credit card",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -900,13 +901,13 @@
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://docs.baseten.co/organization/billing",
           "quote": "New workspaces receive credits for testing and deployment.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://github.com/ShaikhWarsi/free-ai-tools",
@@ -923,7 +924,7 @@
       "category": "llm-api",
       "url": "https://bazaarlink.ai",
       "signup_url": "https://bazaarlink.ai/free",
-      "summary": "Free API key for six free models with shared per-account daily limits.",
+      "summary": "Free API key for five free models with shared per-account daily limits.",
       "free_type": "permanent",
       "limits": "10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent",
       "access": [
@@ -953,33 +954,33 @@
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://bazaarlink.ai/free",
           "quote": "Free LLM API  Start with free models · Shared limits apply",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://bazaarlink.ai/free",
           "quote": "No credit: 10 RPM and 60 weighted units/day.",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://bazaarlink.ai/free",
           "quote": "with an additional IP guard.",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://bazaarlink.ai/docs",
           "quote": "https://api.bazaarlink.ai/v1",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://bazaarlink.ai/privacy",
           "quote": "BazaarLink 不使用您的請求內容訓練模型。",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -1098,7 +1099,7 @@
         "zh-CN": "推理 API，提供 5 美元试用额度，并按 token 限速。"
       },
       "free_type": "trial",
-      "limits": "Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM",
+      "limits": "Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap",
       "access": [
         "api"
       ],
@@ -1123,18 +1124,18 @@
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://inference-docs.cerebras.ai/support/rate-limits",
           "quote": "These limits apply while you use the $5 in Free Trial credits. Model RPM Uncached TPM Total TPM TPH TPD inkling-2-small1 15 30K 150K 1M 1M gpt-oss-120b 5 30K 90K 1M 1M",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://inference-docs.cerebras.ai/support/rate-limits",
           "quote": "after adding a verified payment method",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
@@ -1224,13 +1225,13 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://clod.io/pricing",
           "quote": "Free text models: 50 requests and 200K tokens per day",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -1469,13 +1470,13 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
           "quote": "$1 starter credit",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -1514,24 +1515,24 @@
       "affiliation": "none",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://free.ai/",
           "quote": "30,000 tokens/day, free forever",
-          "checked": "2026-12-19"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://free.ai/api/",
           "quote": "Covered by your free daily token pool.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://free.ai/api/",
           "quote": "https://api.free.ai/v1",
           "note": "OpenAI-compatible base URL.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -1812,28 +1813,28 @@
       "affiliation": "none",
       "notes": "The free plan says unlimited, but the FAQ and terms set per-IP and per-key daily caps.",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://www.grexlabs.in/docs",
           "quote": "Base URL: https://www.grexlabs.in/api/v1",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://www.grexlabs.in/faq",
           "quote": "keyless IPs get 60 requests per minute, 20 per 10 seconds and 100 per day",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://www.grexlabs.in/terms",
           "quote": "Free tier accounts are limited to 1,000 requests per day per API key.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://www.grexlabs.in/privacy",
           "quote": "We do not use your prompts to train machine-learning models.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -2181,23 +2182,23 @@
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://inpherio.co.uk/",
           "quote": "Each free model has its own hourly limit (up to 20 calls an hour, shown next to it) and 25 free calls a day in total.",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://inpherio.co.uk/",
           "quote": "Start free - no card needed.",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://inpherio.co.uk/",
           "quote": "verified email address and two-factor sign-in (2FA) turned on",
-          "checked": "2026-12-20"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://github.com/mnfst/awesome-free-llm-apis",
@@ -2470,13 +2471,13 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://llmtr.com/",
           "quote": "Katalogdaki ücretsiz modelleri kredi harcamadan deneyebilirsiniz.",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -3081,21 +3082,21 @@
       },
       "ninerouterx_id": "nvidia",
       "watch": {
-        "url": "https://build.nvidia.com/explore/discover",
+        "url": "https://build.nvidia.com",
         "contains": [
-          "Free serverless APIs"
+          "Free inference with leading models"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://build.nvidia.com/explore/discover",
-          "quote": "Free serverless APIs for development",
-          "checked": "2026-12-16"
+          "url": "https://build.nvidia.com",
+          "quote": "Free inference with leading models",
+          "checked": "2026-12-26"
         },
         {
           "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
@@ -3197,13 +3198,13 @@
       "affiliation": "none",
       "notes": "Free model lineup and rate limits change; check each model's data policy.",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://openrouter.ai/docs/api_reference/limits",
           "quote": "Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md",
@@ -3510,28 +3511,28 @@
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://plugsky.com/docs",
           "quote": "The Free plan uses a **rolling 5-hour window**, not a fixed midnight reset.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://plugsky.com/docs",
           "quote": "1 concurrent, 30 RPM, 32K input / 2K output, no agents.",
-          "checked": "2026-12-17"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://plugsky.com/docs",
           "quote": "https://api.plugsky.com/v1",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://plugsky.com/legal/privacy",
           "quote": "We do not use your prompts, completions, or uploaded documents to train any AI model.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -3666,13 +3667,13 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://regolo.ai/pricing/",
           "quote": "1M tokens per day",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -3720,55 +3721,6 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/replicate/"
     },
     {
-      "id": "requesty",
-      "name": "Requesty",
-      "category": "llm-api",
-      "url": "https://requesty.ai/",
-      "summary": "Free models through one OpenAI-compatible gateway, with daily request limits per organization.",
-      "summary_i18n": {
-        "id": "Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi."
-      },
-      "free_type": "permanent",
-      "limits": "Not published; daily request limit per organization; no token charges",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://router.requesty.ai/v1",
-        "keyless": false,
-        "models_endpoint_public": true
-      },
-      "affiliation": "none",
-      "tos": "caution",
-      "notes": "Free models are 'free for now'; pricing may change. Limits are per organization, not per key.",
-      "watch": {
-        "url": "https://docs.requesty.ai/features/free-models",
-        "contains": [
-          "no token charges"
-        ]
-      },
-      "status": "active",
-      "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
-      "added": "2026-12-18",
-      "evidence": [
-        {
-          "url": "https://docs.requesty.ai/features/free-models",
-          "quote": "Models available at no cost through the Requesty gateway, with daily request limits per organization",
-          "checked": "2026-12-18"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-26T07:16:42.475Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/"
-    },
-    {
       "id": "routeway",
       "name": "Routeway",
       "category": "llm-api",
@@ -3805,18 +3757,18 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://docs.routeway.ai/getting-started/faq",
           "quote": "20 requests/minute",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://docs.routeway.ai/getting-started/faq",
           "quote": "200 requests/day",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -3896,19 +3848,19 @@
       "affiliation": "none",
       "notes": "Free Tier applies when no payment method is linked; limits are per model. SambaCloud models are preview-only.",
       "status": "active",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "quote": "Applied when there is no payment method linked with your account",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
           "quote": "All SambaCloud models are Preview models: they are intended for evaluation purposes and developer experimentation only, and should not be used in production environments.",
           "note": "Free Tier table lists 20 RPM, 20 RPD and 200000 TPD for gpt-oss-120b and gemma-4-31B-it; Developer Tier table lists 60 RPM and 12000 RPD.",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -3937,22 +3889,22 @@
       },
       "ninerouterx_id": "scaleway",
       "watch": {
-        "url": "https://www.scaleway.com/en/generative-apis/",
+        "url": "https://www.scaleway.com/en/pricing/model-as-a-service/",
         "contains": [
           "1,000,000 tokens"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
-      "notes": "1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-16).",
+      "notes": "1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-26).",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
-          "url": "https://www.scaleway.com/en/generative-apis/",
-          "quote": "Enjoy a free tier of 1,000,000 tokens. Every new customer gets 1,000,000 free tokens—start paying only from the 1,000,001st token.",
-          "checked": "2026-12-16"
+          "url": "https://www.scaleway.com/en/pricing/model-as-a-service/",
+          "quote": "You benefit from a free tier on the first 1,000,000 tokens. You'll be charged from token number 1,000,001.",
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -4064,7 +4016,7 @@
         "zh-CN": "在 100 多个模型、以付费为主的目录中提供永久免费模型。"
       },
       "free_type": "permanent",
-      "limits": "Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
+      "limits": "Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
       "signup_url": "https://cloud.siliconflow.cn/account/ak",
       "access": [
         "api"
@@ -4089,22 +4041,22 @@
       },
       "tos": "ok",
       "affiliation": "none",
-      "notes": "Pricing page lists selected models at no charge (checked 2026-12-16).",
+      "notes": "Pricing page lists selected models at no charge (checked 2026-12-26).",
       "status": "active",
       "status_since": "2026-12-16",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-26",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://siliconflow.cn/pricing",
           "quote": "Hunyuan-MT-7B 免费 免费",
           "note": "Free model in the pricing table.",
-          "checked": "2026-12-16"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://docs.siliconflow.cn/",
-          "note": "Official docs checked (checked 2026-12-16)",
-          "checked": "2026-12-16"
+          "note": "Official docs checked (checked 2026-12-26)",
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -4439,13 +4391,13 @@
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-26",
       "added": "2026-12-19",
       "evidence": [
         {
           "url": "https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated",
           "quote": "Limited time: Email-verified accounts can use this model free with no daily cap (10 RPM · 2 concurrent · 256K context · 32K max output).",
-          "checked": "2026-12-19"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -4858,13 +4810,13 @@
       },
       "status": "changed",
       "status_since": "2026-12-25",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-26",
       "added": "2026-12-19",
       "evidence": [
         {
           "url": "https://bf16.ai/",
           "quote": "Eligible new accounts get $0.20 in trial credit once the email address is verified. It is valid for 30 days.",
-          "checked": "2026-12-25"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "changed",
@@ -4913,6 +4865,55 @@
       "display_status": "changed",
       "bot_checked_at": "2026-12-26T07:16:40.106Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/llm-kiwi/"
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty",
+      "category": "llm-api",
+      "url": "https://requesty.ai/",
+      "summary": "Free models through one OpenAI-compatible gateway, with daily request limits per organization.",
+      "summary_i18n": {
+        "id": "Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi."
+      },
+      "free_type": "permanent",
+      "limits": "200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://router.requesty.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": true
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Free models are 'free for now'; pricing may change. Limits are per organization, not per key.",
+      "watch": {
+        "url": "https://docs.requesty.ai/features/free-models",
+        "contains": [
+          "no token charges"
+        ]
+      },
+      "status": "changed",
+      "status_since": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://docs.requesty.ai/features/free-models",
+          "quote": "Models available at no cost through the Requesty gateway, with daily request limits per organization",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-26T07:16:42.475Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/"
     },
     {
       "id": "friendli-ai",
@@ -4984,29 +4985,29 @@
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-24",
+      "last_verified": "2026-12-26",
       "added": "2026-12-24",
       "evidence": [
         {
           "url": "https://alook.ai/pricing",
           "quote": "People and rooms are always free. Pay only for more AI agents or machines — zero token markup.",
-          "checked": "2026-12-24"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://alook.ai/pricing",
           "quote": "Free ($0) gives 3 agents / 1 machine",
           "note": "Pricing FAQ; unlimited servers and human members are also free.",
-          "checked": "2026-12-24"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://alook.ai/terms",
           "quote": "does not give us ownership of your content or permission to sell it, use it to train models, or use it for unrelated marketing",
-          "checked": "2026-12-24"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://github.com/alookai/alook",
           "quote": "Apache-2.0 open source with zero feature locks",
-          "checked": "2026-12-24"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -7506,6 +7507,71 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/craiyon/"
     },
     {
+      "id": "cv-cm-ai-image-generator",
+      "name": "cv.cm AI Image Generator",
+      "category": "image",
+      "url": "https://cv.cm/en/ai-image-generator/",
+      "summary": "Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark.",
+      "free_type": "permanent",
+      "limits": "No daily limit; 384 px images, optional AI upscale to 768 or 1536 px",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null,
+        "other": "Browser with WebGPU; the first run downloads about 1.5 GB of model files"
+      },
+      "models": [
+        "Janus-Pro-1B"
+      ],
+      "commercial_use": true,
+      "tos": "ok",
+      "data_use": "Prompts and pictures stay in the browser tab and are not uploaded.",
+      "tags": [
+        "image",
+        "browser",
+        "webgpu"
+      ],
+      "affiliation": "none",
+      "notes": "Submitted by the maker of cv.cm. Commercial use follows the DeepSeek Model License, which forbids some uses.",
+      "watch": {
+        "url": "https://cv.cm/en/ai-image-generator/",
+        "contains": [
+          "no daily limit"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-24",
+      "evidence": [
+        {
+          "url": "https://cv.cm/en/ai-image-generator/",
+          "quote": "Free, no account, no daily limit and no watermark: the work runs on your own device, so there is no server cost to charge for.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://cv.cm/en/ai-image-generator/",
+          "quote": "Janus-Pro-1B, an open model from DeepSeek, reads your text and draws a 384 × 384 picture token by token. Real-ESRGAN can then enlarge it to 768 or 1536 px.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://cv.cm/en/ai-image-generator/",
+          "quote": "The model downloads once (about 1.5 GB) and is kept in your browser.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://cv.cm/en/ai-image-generator/",
+          "quote": "Yes. The DeepSeek Model License allows commercial use.",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-26T07:16:34.334Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/"
+    },
+    {
       "id": "dreamina-image",
       "name": "Dreamina image",
       "category": "image",
@@ -7535,6 +7601,69 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:34.335Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/dreamina-image/"
+    },
+    {
+      "id": "e-labs-image",
+      "name": "E-Labs Free AI Image Generator",
+      "category": "image",
+      "url": "https://www.elabsai.com/features/free-ai-image-generator/",
+      "summary": "Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool.",
+      "free_type": "permanent",
+      "limits": "5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "models": [
+        "FLUX.1 Schnell"
+      ],
+      "commercial_use": null,
+      "tos": "caution",
+      "data_use": "The privacy page says model providers have different retention and training practices.",
+      "tags": [
+        "image",
+        "browser"
+      ],
+      "affiliation": "none",
+      "notes": "Submitted by the maker of E-Labs. The daily pool is shared, so free images can run out before the day ends; after that, generation is paid.",
+      "watch": {
+        "url": "https://www.elabsai.com/features/free-ai-image-generator/",
+        "contains": [
+          "5 free images a day"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-24",
+      "evidence": [
+        {
+          "url": "https://www.elabsai.com/features/free-ai-image-generator/",
+          "quote": "Sign in to make 5 free AI images a day with FLUX.1 Schnell while the daily free pool lasts.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://www.elabsai.com/features/free-ai-image-generator/",
+          "quote": "Resets at midnight UTC",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://www.elabsai.com/pricing",
+          "quote": "No card needed.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://www.elabsai.com/privacy",
+          "quote": "Model providers have different retention and training practices",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-26T07:16:34.350Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/e-labs-image/"
     },
     {
       "id": "flux-open",
@@ -7877,166 +8006,6 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/sightengine/"
     },
     {
-      "id": "z-image",
-      "name": "Z-Image",
-      "category": "image",
-      "url": "https://github.com/Tongyi-MAI/Z-Image",
-      "summary": "Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant.",
-      "free_type": "open-source",
-      "access": [
-        "web"
-      ],
-      "commercial_use": true,
-      "open_source": {
-        "license": "Apache-2.0",
-        "repo": "https://github.com/Tongyi-MAI/Z-Image"
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "status": "active",
-      "status_since": "2026-12-16",
-      "last_verified": "2026-12-16",
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://github.com/Tongyi-MAI/Z-Image",
-          "quote": "Apache-2.0 license",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-26T07:16:34.975Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/z-image/"
-    },
-    {
-      "id": "cv-cm-ai-image-generator",
-      "name": "cv.cm AI Image Generator",
-      "category": "image",
-      "url": "https://cv.cm/en/ai-image-generator/",
-      "summary": "Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark.",
-      "free_type": "permanent",
-      "limits": "No daily limit; 384 px images, optional AI upscale to 768 or 1536 px",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": false,
-        "credit_card": null,
-        "phone": null,
-        "other": "Browser with WebGPU; the first run downloads about 1.5 GB of model files"
-      },
-      "models": [
-        "Janus-Pro-1B"
-      ],
-      "commercial_use": true,
-      "tos": "ok",
-      "data_use": "Prompts and pictures stay in the browser tab and are not uploaded.",
-      "tags": [
-        "image",
-        "browser",
-        "webgpu"
-      ],
-      "affiliation": "none",
-      "notes": "Submitted by the maker of cv.cm. Commercial use follows the DeepSeek Model License, which forbids some uses.",
-      "watch": {
-        "url": "https://cv.cm/en/ai-image-generator/",
-        "contains": [
-          "no daily limit"
-        ]
-      },
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-24",
-      "evidence": [
-        {
-          "url": "https://cv.cm/en/ai-image-generator/",
-          "quote": "Free, no account, no daily limit and no watermark: the work runs on your own device, so there is no server cost to charge for.",
-          "checked": "2026-12-24"
-        },
-        {
-          "url": "https://cv.cm/en/ai-image-generator/",
-          "quote": "Janus-Pro-1B, an open model from DeepSeek, reads your text and draws a 384 × 384 picture token by token. Real-ESRGAN can then enlarge it to 768 or 1536 px.",
-          "checked": "2026-12-24"
-        },
-        {
-          "url": "https://cv.cm/en/ai-image-generator/",
-          "quote": "The model downloads once (about 1.5 GB) and is kept in your browser.",
-          "checked": "2026-12-24"
-        },
-        {
-          "url": "https://cv.cm/en/ai-image-generator/",
-          "quote": "Yes. The DeepSeek Model License allows commercial use.",
-          "checked": "2026-12-24"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-26T07:16:34.334Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/"
-    },
-    {
-      "id": "e-labs-image",
-      "name": "E-Labs Free AI Image Generator",
-      "category": "image",
-      "url": "https://www.elabsai.com/features/free-ai-image-generator/",
-      "summary": "Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool.",
-      "free_type": "permanent",
-      "limits": "5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "models": [
-        "FLUX.1 Schnell"
-      ],
-      "commercial_use": null,
-      "tos": "caution",
-      "data_use": "The privacy page says model providers have different retention and training practices.",
-      "tags": [
-        "image",
-        "browser"
-      ],
-      "affiliation": "none",
-      "notes": "Submitted by the maker of E-Labs. The daily pool is shared, so free images can run out before the day ends; after that, generation is paid.",
-      "watch": {
-        "url": "https://www.elabsai.com/features/free-ai-image-generator/",
-        "contains": [
-          "5 free images a day"
-        ]
-      },
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-24",
-      "evidence": [
-        {
-          "url": "https://www.elabsai.com/features/free-ai-image-generator/",
-          "quote": "Sign in to make 5 free AI images a day with FLUX.1 Schnell while the daily free pool lasts.",
-          "checked": "2026-12-24"
-        },
-        {
-          "url": "https://www.elabsai.com/features/free-ai-image-generator/",
-          "quote": "Resets at midnight UTC",
-          "checked": "2026-12-24"
-        },
-        {
-          "url": "https://www.elabsai.com/pricing",
-          "quote": "No card needed.",
-          "checked": "2026-12-24"
-        },
-        {
-          "url": "https://www.elabsai.com/privacy",
-          "quote": "Model providers have different retention and training practices",
-          "checked": "2026-12-24"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-26T07:16:34.350Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/e-labs-image/"
-    },
-    {
       "id": "tattoo-stencil-online",
       "name": "Tattoo Stencil Online",
       "category": "image",
@@ -8070,36 +8039,36 @@
           "without signing up"
         ]
       },
-      "status": "unverified",
-      "last_verified": null,
+      "status": "active",
+      "last_verified": "2026-12-26",
       "added": "2026-12-21",
       "evidence": [
         {
           "url": "https://tattoostencilonline.com/pricing",
           "quote": "Use unlimited free local stencil tools, lettering, all 124 templates, Virtual Skin Try-On, PNG and single-sheet 1:1 calibrated PDF exports in the Tattoo Stencil Studio without signing up.",
           "note": "Pricing page documenting the zero-signup local stencil tools.",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://tattoostencilonline.com/pricing",
           "quote": "Sign in free for up to 4 welcome credits",
           "note": "Four welcome credits on free sign-up.",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://tattoostencilonline.com/privacy",
           "quote": "image decoding, shadow suppression, XDoG edge extraction, own-photo Virtual Skin Try-On, watermark-free PNG downloads, and single-page 1:1 calibrated PDF generation execute locally inside your browser's memory",
           "note": "Privacy policy confirming local processing.",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://tattoostencilonline.com/privacy",
           "quote": "After you opt in and start a request, your chosen reference image is uploaded over an encrypted connection. Temporary AI processing files expire within 24 hours.",
           "note": "Optional AI upload is opt-in and temporary.",
-          "checked": "2026-12-21"
+          "checked": "2026-12-26"
         }
       ],
-      "display_status": "unverified",
+      "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:34.826Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/"
     },
@@ -8108,9 +8077,9 @@
       "name": "Veselo Free Tools",
       "category": "image",
       "url": "https://veselo.ai/instrumenty",
-      "summary": "83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks.",
+      "summary": "106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks.",
       "free_type": "permanent",
-      "limits": "33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour",
+      "limits": "47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour",
       "access": [
         "web"
       ],
@@ -8124,8 +8093,8 @@
       "data_use": "Browser-side tools process files locally; server-side free tools delete source and results after responding and keep only an anonymized daily count.",
       "affiliation": "none",
       "notes": "Submitted by the Veselo AI team (KOLAYDER69); this listing is editorial and unaffiliated. Russian-language interface.",
-      "status": "unverified",
-      "last_verified": null,
+      "status": "active",
+      "last_verified": "2026-12-26",
       "added": "2026-12-22",
       "watch": {
         "url": "https://veselo.ai/instrumenty",
@@ -8137,48 +8106,80 @@
         {
           "url": "https://veselo.ai/instrumenty",
           "quote": "83 бесплатных онлайн-инструментов прямо в браузере",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/instrumenty",
           "quote": "Цена: бесплатно — браузерные без лимита, серверные до 50 обработок в день",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/instrumenty",
           "quote": "Инструментов: 83 (33 прямо в браузере, 50 на нашем сервере)",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/instrumenty",
           "quote": "Без регистрации и водяного знака",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/instrumenty/proverka-sayta-dlya-neyrosetey",
           "quote": "Проверка: публичный сайт по HTTPS/HTTP, до 10 проверок в час — бесплатно и без регистрации",
           "note": "Public-site check tools; same 10/hour limit is stated on the other public-site check pages.",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/legal/privacy",
           "quote": "обрабатывают файлы и тексты локально на устройстве пользователя прямо в браузере без передачи на сервер Оператора — Оператор не получает к ним доступа.",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/legal/privacy",
           "quote": "серверные бесплатные инструменты обрабатывают фотографии, страницы PDF-документов, тексты, аудио- и видеозаписи локально на сервере Оператора и не передают их третьим лицам",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://veselo.ai/legal/privacy",
           "quote": "исходные материалы и результат находятся в памяти или во временной области только на время обработки запроса и удаляются сразу после выдачи ответа, сохраняется только обезличенное число обработок за сутки (без самих файлов и текстов)",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         }
       ],
-      "display_status": "unverified",
+      "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:34.859Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/veselo-tools/"
+    },
+    {
+      "id": "z-image",
+      "name": "Z-Image",
+      "category": "image",
+      "url": "https://github.com/Tongyi-MAI/Z-Image",
+      "summary": "Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant.",
+      "free_type": "open-source",
+      "access": [
+        "web"
+      ],
+      "commercial_use": true,
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/Tongyi-MAI/Z-Image"
+      },
+      "tos": "ok",
+      "affiliation": "none",
+      "status": "active",
+      "status_since": "2026-12-16",
+      "last_verified": "2026-12-16",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://github.com/Tongyi-MAI/Z-Image",
+          "quote": "Apache-2.0 license",
+          "checked": "2026-12-16"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-26T07:16:34.975Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/z-image/"
     },
     {
       "id": "gemini-image",
@@ -8254,6 +8255,75 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:47.577Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/adobe-express-video/"
+    },
+    {
+      "id": "clipreap",
+      "name": "ClipReap",
+      "category": "video",
+      "url": "https://freeaiclipper.com/",
+      "summary": "Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes.",
+      "summary_i18n": {
+        "zh-CN": "浏览器端 AI 视频切片工具，支持 YouTube、Twitch 录播与本地上传生成带字幕 9:16 竖屏短片，提供免登录预览与新账号 15 分钟免费额度。"
+      },
+      "free_type": "credits",
+      "limits": "Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Keeps pasted links, uploads, transcripts, and generated clips; free clips are deleted after 7 days (paid clips after 90 days) and user data is not sold.",
+      "tags": [
+        "video",
+        "clipping",
+        "shorts",
+        "subtitles"
+      ],
+      "affiliation": "none",
+      "notes": "Maintainer disclosure — submitted by the tool author. Guest preview runs without signing up (1 video/day up to 15 min where available); sign in to download 1 free 720p watermarked clip/video. New accounts get 15 free minutes once (including guest usage); no daily reset.",
+      "watch": {
+        "url": "https://freeaiclipper.com/pricing",
+        "contains": [
+          "Free trial, no card",
+          "15 free minutes once"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://freeaiclipper.com/pricing",
+          "quote": "Where available, preview one video a day without signing up, up to 15 minutes per device and internet connection. Sign in to download one free 720p clip per video with a moving watermark and end card.",
+          "note": "Pricing page documenting guest preview and free 720p clip download rules.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://freeaiclipper.com/pricing",
+          "quote": "New accounts get 15 free minutes once where available. Guest usage counts toward that allowance. It does not reset daily.",
+          "note": "Pricing page documenting one-time 15-minute account allowance.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://freeaiclipper.com/privacy-policy",
+          "quote": "Free clips are deleted after 7 days and clips made with minutes after 90 days.",
+          "note": "Privacy policy confirming clip retention windows.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://freeaiclipper.com/privacy-policy",
+          "quote": "We don't sell your data.",
+          "note": "Privacy policy confirming user data is not sold.",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-26T07:16:47.600Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/clipreap/"
     },
     {
       "id": "dreamina-video",
@@ -8512,6 +8582,62 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/magic-hour/"
     },
     {
+      "id": "marly-studio",
+      "name": "Marly Studio",
+      "category": "video",
+      "url": "https://marly.studio",
+      "signup_url": "https://marly.studio/",
+      "summary": "Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links.",
+      "free_type": "permanent",
+      "limits": "Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Third-party AI inference providers receive transcript text, video title, and summarized section context; request payloads are designed not to include email, account ID, or IP address.",
+      "affiliation": "none",
+      "watch": {
+        "url": "https://marly.studio/pricing",
+        "contains": [
+          "1 hour a week",
+          "3 hours a week"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-16",
+      "evidence": [
+        {
+          "url": "https://marly.studio/pricing",
+          "quote": "Free needs no signup: 1 hour a week, with a small watermark on exports. google unlocks 3× the hours",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://marly.studio/pricing",
+          "quote": "start with 1h/wk and no account, unlock 3h/wk with google",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://marly.studio/pricing",
+          "quote": "uploads share a weekly network cap",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://marly.studio/legal",
+          "quote": "This site uses YouTube API Services. By using marly.studio, you agree to be bound by the YouTube Terms of Service.",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": "2026-12-26T07:16:48.039Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/marly-studio/"
+    },
+    {
       "id": "pika",
       "name": "Pika",
       "category": "video",
@@ -8744,213 +8870,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:48.422Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/wan-video/"
-    },
-    {
-      "id": "clipreap",
-      "name": "ClipReap",
-      "category": "video",
-      "url": "https://freeaiclipper.com/",
-      "summary": "Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes.",
-      "summary_i18n": {
-        "zh-CN": "浏览器端 AI 视频切片工具，支持 YouTube、Twitch 录播与本地上传生成带字幕 9:16 竖屏短片，提供免登录预览与新账号 15 分钟免费额度。"
-      },
-      "free_type": "credits",
-      "limits": "Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "ok",
-      "data_use": "Keeps pasted links, uploads, transcripts, and generated clips; free clips are deleted after 7 days (paid clips after 90 days) and user data is not sold.",
-      "tags": [
-        "video",
-        "clipping",
-        "shorts",
-        "subtitles"
-      ],
-      "affiliation": "none",
-      "notes": "Maintainer disclosure — submitted by the tool author. Guest preview runs without signing up (1 video/day up to 15 min where available); sign in to download 1 free 720p watermarked clip/video. New accounts get 15 free minutes once (including guest usage); no daily reset.",
-      "watch": {
-        "url": "https://freeaiclipper.com/pricing",
-        "contains": [
-          "Free trial, no card",
-          "15 free minutes once"
-        ]
-      },
-      "status": "unverified",
-      "last_verified": null,
-      "added": "2026-12-22",
-      "evidence": [
-        {
-          "url": "https://freeaiclipper.com/pricing",
-          "quote": "Where available, preview one video a day without signing up, up to 15 minutes per device and internet connection. Sign in to download one free 720p clip per video with a moving watermark and end card.",
-          "note": "Pricing page documenting guest preview and free 720p clip download rules.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://freeaiclipper.com/pricing",
-          "quote": "New accounts get 15 free minutes once where available. Guest usage counts toward that allowance. It does not reset daily.",
-          "note": "Pricing page documenting one-time 15-minute account allowance.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://freeaiclipper.com/privacy-policy",
-          "quote": "Free clips are deleted after 7 days and clips made with minutes after 90 days.",
-          "note": "Privacy policy confirming clip retention windows.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://freeaiclipper.com/privacy-policy",
-          "quote": "We don't sell your data.",
-          "note": "Privacy policy confirming user data is not sold.",
-          "checked": "2026-12-22"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-26T07:16:47.600Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/clipreap/"
-    },
-    {
-      "id": "marly-studio",
-      "name": "Marly Studio",
-      "category": "video",
-      "url": "https://marly.studio",
-      "signup_url": "https://marly.studio/",
-      "summary": "Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links.",
-      "free_type": "permanent",
-      "limits": "Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap",
-      "access": [
-        "web"
-      ],
-      "requires": {
-        "account": false,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": "Third-party AI inference providers receive transcript text, video title, and summarized section context; request payloads are designed not to include email, account ID, or IP address.",
-      "affiliation": "none",
-      "watch": {
-        "url": "https://marly.studio/pricing",
-        "contains": [
-          "1 hour a week",
-          "3 hours a week"
-        ]
-      },
-      "status": "unverified",
-      "last_verified": "2026-12-19",
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://marly.studio/pricing",
-          "quote": "Free needs no signup: 1 hour a week, with a small watermark on exports. google unlocks 3× the hours",
-          "checked": "2026-12-19"
-        },
-        {
-          "url": "https://marly.studio/pricing",
-          "quote": "start with 1h/wk and no account, unlock 3h/wk with google",
-          "checked": "2026-12-19"
-        },
-        {
-          "url": "https://marly.studio/pricing",
-          "quote": "uploads share a weekly network cap",
-          "checked": "2026-12-19"
-        },
-        {
-          "url": "https://marly.studio/legal",
-          "quote": "This site uses YouTube API Services. By using marly.studio, you agree to be bound by the YouTube Terms of Service.",
-          "checked": "2026-12-16"
-        }
-      ],
-      "display_status": "unverified",
-      "bot_checked_at": "2026-12-26T07:16:48.039Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/marly-studio/"
-    },
-    {
-      "id": "60db",
-      "name": "60db",
-      "category": "audio",
-      "url": "https://60db.ai/",
-      "signup_url": "https://app.60db.ai/",
-      "summary": "Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan.",
-      "free_type": "permanent",
-      "limits": "3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.60db.ai/v1",
-        "keyless": false,
-        "models_endpoint_public": false
-      },
-      "commercial_use": true,
-      "tos": "caution",
-      "data_use": "Aggregated and de-identified usage data and Customer Content may be used to improve products; Token Factory training collection is on by default.",
-      "ninerouterx_id": null,
-      "affiliation": "none",
-      "notes": "Submitted by a 60db employee; this listing is editorial and unaffiliated. Free plan is $0 forever; 1 credit = 1 TTS character.",
-      "watch": {
-        "url": "https://60db.ai/pricing",
-        "contains": [
-          "Start free with 3,000 credits"
-        ]
-      },
-      "status": "active",
-      "last_verified": "2026-12-22",
-      "added": "2026-12-22",
-      "evidence": [
-        {
-          "url": "https://60db.ai/pricing",
-          "quote": "Yes. The Free plan includes 3,000 credits each month across all 60db services, with no credit card required.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://60db.ai/pricing.md",
-          "quote": "| Free | $0 | $0 | 3,000 | no | 1 / 2 | Try every model and API. |",
-          "note": "Pricing table row for the Free plan.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://docs.60db.ai/authentication",
-          "quote": "| Free | 10 | 1,000 |",
-          "note": "Rate Limiting table row; requests per minute and requests per day.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://60db.ai/llms.txt",
-          "quote": "Base URL https://api.60db.ai/v1 (OpenAI) or https://api.60db.ai (Anthropic Messages); same 60dB API key.",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://60db.ai/pricing",
-          "quote": "Optional Zero Data Retention: data collection for training is on by default; turn it off any time",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://60db.ai/privacy-policy",
-          "quote": "aggregated and de-identified usage data and Customer Content may be used to improve our products",
-          "checked": "2026-12-22"
-        },
-        {
-          "url": "https://60db.ai/pricing",
-          "quote": "Commercial license",
-          "note": "Listed under \"Included with every plan\".",
-          "checked": "2026-12-22"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-26T07:16:28.167Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/60db/"
     },
     {
       "id": "assemblyai",
@@ -9694,6 +9613,89 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:29.694Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/whisper/"
+    },
+    {
+      "id": "60db",
+      "name": "60db",
+      "category": "audio",
+      "url": "https://60db.ai/",
+      "signup_url": "https://app.60db.ai/",
+      "summary": "Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan.",
+      "free_type": "permanent",
+      "limits": "3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.60db.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "commercial_use": false,
+      "tos": "caution",
+      "data_use": "Aggregated and de-identified usage data and Customer Content may be used to improve products; Token Factory training collection is on by default.",
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "Submitted by a 60db employee; this listing is editorial and unaffiliated. Free plan is $0 forever, personal use only; commercial use needs a paid plan. 1 credit = 1 TTS character.",
+      "watch": {
+        "url": "https://60db.ai/pricing",
+        "contains": [
+          "Start free with 3,000 credits"
+        ]
+      },
+      "status": "changed",
+      "status_since": "2026-12-26",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-22",
+      "evidence": [
+        {
+          "url": "https://60db.ai/pricing",
+          "quote": "Yes. The Free plan includes 3,000 credits each month across all 60db services, with no credit card required.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://60db.ai/pricing.md",
+          "quote": "| Free | $0 | $0 | 3,000 | no | 1 / 2 | Try every model and API. |",
+          "note": "Pricing table row for the Free plan.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://docs.60db.ai/authentication",
+          "quote": "| Free | 10 | 1,000 |",
+          "note": "Rate Limiting table row; requests per minute and requests per day.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://60db.ai/llms.txt",
+          "quote": "Base URL https://api.60db.ai/v1 (OpenAI) or https://api.60db.ai (Anthropic Messages); same 60dB API key.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://60db.ai/pricing",
+          "quote": "Optional Zero Data Retention: data collection for training is on by default; turn it off any time",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://60db.ai/privacy-policy",
+          "quote": "aggregated and de-identified usage data and Customer Content may be used to improve our products",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://60db.ai/pricing",
+          "quote": "audio made on the Free plan cannot be monetized or used commercially",
+          "note": "Pricing FAQ; commercial license is on paid plans.",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "changed",
+      "bot_checked_at": "2026-12-26T07:16:28.167Z",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/60db/"
     },
     {
       "id": "cue-by-sophon",
@@ -11690,13 +11692,13 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://apify.com/pricing",
           "quote": "$5 free usage, renews monthly",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",
@@ -11967,18 +11969,18 @@
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-18",
+      "last_verified": "2026-12-26",
       "added": "2026-12-18",
       "evidence": [
         {
           "url": "https://www.firecrawl.dev/pricing",
           "quote": "No cost, no card, no hassle.",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         },
         {
           "url": "https://www.firecrawl.dev/pricing",
           "quote": "500searches or1,000pages scraped",
-          "checked": "2026-12-18"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "active",

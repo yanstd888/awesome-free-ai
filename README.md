@@ -39,7 +39,7 @@ AWESOME FREE AI                           2026-12-26
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
 302  services, each with a source
-282  verified by a person
+286  verified by a person
 TOTAL                                          $0.00
 ```
 
@@ -89,16 +89,16 @@ Other open-source gateways are listed under [gateways and routers](#gateways).
 
 ## LLM APIs
 
-API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 96 services. 30 built into 9RouterX. 93 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
+API keys with a free tier, free models or signup credit. Most are OpenAI-compatible. 96 services. 30 built into 9RouterX. 92 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/llm-api/).
 
 | Service | What's free | Limits | Needs | API | 9RouterX | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| [100milionseek](https://awesome-free-ai.yanstd.dev/s/100milionseek/) | OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. | 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output | no card | OpenAI format | import file | 2026-12-17 |
+| [100milionseek](https://awesome-free-ai.yanstd.dev/s/100milionseek/) | OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. | 100M tokens once, no refill; 5 concurrent; 198K input, 64K output | no card, Linked GitHub or Telegram account | OpenAI format | import file | 2026-12-26 |
 | [AetherComputee](https://awesome-free-ai.yanstd.dev/s/aethercomputee/) | Free monthly token allowance for hosted models through an OpenAI-compatible API. | 50M tokens/month; 5M daily claim; 5 RPM and 5 concurrent requests | not stated | OpenAI format | import file | 2026-12-19 |
 | [Agnes AI](https://awesome-free-ai.yanstd.dev/s/agnes-ai/) | Multimodal LLM API with a limited-time $0 promo on selected text, image and video models. | Promo $0/M on agnes-3.0-flash, image flash and agnes-video-2.5-flash; list prices apply after promo | not stated |  |  | 2026-12-19 |
 | [AI Horde](https://awesome-free-ai.yanstd.dev/s/ai-horde/) | Community-run, open-source text and image generation API that volunteers serve for free. | not published | not stated |  |  | 2026-12-18 |
 | [AI21 Studio](https://awesome-free-ai.yanstd.dev/s/ai21/) | Free trial credit for AI21 foundation models, with no credit card required. | $10 credit, valid for 7 days | no card |  | built in | 2026-12-16 |
-| [AIHubMix](https://awesome-free-ai.yanstd.dev/s/aihubmix/) | 41 free models; 10 trial calls, then daily quotas after a one-time $1 top-up. | 10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day | no card | OpenAI format | import file | 2026-12-18 |
+| [AIHubMix](https://awesome-free-ai.yanstd.dev/s/aihubmix/) | 42 free models; 10 trial calls, then daily quotas after a one-time $1 top-up. | 10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day | no card | OpenAI format | import file | 2026-12-26 |
 | [Aion Labs](https://awesome-free-ai.yanstd.dev/s/aion-labs/) | Free tier with a daily credit allowance for the API, agent jobs and browser chat. | 15 RPM, 20K tokens/minute, 20K tokens/day | card, Payment card verified through Stripe; never charged | OpenAI format | built in | 2026-12-16 |
 | [Alibaba Cloud Model Studio](https://awesome-free-ai.yanstd.dev/s/alibaba-model-studio/) | Free token quota per Qwen model for new accounts. | 1M tokens per model, valid 90 days | not stated | OpenAI format | built in | 2026-12-16 |
 | [AMD Token Lab](https://awesome-free-ai.yanstd.dev/s/amd-token-lab/) | Complimentary Token Lab API points for AMD Developer Program members. | Complimentary Token Lab points; amount not published | not stated |  |  | 2026-12-19 |
@@ -108,36 +108,36 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [AxForge](https://awesome-free-ai.yanstd.dev/s/axforge/) | Free monthly token allowance on open chat models hosted in the EU. | 3M free tokens every 30 days, shared across 10 models | card, Card added to unlock free tokens; nothing is charged | OpenAI format | import file | 2026-12-16 |
 | [Baichuan AI](https://awesome-free-ai.yanstd.dev/s/baichuan-ai/) | Signup credit for Baichuan 2 Turbo tokens, valid for three months. | CNY 80 signup credit (~10M Baichuan 2 Turbo tokens), valid 3 months | not stated |  |  | 2026-12-19 |
 | [Baidu Qianfan](https://awesome-free-ai.yanstd.dev/s/baidu-qianfan/) | Baidu's model platform with a new-user quota of 1M free tokens valid for three months. | New users: 1M tokens per preset model, valid 3 months; ERNIE-4.5-Turbo-128K row listed | not stated |  |  | 2026-12-19 |
-| [Baseten](https://awesome-free-ai.yanstd.dev/s/baseten/) | New workspaces receive testing and deployment credits; no perpetual free plan. | not published | not stated |  | built in | 2026-12-16 |
-| [BazaarLink](https://awesome-free-ai.yanstd.dev/s/bazaarlink/) | Free API key for six free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent | no card | OpenAI format | built in | 2026-12-20 |
+| [Baseten](https://awesome-free-ai.yanstd.dev/s/baseten/) | New workspaces receive testing and deployment credits; no perpetual free plan. | not published | not stated |  | built in | 2026-12-26 |
+| [BazaarLink](https://awesome-free-ai.yanstd.dev/s/bazaarlink/) | Free API key for five free models with shared per-account daily limits. | 10 RPM, 60 weighted units/day without credit; 20 RPM, 120 units/day with credit; shared across free models; 2 concurrent | no card | OpenAI format | built in | 2026-12-26 |
 | [BlockRun](https://awesome-free-ai.yanstd.dev/s/blockrun/) | Free-tier chat models with per-IP limits and no wallet or payment required. | 10 requests/minute and 100/hour per IP on free chat models | no signup | OpenAI format | import file | 2026-12-18 |
 | [Bytez](https://awesome-free-ai.yanstd.dev/s/bytez/) | Recurring free credit for serverless open and closed model APIs, refreshed every four weeks. | $1 credit every 4 weeks, expires after 4 weeks; open models up to 7B | not stated | OpenAI format | import file | 2026-12-19 |
-| [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | Inference API with a $5 free trial credit and token-based rate limits. | Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM | Verified payment method | OpenAI format | built in | 2026-12-20 |
+| [Cerebras Inference](https://awesome-free-ai.yanstd.dev/s/cerebras/) | Inference API with a $5 free trial credit and token-based rate limits. | Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap | Verified payment method | OpenAI format | built in | 2026-12-26 |
 | [CheapLLM](https://awesome-free-ai.yanstd.dev/s/cheapllm/) | qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only. | qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context | not stated | OpenAI format | import file | 2026-12-18 |
-| [CLōD](https://awesome-free-ai.yanstd.dev/s/clod/) | Free text, image and video models with daily allowances and no card required. | 50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request | no card |  |  | 2026-12-18 |
+| [CLōD](https://awesome-free-ai.yanstd.dev/s/clod/) | Free text, image and video models with daily allowances and no card required. | 50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request | no card |  |  | 2026-12-26 |
 | [Cloudflare Workers AI](https://awesome-free-ai.yanstd.dev/s/cloudflare-workers-ai/) | Daily free neuron allowance for text, image and speech models on Workers AI. | 10,000 Neurons/day | not stated | OpenAI format | built in | 2026-12-16 |
 | [Cohere](https://awesome-free-ai.yanstd.dev/s/cohere/) | Trial API key for Command, Embed and Rerank models. | 1,000 API calls/month | not stated | own format | built in | 2026-12-16 |
 | [Dahl Inference](https://awesome-free-ai.yanstd.dev/s/dahl-inference/) | First 100 million tokens are free, no card required; then usage is paid. | 100M tokens one-time; no card | no card | OpenAI format | import file | 2026-12-18 |
 | [DeepL API](https://awesome-free-ai.yanstd.dev/s/deepl/) | One-time free character allowance for the DeepL translation API. | 1M characters one-time; 1 API key; 1 glossary; 30-day audit logs | not stated |  |  | 2026-12-19 |
-| [Fireworks AI](https://awesome-free-ai.yanstd.dev/s/fireworks-ai/) | New accounts get a one-time $1 starter credit; a payment method is needed after it runs out. | $1 one-time starter credit | not stated |  |  | 2026-12-18 |
-| [Free.ai](https://awesome-free-ai.yanstd.dev/s/free-ai/) | OpenAI-compatible API with a free daily token pool on self-hosted models. | Free: 30K tokens/day; monthly request cap depends on plan | no card | OpenAI format | import file | 2026-12-19 |
+| [Fireworks AI](https://awesome-free-ai.yanstd.dev/s/fireworks-ai/) | New accounts get a one-time $1 starter credit; a payment method is needed after it runs out. | $1 one-time starter credit | not stated |  |  | 2026-12-26 |
+| [Free.ai](https://awesome-free-ai.yanstd.dev/s/free-ai/) | OpenAI-compatible API with a free daily token pool on self-hosted models. | Free: 30K tokens/day; monthly request cap depends on plan | no card | OpenAI format | import file | 2026-12-26 |
 | [FreeInference](https://awesome-free-ai.yanstd.dev/s/freeinference/) | OpenAI- and Anthropic-compatible API free for research and education, no card required. | Not published; generous quota for research and prototyping | no card | OpenAI format | import file | 2026-12-18 |
 | [Freepi](https://awesome-free-ai.yanstd.dev/s/freepi/) | Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published. | Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time) | no card | OpenAI format | built in | 2026-12-16 |
 | [Gonka Broker](https://awesome-free-ai.yanstd.dev/s/gonka-broker/) | Monthly free tier of at least 1M tokens across open models, renewed each calendar month. | At least 1M tokens/month, renewed monthly | no card | OpenAI format | import file | 2026-12-16 |
 | [Google AI Studio (Gemini API)](https://awesome-free-ai.yanstd.dev/s/google-ai-studio/) | Free tier for many Gemini models; input and output tokens are free of charge with per-model rate limits. | not published | not stated | OpenAI format | built in | 2026-12-16 |
-| [GrexLabs](https://awesome-free-ai.yanstd.dev/s/grexlabs/) | Keyless OpenAI-compatible gateway with free :free models and daily request caps. | keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day | no signup | OpenAI format | import file | 2026-12-16 |
+| [GrexLabs](https://awesome-free-ai.yanstd.dev/s/grexlabs/) | Keyless OpenAI-compatible gateway with free :free models and daily request caps. | keyless 100 requests/day (60/min, 20/10s); free API key 1,000/day | no signup | OpenAI format | import file | 2026-12-26 |
 | [Groq](https://awesome-free-ai.yanstd.dev/s/groq/) | Fast LPU inference with a free tier on open models. | Per-model RPM/RPD/TPM/TPD caps; see the Free Plan Limits table | not stated | OpenAI format | built in | 2026-12-16 |
 | [IBM watsonx.ai](https://awesome-free-ai.yanstd.dev/s/ibm-watsonx-ai/) | Free Lite plan for IBM watsonx.ai with monthly token, compute, and document-processing quotas. | 300k tokens/month; 20 CUH/month; 100 document pages/month; 2 requests/second | not stated |  |  | 2026-12-19 |
 | [iFlytek Spark](https://awesome-free-ai.yanstd.dev/s/xfyun-spark/) | Free quota for iFlytek Spark's OpenAI-compatible HTTP API, with Spark Lite free. | Spark Lite free; free quota for other models must be claimed; amount not published | not stated | OpenAI format | import file | 2026-12-19 |
 | [Inferbase](https://awesome-free-ai.yanstd.dev/s/inferbase/) | LLM inference API with a $0 plan, monthly request cap and a daily free-model allowance. | Free: 5,000 requests/month, daily allowance on free models; free models 10-day trial, one top-up keeps allowance | no card |  |  | 2026-12-19 |
 | [Inference.net](https://awesome-free-ai.yanstd.dev/s/inference-net/) | Pay-as-you-go open-model API; an optional phone-verification credit and a $5 welcome credit on first payment. | Phone-verification credit (conditional, amount not published); $5 welcome credit on first eligible payment | not stated | OpenAI format | built in | 2026-12-16 |
 | [Infomaniak AI Services](https://awesome-free-ai.yanstd.dev/s/infomaniak/) | One-month free credit for Infomaniak's hosted AI services. | 1M credits for one month; credit card required | card |  |  | 2026-12-19 |
-| [Inpherio](https://awesome-free-ai.yanstd.dev/s/inpherio/) | UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps. | 25 free calls/day total; up to 20 calls/hour per free model | no card, Verified email and 2FA | OpenAI format | import file | 2026-12-20 |
+| [Inpherio](https://awesome-free-ai.yanstd.dev/s/inpherio/) | UK marketplace with free calls on marketplace models badged Free, under hourly and daily caps. | 25 free calls/day total; up to 20 calls/hour per free model | no card, Verified email and 2FA | OpenAI format | import file | 2026-12-26 |
 | [Kado](https://awesome-free-ai.yanstd.dev/s/kado/) | Permanent free LLM gateway with a daily request and token cap and no paid tier. | 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day | no card | OpenAI format | import file | 2026-12-19 |
 | [Kilo Gateway](https://awesome-free-ai.yanstd.dev/s/kilo-gateway/) | Free model pool through Kilo Gateway, with an Auto Free router across free models. | not published | no card | OpenAI format | built in | 2026-12-16 |
 | [KiosAPI](https://awesome-free-ai.yanstd.dev/s/kiosapi/) | OpenAI-compatible Indonesian API; verified accounts get 50 free model requests per day. | 50 requests/day per account (reset 07:00 WIB); 5 requests/min; max output ~2048 tokens and ~24k input characters per request | not stated | OpenAI format | built in | 2026-12-16 |
 | [KRAFTON Raon](https://awesome-free-ai.yanstd.dev/s/krafton-raon/) | KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included. | Not published; free for a limited time; per-user token/request limits may apply | not stated |  |  | 2026-12-18 |
-| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Turkish LLM gateway with a free model catalog; exact rate limits are not published. | Not published; free models listed in the catalog | not stated | OpenAI format | import file | 2026-12-18 |
+| [LLMTR](https://awesome-free-ai.yanstd.dev/s/llmtr/) | Turkish LLM gateway with a free model catalog; exact rate limits are not published. | Not published; free models listed in the catalog | not stated | OpenAI format | import file | 2026-12-26 |
 | [MegaNova](https://awesome-free-ai.yanstd.dev/s/meganova/) | Free Tier 1 access to smaller hosted models without a credit card. | Tier 1 free; models under 100B; free daily quota, amount not published | no card | OpenAI format | import file | 2026-12-19 |
 | [MegaSeek](https://awesome-free-ai.yanstd.dev/s/megaseek/) | OpenAI-compatible API with 100M free tokens a day on DeepSeek V4.1 Flash. | 100M tokens/day; 10 RPM; 3 concurrent; 200K context | no card | OpenAI format | import file | 2026-12-22 |
 | [Merkium](https://awesome-free-ai.yanstd.dev/s/merkium/) | Charon and Neptune are free; no credit card or billing step required. | 30 requests/minute per API key; Charon and Neptune are free | no card | OpenAI format | import file | 2026-12-18 |
@@ -150,34 +150,33 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Nous Portal](https://awesome-free-ai.yanstd.dev/s/nous-portal/) | Model API portal with a free Solar Mini 4.5 model alongside paid frontier models. | Free model: Upstage Solar Mini 4.5 (`upstage/solar-mini-4-5:free`); paid models separate | not stated |  |  | 2026-12-19 |
 | [NovAI](https://awesome-free-ai.yanstd.dev/s/novai/) | Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute. | 10 free-model calls/day; 5 requests/minute; no card, deposit or phone | no card | OpenAI format | import file | 2026-12-18 |
 | [Novita AI](https://awesome-free-ai.yanstd.dev/s/novita/) | Open-model API; no free credit amount is documented, only a free-to-start claim on the homepage. | Trial credits when eligible; no free amount published | not stated | OpenAI format | built in | 2026-12-17 |
-| [NVIDIA NIM](https://awesome-free-ai.yanstd.dev/s/nvidia-nim/) | Free serverless API endpoints for hosted models, intended for development. | not published | not stated | OpenAI format | built in | 2026-12-16 |
+| [NVIDIA NIM](https://awesome-free-ai.yanstd.dev/s/nvidia-nim/) | Free serverless API endpoints for hosted models, intended for development. | not published | not stated | OpenAI format | built in | 2026-12-26 |
 | [OpenCode Zen](https://awesome-free-ai.yanstd.dev/s/opencode-zen/) | Coding-model API with a rotating free tier, usable only through the OpenCode client. | not published | not stated | OpenAI format | built in | 2026-12-16 |
-| [OpenRouter (:free models)](https://awesome-free-ai.yanstd.dev/s/openrouter-free/) | Free variants of many models, marked with the :free suffix. | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | not stated | OpenAI format | built in | 2026-12-16 |
+| [OpenRouter (:free models)](https://awesome-free-ai.yanstd.dev/s/openrouter-free/) | Free variants of many models, marked with the :free suffix. | 20 requests/min; 50/day below 10 credits purchased, 1,000/day at 10+ | not stated | OpenAI format | built in | 2026-12-26 |
 | [OpenTyphoon](https://awesome-free-ai.yanstd.dev/s/opentyphoon/) | Thai LLM API free to use as a research showcase, with usage data collected by the provider. | 5 req/s, 200 req/min (instruction); OCR 2/s, 20/min; ASR 100/min | not stated |  |  | 2026-12-18 |
 | [Opper](https://awesome-free-ai.yanstd.dev/s/opper/) | Free models in the Opper playground and API, with an API key and no credit card. | Not published; free models available in playground and API | no card |  |  | 2026-12-18 |
 | [OrcaRouter](https://awesome-free-ai.yanstd.dev/s/orcarouter/) | OpenAI-compatible router with always-free open-weight models. | Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid) | no card, GitHub account with some history, or a paid purchase, for always-free models | OpenAI format | import file | 2026-12-16 |
 | [OVHcloud AI Endpoints](https://awesome-free-ai.yanstd.dev/s/ovhcloud-ai-endpoints/) | Anonymous free access to open-weight models hosted in the EU, with no API key. | 2 requests/minute per IP per model anonymously; 400/minute per project with a key | no signup | OpenAI format | built in | 2026-12-18 |
 | [PLaMo](https://awesome-free-ai.yanstd.dev/s/plamo/) | Free plan for PLaMo models, including zero-cost trial models with published limits. | Free plan; fin-beta free; translate-trial free until 2027-01-31 | not stated |  |  | 2026-12-19 |
-| [Plugsky](https://awesome-free-ai.yanstd.dev/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | no card | OpenAI format | import file | 2026-12-17 |
+| [Plugsky](https://awesome-free-ai.yanstd.dev/s/plugsky/) | Free API tier for the micro and lite models with a rolling 5-hour request and token window. | Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2,000 output/request | no card | OpenAI format | import file | 2026-12-26 |
 | [Pollinations (text)](https://awesome-free-ai.yanstd.dev/s/pollinations-text/) | OpenAI-compatible text API; a key is required and free balance comes from Quests. | Quest credits; amount not published | not stated | OpenAI format | built in | 2026-12-16 |
 | [Puter](https://awesome-free-ai.yanstd.dev/s/puter/) | Developer access to Puter's AI API where each user's account covers usage. | Free monthly allowance, amount not published; 30 AI req/10s per visitor, 600 total | not stated |  |  | 2026-12-19 |
-| [Regolo.ai](https://awesome-free-ai.yanstd.dev/s/regolo-ai/) | 30-day free trial with 1M tokens/day, all core models and no credit card. | 30 days; 1M tokens/day; stricter rate limits; no card | no card |  |  | 2026-12-18 |
+| [Regolo.ai](https://awesome-free-ai.yanstd.dev/s/regolo-ai/) | 30-day free trial with 1M tokens/day, all core models and no credit card. | 30 days; 1M tokens/day; stricter rate limits; no card | no card |  |  | 2026-12-26 |
 | [Replicate](https://awesome-free-ai.yanstd.dev/s/replicate/) | Free runs on select public models before billing setup is required. | Free runs on select models; billing required after a short allowance | not stated |  |  | 2026-12-19 |
-| [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | Not published; daily request limit per organization; no token charges | not stated | OpenAI format | import file | 2026-12-18 |
-| [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/) | Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. | 20 requests/minute and 200 requests/day on ':free' models | not stated | OpenAI format | import file | 2026-12-21 |
+| [Routeway](https://awesome-free-ai.yanstd.dev/s/routeway/) | Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day. | 20 requests/minute and 200 requests/day on ':free' models | not stated | OpenAI format | import file | 2026-12-26 |
 | [Sail Research](https://awesome-free-ai.yanstd.dev/s/sail-research/) | Open-model inference API with $5 in free credits every month. | $5/month free credits; Starter $0 + compute | not stated |  |  | 2026-12-22 |
-| [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/) | Free-tier API access to open models with daily rate limits. | 20 RPM, 20 RPD, 200,000 tokens/day per model (Free Tier) | no card | OpenAI format | built in | 2026-12-21 |
-| [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/) | Free token allowance on hosted open models in Europe. | 1,000,000 tokens for new customers | not stated | OpenAI format | built in | 2026-12-16 |
+| [SambaNova Cloud](https://awesome-free-ai.yanstd.dev/s/sambanova/) | Free-tier API access to open models with daily rate limits. | 20 RPM, 20 RPD, 200,000 tokens/day per model (Free Tier) | no card | OpenAI format | built in | 2026-12-26 |
+| [Scaleway Generative APIs](https://awesome-free-ai.yanstd.dev/s/scaleway-generative-apis/) | Free token allowance on hosted open models in Europe. | 1,000,000 tokens for new customers | not stated | OpenAI format | built in | 2026-12-26 |
 | [SEA-LION](https://awesome-free-ai.yanstd.dev/s/sea-lion/) | Free API access to SEA-LION models for proof-of-concept use, limited to 10 requests per minute. | 10 requests/minute; proof-of-concept only; no limit increase | not stated | OpenAI format | import file | 2026-12-19 |
 | [SenseNova](https://awesome-free-ai.yanstd.dev/s/sensenova/) | SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan. | Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta | not stated |  |  | 2026-12-18 |
-| [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | no card, Identity verification | OpenAI format | built in | 2026-12-16 |
+| [SiliconFlow](https://awesome-free-ai.yanstd.dev/s/siliconflow/) | Permanently free models inside a mostly paid catalog of 100+ models. | Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token | no card, Identity verification | OpenAI format | built in | 2026-12-26 |
 | [SimpleLLM](https://awesome-free-ai.yanstd.dev/s/simplellm/) | Free models on an OpenAI-compatible API with one concurrent request per account. | Free models: 1 concurrent request per account; hourly/daily caps unpublished | not stated | OpenAI format | import file | 2026-12-19 |
 | [SuperToken](https://awesome-free-ai.yanstd.dev/s/supertoken/) (by the maintainers) | AI token marketplace with a free tier of shared daily tokens and a public API key. | Shared daily quota across all users; resets 00:00 UTC. No number published. | no signup | OpenAI format | import file | 2026-12-21 |
 | [Synap402](https://awesome-free-ai.yanstd.dev/s/synap402/) | Daily free token allowance for an LLM API, with per-key and per-network rate limits. | 100k tokens and 50 req/day; 10 req/min/key; network 300k tokens/150 req/day; max output 4,096 | not stated |  |  | 2026-12-19 |
 | [Tencent TokenHub](https://awesome-free-ai.yanstd.dev/s/tencent-tokenhub/) | Free one-year token quota for language models on Tencent TokenHub, shared across models. | 1M tokens per language model, valid 1 year; shared across models; one claim per model | not stated |  |  | 2026-12-19 |
 | [Together AI](https://awesome-free-ai.yanstd.dev/s/together-ai/) | One model, Ternary Bonsai 27B, is listed free on the pricing page; limits not published. | not published | not stated | OpenAI format | built in | 2026-12-16 |
 | [Token Harbor](https://awesome-free-ai.yanstd.dev/s/token-harbor/) | Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API. | Free allowance resets every rolling 7 days; amount not published | no card |  |  | 2026-12-25 |
-| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | not stated |  |  | 2026-12-19 |
+| [UncensoredLabs](https://awesome-free-ai.yanstd.dev/s/uncensoredlabs/) | Free tier for one abliterated model with no daily cap and email verification. | Qwen4 35B A3B free: no daily cap, 10 RPM, 2 concurrent, 256K context, 32K output | not stated |  |  | 2026-12-26 |
 | [Upstage Console](https://awesome-free-ai.yanstd.dev/s/upstage/) | Document AI API with free File Search; model inference is billed. | File Search storage, processing and search free; model inference billed | not stated | OpenAI format | built in | 2026-12-16 |
 | [Vaaya](https://awesome-free-ai.yanstd.dev/s/vaaya/) | Free OpenAI-compatible API for four open models, 200,000 tokens a day, no card. | 200,000 tokens/day, 30 requests/minute | no card, GitHub account at least 90 days old | OpenAI format | import file | 2026-12-16 |
 | [Vercel AI Gateway](https://awesome-free-ai.yanstd.dev/s/vercel-ai-gateway/) | Every Vercel team gets $5/month in AI Gateway credits for free-tier models. | $5/month credit, free-tier models only | not stated | OpenAI format | built in | 2026-12-16 |
@@ -186,8 +185,9 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 | [Wallaby](https://awesome-free-ai.yanstd.dev/s/wallaby/) | OpenAI- and Anthropic-compatible API with $0.50 free trial credit and no card. | $0.50 trial credit; no card; never expires (~50 calls) | no card | OpenAI format | import file | 2026-12-22 |
 | [Z.AI / Zhipu Open Platform](https://awesome-free-ai.yanstd.dev/s/zhipu-bigmodel/) | GLM-4.7-Flash and GLM-4.6V-Flash are free on the open platform, cache included. | GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache | not stated | OpenAI format | built in | 2026-12-16 |
 | [Zro MoonMath](https://awesome-free-ai.yanstd.dev/s/zro-moonmath/) | DeepSeek V4.1 Flash free every day with a resetting allowance; requests may be retained. | Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily | not stated |  |  | 2026-12-18 |
-| [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | no card |  |  | 2026-12-25 |
+| [BF16](https://awesome-free-ai.yanstd.dev/s/bf16/) | Free trial credit for uncensored model inference with zero prompt retention. | $0.20 trial credit, valid 30 days | no card |  |  | 2026-12-26 |
 | [LLM.kiwi](https://awesome-free-ai.yanstd.dev/s/llm-kiwi/) | Free hosted chat and OpenAI-compatible API with baseline rate limits, no card required. | Not published; free plan with baseline rate limits | no card |  |  | 2026-12-25 |
+| [Requesty](https://awesome-free-ai.yanstd.dev/s/requesty/) | Free models through one OpenAI-compatible gateway, with daily request limits per organization. | 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges | no card | OpenAI format | import file | 2026-12-26 |
 | [FriendliAI](https://awesome-free-ai.yanstd.dev/s/friendli-ai/) | Inference platform offering trial services free for a limited period. | Trial Services may be free for a limited period; amount not published | not stated |  |  | not yet |
 
 <a id="chat"></a>
@@ -198,7 +198,7 @@ Free AI assistants you use in the browser or on your phone. 20 services. 18 veri
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
-| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | not stated | 2026-12-24 |
+| [Alook](https://awesome-free-ai.yanstd.dev/s/alook/) | Free team workspace for people and local AI agents; free plan includes 3 agents and 1 machine. | Free plan: 3 AI agents, 1 machine; unlimited servers and human members | not stated | 2026-12-26 |
 | [ChatGPT](https://awesome-free-ai.yanstd.dev/s/chatgpt/) | Free plan with unlimited text chats on GPT-6 and limited uploads, image creation, voice and deep research. | Unlimited text chats with GPT-6; limited uploads, image creation, voice and deep research | not stated | 2026-12-16 |
 | [Claude](https://awesome-free-ai.yanstd.dev/s/claude/) | Free plan with limited usage every 5 hours and every week on Claude. | Limited usage every 5 hours and every week | not stated | 2026-12-16 |
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | not stated | 2026-12-17 |
@@ -268,7 +268,7 @@ Editors, terminal agents and app builders with a free plan or bring-your-own-key
 
 ## Image generation
 
-Make and edit images for free, in the browser, through an API or on your own GPU. 22 services. 17 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/image/).
+Make and edit images for free, in the browser, through an API or on your own GPU. 22 services. 21 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -278,7 +278,9 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 | [ChatGPT images](https://awesome-free-ai.yanstd.dev/s/chatgpt-images/) | Free ChatGPT plan includes limited image creation. | Limited image creation | not stated | 2026-12-16 |
 | [ComfyUI](https://awesome-free-ai.yanstd.dev/s/comfyui/) | Node-based UI to run image and video models locally. | not published |  | 2026-12-16 |
 | [Craiyon](https://awesome-free-ai.yanstd.dev/s/craiyon/) | No-signup image generator with a free, watermarked tier and paid plans. | Free images with a watermark; paid plans add credits | no signup | 2026-12-16 |
+| [cv.cm AI Image Generator](https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/) | Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark. | No daily limit; 384 px images, optional AI upscale to 768 or 1536 px | no signup, Browser with WebGPU; the first run downloads about 1.5 GB of model files | 2026-12-26 |
 | [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | not stated | 2026-12-16 |
+| [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | no card | 2026-12-26 |
 | [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | not published |  | 2026-12-16 |
 | [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | not stated | 2026-12-16 |
 | [Leonardo.Ai](https://awesome-free-ai.yanstd.dev/s/leonardo/) | Image and video generation with a free plan of 150 daily generations. | 150 generations per day on the Free plan | not stated | 2026-12-16 |
@@ -288,22 +290,21 @@ Make and edit images for free, in the browser, through an API or on your own GPU
 | [Pollinations (image)](https://awesome-free-ai.yanstd.dev/s/pollinations-image/) | Open-source image generation API with free models and daily limits. | Zero-price models: 20 requests/min, 2,000 requests per rolling 24 hours | not stated | 2026-12-16 |
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | not stated | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | not stated | 2026-12-19 |
+| [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | no card | 2026-12-26 |
+| [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour | no signup | 2026-12-26 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | not published |  | 2026-12-16 |
-| [cv.cm AI Image Generator](https://awesome-free-ai.yanstd.dev/s/cv-cm-ai-image-generator/) | Text-to-image generator that runs Janus-Pro-1B on your own graphics card in the browser, without an account or watermark. | No daily limit; 384 px images, optional AI upscale to 768 or 1536 px | no signup, Browser with WebGPU; the first run downloads about 1.5 GB of model files | not yet |
-| [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | no card | not yet |
-| [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | no card | not yet |
-| [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 83 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 33 browser-side tools with no request cap; 50 server-side tools capped at 50 free runs/day; public-site checks 10/hour | no signup | not yet |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | not stated | down |
 
 <a id="video"></a>
 
 ## Video generation
 
-Daily or monthly free video credits, one-time trials, and open models. 16 services. 14 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/video/).
+Daily or monthly free video credits, one-time trials, and open models. 16 services. 16 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
 | [Adobe Express](https://awesome-free-ai.yanstd.dev/s/adobe-express-video/) | AI video editing and generation in Adobe Express; the free plan includes limited AI credits. | Free plan: limited generative AI credits and assets; no credit card | not stated | 2026-12-16 |
+| [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | no card | 2026-12-26 |
 | [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | not published | not stated | 2026-12-16 |
 | [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | not published | not stated | 2026-12-16 |
 | [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | not stated | 2026-12-16 |
@@ -311,24 +312,22 @@ Daily or monthly free video credits, one-time trials, and open models. 16 servic
 | [Kling AI](https://awesome-free-ai.yanstd.dev/s/kling/) | AI video generator with 3 free uses per day; subscribers get extra daily credits. | 3 free uses per day; paid credits for more | not stated | 2026-12-16 |
 | [LTX-Video](https://awesome-free-ai.yanstd.dev/s/ltx-video/) | Open-weight real-time video generation model; free to run locally. | not published |  | 2026-12-16 |
 | [Magic Hour Image-to-Video](https://awesome-free-ai.yanstd.dev/s/magic-hour/) | Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day. | 3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools | no signup | 2026-12-16 |
+| [Marly Studio](https://awesome-free-ai.yanstd.dev/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap | no signup | 2026-12-26 |
 | [Pika](https://awesome-free-ai.yanstd.dev/s/pika/) | Free plan includes all models and no watermark; commercial license is paid-only. | Free plan: no watermark; no commercial license; no monthly credits listed | not stated | 2026-12-16 |
 | [PixVerse](https://awesome-free-ai.yanstd.dev/s/pixverse/) | Free daily video credits of 60 on sign-up and 30 each day. | 60 sign-up credits; 30 free credits/day; 540p with watermark | not stated | 2026-12-16 |
 | [Runway](https://awesome-free-ai.yanstd.dev/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | no card | 2026-12-16 |
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | not stated | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | not stated | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | not published |  | 2026-12-16 |
-| [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | no card | not yet |
-| [Marly Studio](https://awesome-free-ai.yanstd.dev/s/marly-studio/) | Free AI video clipper for vertical Shorts from uploaded MP4s and supported public VOD links. | Guest 1h/week (3 jobs, 1 at a time); Google 3h/week (10 jobs, 2 at a time); guest jobs share weekly network cap | no signup | not yet |
 
 <a id="audio"></a>
 
 ## Audio
 
-Text-to-speech, speech-to-text, voice and music. 23 services. 20 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, voice and music. 23 services. 19 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
-| [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | no card | 2026-12-22 |
 | [AssemblyAI](https://awesome-free-ai.yanstd.dev/s/assemblyai/) | Speech-to-text and audio-intelligence API with a free tier of 185 hours pre-recorded and 333 hours streaming. | Free tier: up to 185 hours pre-recorded + 333 hours streaming transcription | no card | 2026-12-23 |
 | [Audio Visualizer Online — Local Audio Transcriber](https://awesome-free-ai.yanstd.dev/s/audio-visualizer-online-transcriber/) | Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service. | Not published | no signup | 2026-12-20 |
 | [Cartesia](https://awesome-free-ai.yanstd.dev/s/cartesia/) | Free plan includes 20K credits/month plus $1/month in prepaid agent credit. | 20K credits/month; $1 prepaid agent credit/month | not stated | 2026-12-18 |
@@ -348,6 +347,7 @@ Text-to-speech, speech-to-text, voice and music. 23 services. 20 verified by a p
 | [Suno](https://awesome-free-ai.yanstd.dev/s/suno/) | Daily free credits for full songs with vocals; downloads are capped and non-commercial. | 50 song credits/day | not stated | 2026-12-16 |
 | [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/) | Free online text-to-speech tool with a weekly character allowance. | 20,000 characters per week; some voices are unlimited | not stated | 2026-12-16 |
 | [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/) | Open-source speech recognition model to run locally. | not published |  | 2026-12-16 |
+| [60db](https://awesome-free-ai.yanstd.dev/s/60db/) | Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. | 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups | no card | 2026-12-26 |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | not stated | not yet |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | not published |  | not yet |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | not published |  | not yet |
@@ -445,14 +445,14 @@ Open-source builders for agents and AI workflows. 24 services. 22 verified by a 
 | Service | What's free | License | Checked |
 | --- | --- | --- | --- |
 | [Activepieces](https://awesome-free-ai.yanstd.dev/s/activepieces/) | Open-source automation with AI agents and MCP support. | MIT (community edition) | 2026-12-16 |
-| [Apify](https://awesome-free-ai.yanstd.dev/s/apify/) | Free plan includes $5 of usage each month with no credit card required. |  | 2026-12-18 |
+| [Apify](https://awesome-free-ai.yanstd.dev/s/apify/) | Free plan includes $5 of usage each month with no credit card required. |  | 2026-12-26 |
 | [Brave Search API](https://awesome-free-ai.yanstd.dev/s/brave-search-api/) | Up to $20 in free search-API calls every month, on prepaid credits with no subscription. |  | 2026-12-18 |
 | [Browser Use](https://awesome-free-ai.yanstd.dev/s/browser-use/) | Open-source library that lets AI agents control a browser. | MIT | 2026-12-16 |
 | [Browserbase](https://awesome-free-ai.yanstd.dev/s/browserbase/) | Free plan includes three concurrent browsers, one browser hour and 1,000 search plus 1,000 fetch calls. |  | 2026-12-18 |
 | [CrewAI](https://awesome-free-ai.yanstd.dev/s/crewai/) | Framework for multi-agent orchestration. | MIT | 2026-12-16 |
 | [Dify](https://awesome-free-ai.yanstd.dev/s/dify/) | Open-source LLM app and agent builder; free to self-host. | Dify Open Source License | 2026-12-16 |
 | [Exa](https://awesome-free-ai.yanstd.dev/s/exa/) | Free Starter plan gives $10 in credits each month plus a one-time $10 bonus. |  | 2026-12-18 |
-| [Firecrawl](https://awesome-free-ai.yanstd.dev/s/firecrawl/) | Free plan scrapes 1,000 pages or runs 500 searches per month with two concurrent requests. |  | 2026-12-18 |
+| [Firecrawl](https://awesome-free-ai.yanstd.dev/s/firecrawl/) | Free plan scrapes 1,000 pages or runs 500 searches per month with two concurrent requests. |  | 2026-12-26 |
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
 | [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4,000 free search queries for new users. |  | 2026-12-18 |

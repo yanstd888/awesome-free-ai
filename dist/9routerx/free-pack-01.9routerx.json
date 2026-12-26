@@ -9,7 +9,7 @@
       "models": "free",
       "prefix": "100milionseek",
       "name": "100milionseek",
-      "note": "OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. Limits: 100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output. Signup: https://100milionseek.t",
+      "note": "OpenAI-compatible DeepSeek V4.1 Flash API with 100 million free tokens at sign-up. Limits: 100M tokens once, no refill; 5 concurrent; 198K input, 64K output. Signup: https://100milionseek.top/signup?r",
       "type": "openai-compatible",
       "apiType": "chat"
     },
@@ -33,7 +33,7 @@
       "models": "free",
       "prefix": "aihubmix",
       "name": "AIHubMix",
-      "note": "41 free models; 10 trial calls, then daily quotas after a one-time $1 top-up. Limits: 10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day. Signup: https://aihubmix.com/",
+      "note": "42 free models; 10 trial calls, then daily quotas after a one-time $1 top-up. Limits: 10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day. Signup: https://aihubmix.com/",
       "type": "openai-compatible",
       "apiType": "chat"
     },

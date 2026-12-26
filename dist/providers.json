@@ -14,16 +14,17 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "trial",
-      "limits": "100M tokens once, no refill; 5 req/min; 5 concurrent; 198K input, 64K output",
+      "limits": "100M tokens once, no refill; 5 concurrent; 198K input, 64K output",
       "requires": {
         "account": true,
         "credit_card": false,
-        "phone": null
+        "phone": null,
+        "other": "Linked GitHub or Telegram account"
       },
       "tos": "caution",
       "data_use": "Prompts and responses may be used to improve the service and build AI training datasets, shared with third parties after identifiers are removed; kept up to 90 days.",
       "status": "active",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "aethercomputee",
@@ -133,7 +134,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "aion-labs",
@@ -355,7 +356,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "bazaarlink",
@@ -377,7 +378,7 @@
       "tos": "caution",
       "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
       "status": "active",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "blockrun",
@@ -434,7 +435,7 @@
       "keyless": false,
       "ninerouterx_id": "cerebras",
       "free_type": "trial",
-      "limits": "Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM",
+      "limits": "Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap",
       "requires": {
         "account": true,
         "credit_card": null,
@@ -444,7 +445,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "cheapllm",
@@ -488,7 +489,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "cloudflare-workers-ai",
@@ -598,7 +599,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "free-ai",
@@ -620,7 +621,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-19"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "freeinference",
@@ -730,7 +731,7 @@
       "tos": "ok",
       "data_use": "Prompts and completions are processed transiently and are not used to train models, per the privacy policy.",
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "groq",
@@ -885,7 +886,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "kado",
@@ -995,7 +996,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "meganova",
@@ -1281,7 +1282,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "opencode-zen",
@@ -1325,7 +1326,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "opentyphoon",
@@ -1458,7 +1459,7 @@
       "tos": "ok",
       "data_use": "Plugsky does not use prompts, completions, or RAG documents to train models; free-tier failover providers may keep short-lived abuse logs.",
       "status": "active",
-      "last_verified": "2026-12-17"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "pollinations-text",
@@ -1524,7 +1525,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "replicate",
@@ -1549,28 +1550,6 @@
       "last_verified": "2026-12-19"
     },
     {
-      "id": "requesty",
-      "name": "Requesty",
-      "url": "https://requesty.ai/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/",
-      "signup_url": null,
-      "base_url": "https://router.requesty.ai/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "permanent",
-      "limits": "Not published; daily request limit per organization; no token charges",
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": null,
-      "status": "active",
-      "last_verified": "2026-12-18"
-    },
-    {
       "id": "routeway",
       "name": "Routeway",
       "url": "https://routeway.ai/",
@@ -1590,7 +1569,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "sail-research",
@@ -1632,7 +1611,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-21"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "scaleway-generative-apis",
@@ -1650,7 +1629,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "sea-lion",
@@ -1707,7 +1686,7 @@
       "keyless": false,
       "ninerouterx_id": "siliconflow",
       "free_type": "permanent",
-      "limits": "Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
+      "limits": "Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -1717,7 +1696,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "simplellm",
@@ -1871,7 +1850,7 @@
       "tos": "caution",
       "data_use": "Zero prompt logs.",
       "status": "active",
-      "last_verified": "2026-12-19"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "upstage",
@@ -2065,7 +2044,7 @@
       "tos": "caution",
       "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
       "status": "changed",
-      "last_verified": "2026-12-25"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "llm-kiwi",
@@ -2088,6 +2067,28 @@
       "data_use": null,
       "status": "changed",
       "last_verified": "2026-12-25"
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty",
+      "url": "https://requesty.ai/",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/requesty/",
+      "signup_url": null,
+      "base_url": "https://router.requesty.ai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "changed",
+      "last_verified": "2026-12-26"
     },
     {
       "id": "friendli-ai",

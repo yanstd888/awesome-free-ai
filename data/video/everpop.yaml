@@ -2,9 +2,9 @@ id: everpop
 name: Everpop
 category: video
 url: https://everpop.app/
-summary: "AI video clipping that turns uploaded long videos and podcasts into captioned YouTube Shorts, Reels, and TikTok drafts with a free first video and one free video per month."
-free_type: freemium
-limits: "First video free (up to 3h, no credit card); then 1 free video/month with a small Everpop mark; free public YouTube Shorts checker at /verify"
+summary: "AI video clipping that turns uploaded long videos and podcasts into captioned Shorts and Reels, with a free first video and one free video each month."
+free_type: permanent
+limits: "First video free (no card); then 1 free video/month with a small mark; free public Shorts checker at /verify"
 access:
 - web
 requires:

@@ -12655,14 +12655,14 @@
       },
       "affiliation": "none",
       "tos": "ok",
-      "status": "unverified",
-      "last_verified": null,
+      "status": "active",
+      "last_verified": "2026-12-26",
       "added": "2026-12-22",
       "evidence": [
         {
           "url": "https://www.mooncatcherwire.com/agents/",
           "quote": "30 requests a minute, per IP 1,000 requests a day, per IP",
-          "checked": "2026-12-22"
+          "checked": "2026-12-26"
         }
       ],
       "display_status": "down",

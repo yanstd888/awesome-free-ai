@@ -28,7 +28,7 @@ AWESOME FREE AI                           2026-12-26
  20  Applications de chat                      $0.00
  36  Agents de code et IDE                     $0.00
  22  Génération d'images                       $0.00
- 14  Génération de vidéos                      $0.00
+ 16  Génération de vidéos                      $0.00
  23  Audio                                     $0.00
  15  Embeddings et RAG                         $0.00
   6  GPU et notebooks                          $0.00
@@ -38,8 +38,8 @@ AWESOME FREE AI                           2026-12-26
   7  Héberger des apps IA                      $0.00
  10  Passerelles et routeurs                   $0.00
 ----------------------------------------------------
-300  services, chacun avec une source
-280  vérifiés par une personne
+302  services, chacun avec une source
+282  vérifiés par une personne
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Chercher sur le site
 
-Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 300 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
+Le [site](https://awesome-free-ai.yanstd.dev/) regroupe les 302 services sur une page. Cherchez par nom, modèle ou tâche, et filtrez par sans carte bancaire, sans inscription, compatible OpenAI ou intégré à 9RouterX. Chaque service a sa propre page avec les limites, le piège et la source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Recherche de « video » sur le site Awesome Free AI, puis ouverture de la catégorie agents de code" width="100%"></a>
 
@@ -299,7 +299,7 @@ Créez et modifiez des images gratuitement, dans le navigateur, par API ou sur v
 
 ## Génération de vidéos
 
-Crédits vidéo gratuits quotidiens ou mensuels, essais uniques et modèles ouverts. 14 services. 12 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/video/).
+Crédits vidéo gratuits quotidiens ou mensuels, essais uniques et modèles ouverts. 16 services. 14 vérifiés par une personne. [Comparer sur le site](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Service | Ce qui est gratuit | Limites | Prérequis | Vérifié |
 | --- | --- | --- | --- | --- |
@@ -307,12 +307,14 @@ Crédits vidéo gratuits quotidiens ou mensuels, essais uniques et modèles ouve
 | [Dreamina video](https://awesome-free-ai.yanstd.dev/s/dreamina-video/) | Free daily credits for AI image and video generation; no upfront payment. | non publié | non précisé | 2026-12-16 |
 | [Google Flow](https://awesome-free-ai.yanstd.dev/s/google-flow/) | Free of charge plan with a Google Account; paid Google AI subscriptions add features. | non publié | non précisé | 2026-12-16 |
 | [Hailuo AI](https://awesome-free-ai.yanstd.dev/s/hailuo/) | AI video generator with new-user free credits and paid credit packs. | New-user free credits; amount not published | non précisé | 2026-12-16 |
+| [Headbop Maker](https://awesome-free-ai.yanstd.dev/s/headbop-maker/) | Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up. | 1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account | sans inscription | 2026-12-26 |
 | [Kling AI](https://awesome-free-ai.yanstd.dev/s/kling/) | AI video generator with 3 free uses per day; subscribers get extra daily credits. | 3 free uses per day; paid credits for more | non précisé | 2026-12-16 |
 | [LTX-Video](https://awesome-free-ai.yanstd.dev/s/ltx-video/) | Open-weight real-time video generation model; free to run locally. | non publié |  | 2026-12-16 |
 | [Magic Hour Image-to-Video](https://awesome-free-ai.yanstd.dev/s/magic-hour/) | Guest image-to-video tool: free 3-second 480p clips with audio and a watermark, 3 generations per day. | 3-second 480p MP4 with audio and watermark; 3 free generations per day shared across video and audio tools | sans inscription | 2026-12-16 |
 | [Pika](https://awesome-free-ai.yanstd.dev/s/pika/) | Free plan includes all models and no watermark; commercial license is paid-only. | Free plan: no watermark; no commercial license; no monthly credits listed | non précisé | 2026-12-16 |
 | [PixVerse](https://awesome-free-ai.yanstd.dev/s/pixverse/) | Free daily video credits of 60 on sign-up and 30 each day. | 60 sign-up credits; 30 free credits/day; 540p with watermark | non précisé | 2026-12-16 |
 | [Runway](https://awesome-free-ai.yanstd.dev/s/runway/) | One-time 125 free credits that do not expire; no credit card required. | 125 one-time credits | sans carte | 2026-12-16 |
+| [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | non précisé | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | non précisé | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | non publié |  | 2026-12-16 |
 | [ClipReap](https://awesome-free-ai.yanstd.dev/s/clipreap/) | Browser-based AI video clipper for YouTube, Twitch VODs, and uploads with guest preview and 15 free account minutes. | Guest preview: 1 video/day (<=15 min, where available); sign in for 1 free 720p clip/video; 15 free minutes once where available | sans carte | pas encore |

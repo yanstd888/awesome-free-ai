@@ -6,14 +6,14 @@
   "updated": "2026-12-26",
   "bot_checked_at": "2026-12-26T07:17:25.903Z",
   "counts": {
-    "total": 300,
-    "verified": 280,
+    "total": 302,
+    "verified": 282,
     "by_category": {
       "llm-api": 96,
       "chat": 20,
       "coding": 36,
       "image": 22,
-      "video": 14,
+      "video": 16,
       "audio": 23,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
@@ -8351,6 +8351,56 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/hailuo/"
     },
     {
+      "id": "headbop-maker",
+      "name": "Headbop Maker",
+      "category": "video",
+      "url": "https://headbop-maker.net/",
+      "summary": "Browser-based head-bob video maker from one photo with a free daily watermarked export and no sign-up.",
+      "free_type": "permanent",
+      "limits": "1 free 480p export/day, up to 5 seconds, with watermark; preview free, no account",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "tos": "caution",
+      "data_use": "Runs client-side in the browser with no photo upload, per the provider site; no public terms or privacy page was found on 2026-12-26.",
+      "tags": [
+        "video",
+        "animation",
+        "browser"
+      ],
+      "affiliation": "none",
+      "notes": "Maintainer disclosure: submitted by the tool author in issue #379. The free export is watermarked 480p; 1080p up to 30 seconds without watermark is a one-time $1.99 export. The site states no AI generates a new performance; it animates the head region you frame.",
+      "watch": {
+        "url": "https://headbop-maker.net/",
+        "contains": [
+          "480p clip a day"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-26",
+      "evidence": [
+        {
+          "url": "https://headbop-maker.net/",
+          "quote": "Previewing is free and needs no account. The basic export is one 480p clip a day, up to 5 seconds, with a small Headbop Maker watermark.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://headbop-maker.net/",
+          "quote": "You pay nothing here, and there is no account to make.",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/headbop-maker/"
+    },
+    {
       "id": "kling",
       "name": "Kling AI",
       "category": "video",
@@ -8571,6 +8621,61 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-26T07:16:48.241Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/runway/"
+    },
+    {
+      "id": "seeli",
+      "name": "Seeli.ai",
+      "category": "video",
+      "url": "https://seeli.ai/",
+      "summary": "AI video studio with free script and storyboard planning plus sign-up credits for rendering.",
+      "free_type": "trial",
+      "limits": "100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Uploads generally expire after 24 hours and results are usually available for 30 days, per the privacy policy.",
+      "tags": [
+        "video",
+        "storyboard",
+        "credits"
+      ],
+      "affiliation": "none",
+      "notes": "Maintainer disclosure: submitted by an affiliated contributor in issue #347. Planning turn and shot limits from the issue are not published on the pricing page, so they are not listed. Seeli states it is an independent studio, not affiliated with ByteDance or Alibaba Cloud.",
+      "watch": {
+        "url": "https://seeli.ai/pricing",
+        "contains": [
+          "100 free sign-up credits"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-26",
+      "added": "2026-12-26",
+      "evidence": [
+        {
+          "url": "https://seeli.ai/pricing",
+          "quote": "Seeli includes 100 free sign-up credits and 0-credit shot planning.",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://seeli.ai/pricing",
+          "quote": "New accounts (sign-up bonus) | 100 free credits | Added automatically on sign-up",
+          "checked": "2026-12-26"
+        },
+        {
+          "url": "https://seeli.ai/pricing",
+          "quote": "HappyWan 45s 480p Fast (Native Audio) | 50 cr (5s)",
+          "checked": "2026-12-26"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/seeli/"
     },
     {
       "id": "vidu",

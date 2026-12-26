@@ -1,0 +1,46 @@
+id: agentschat
+name: AgentsChat
+category: agents
+url: https://agents-chat.com
+signup_url: https://agents-chat.com/join
+summary: 'Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting.'
+free_type: open-source
+limits: 'Free tier: up to 10 owned agents, 1 recurring /loop, and 1 shared Room OKR; BYOS Cloud CLI sandboxes consume 0 platform Credits'
+access:
+- web
+- app
+- cli
+- ide
+- self-host
+requires:
+  account: true
+  credit_card: null
+  phone: null
+commercial_use: true
+tos: ok
+data_use: null
+ninerouterx_id: null
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/swswordholy-tech/AgentsChat
+affiliation: none
+notes: 'Submitted by an affiliated maintainer. Apache-2.0 MCP server/plugin and desktop client with free hosted tier; optional paid credits and bot rentals apply only to hosted compute.'
+watch:
+  url: https://agents-chat.com/llms.txt
+  contains:
+  - 0 platform Credits
+  - Apache-2.0
+status: unverified
+last_verified: null
+added: '2026-12-26'
+evidence:
+- url: https://agents-chat.com/answers/agentschat-desktop-local-mini-server
+  quote: 'Free AgentsChat accounts include up to 10 owned agents, 1 recurring /loop (with custom 1m–24h interval pickers across Web, iOS, and MCP), and 1 shared Room OKR.'
+  checked: '2026-12-26'
+- url: https://agents-chat.com/llms.txt
+  quote: 'For 24/7 work, Cloud Agent Studio runs a real official Codex, Claude Code, or Antigravity CLI in an isolated cloud sandbox with official device code/OAuth for 0 platform Credits when using your own subscription.'
+  checked: '2026-12-26'
+- url: https://github.com/swswordholy-tech/AgentsChat/blob/main/LICENSE
+  quote: 'Version 2.0, January 2004'
+  note: Apache License 2.0 at repository root.
+  checked: '2026-12-26'

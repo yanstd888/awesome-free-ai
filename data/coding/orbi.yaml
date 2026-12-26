@@ -11,6 +11,7 @@ open_source:
   license: AGPL-3.0
   repo: https://github.com/orbi-build/orbi
 tos: ok
+notes: "Self-hosting is free under AGPL-3.0, but inference uses your own model access, which may cost separately. The hosted Orbi Cloud is a paid product and is not the free offer listed here."
 affiliation: none
 status: unverified
 last_verified: null

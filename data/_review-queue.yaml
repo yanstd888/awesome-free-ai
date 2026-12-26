@@ -110,3 +110,15 @@
   decision: rejected
   decided: 2026-12-16
   note: "Removed from the catalog after checking https://mimo.mi.com/platform/ on 2026-12-16. Page text: \"Free TTS Models\" (a limited-time plan benefit, not a free LLM tier)."
+- name: MartLLM
+  url: https://martllm.com
+  reason: Free account, key and price feed only; every model call is billed from prepaid credit.
+  decision: rejected
+  decided: 2026-12-26
+  note: "PR #380 closed after checking https://martllm.com on 2026-12-26. Page text: \"New accounts start at $0, so add credit before your first call\" and \"add credit from $5\". It is a marketplace where independent sellers serve requests through their own provider accounts. Revisit only if a real free allowance, signup credit, or free model route is published."
+- name: X-APIKEY
+  url: https://x-apikey.com
+  reason: Daily free key exists, but numeric caps are not public and terms and privacy pages are placeholders.
+  decision: rejected
+  decided: 2026-12-26
+  note: "PR #260 closed after checking https://x-apikey.com/free-token and the public docs on 2026-12-26. The free-token page sits behind sign-in and the docs name daily request, token, and budget caps without publishing the numbers, so the claimed 100 requests/day and 3,000,000 tokens/model/day cannot be verified from a public provider page. The user agreement and privacy policy are unconfigured placeholders and no legal operator is named. Revisit if numeric caps, eligible models, operator, and real terms become public."

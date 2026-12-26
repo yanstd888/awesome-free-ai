@@ -3,9 +3,10 @@ name: MartLLM
 category: gateways
 url: https://martllm.com
 signup_url: https://martllm.com
-summary: Free account and API key over 1,400 models on one OpenAI-compatible endpoint, with a keyless public catalog; calls are billed from prepaid credit.
-free_type: permanent
+summary: Free account, API key and keyless per-model price feed over 1,400 models on one OpenAI-compatible endpoint; each call is then billed from prepaid credit.
+free_type: trial
 limits: null
+notes: Paid calls from prepaid credit, $5 minimum top-up; the account, the key and the price feed cost nothing. POST /v1/quote prices a request free before it runs.
 access:
 - api
 requires:

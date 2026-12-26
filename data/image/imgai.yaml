@@ -11,7 +11,7 @@ requires:
   account: true
   credit_card: null
   phone: null
-affiliation: contributor
+affiliation: none
 tos: ok
 notes: "Submitted by an affiliated contributor. Credits never expire; featured-work credits are paid accounts only. Card and phone requirements are not stated on the pricing page."
 status: active

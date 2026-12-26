@@ -1,0 +1,26 @@
+id: imgai
+name: ImgAI
+category: image
+url: https://imgai.ai/
+summary: Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance.
+free_type: credits
+limits: 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits
+access:
+- web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+affiliation: none
+tos: ok
+notes: "Submitted by an affiliated contributor. Credits never expire; featured-work credits are paid accounts only. Card and phone requirements are not stated on the pricing page."
+status: active
+last_verified: '2026-12-26'
+added: '2026-12-26'
+evidence:
+- url: https://imgai.ai/pricing
+  quote: "Eligible first-time users get 50 credits. Signing up again doesn't earn another bonus."
+  checked: '2026-12-26'
+- url: https://imgai.ai/pricing
+  quote: "Daily check-in: 5 to 30 credits a day, 100 over 7 days."
+  checked: '2026-12-26'

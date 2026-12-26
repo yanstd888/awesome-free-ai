@@ -23,16 +23,16 @@ tos: ok
 affiliation: none
 status: active
 status_since: '2026-12-16'
-last_verified: '2026-12-19'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
 - url: https://free.ai/
   quote: "30,000 tokens/day, free forever"
-  checked: '2026-12-19'
+  checked: '2026-12-26'
 - url: https://free.ai/api/
   quote: Covered by your free daily token pool.
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://free.ai/api/
   quote: https://api.free.ai/v1
   note: OpenAI-compatible base URL.
-  checked: '2026-12-16'
+  checked: '2026-12-26'

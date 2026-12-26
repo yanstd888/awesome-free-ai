@@ -7,7 +7,7 @@ summary_i18n:
   id: "API inferensi dengan kredit uji coba gratis $5 dan batas laju berbasis token."
   zh-CN: "推理 API，提供 5 美元试用额度，并按 token 限速。"
 free_type: trial
-limits: Free Trial, 1M tokens/day per model; 5-15 RPM, 30K TPM
+limits: Free Trial $5 credit expires in 30 days; most models 1M tokens/day, 5-15 RPM, 30K TPM; qwen-3.8-27b 300 RPM, 150K TPM, no daily cap
 access:
 - api
 requires:
@@ -26,14 +26,14 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-20'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
 - url: https://inference-docs.cerebras.ai/support/rate-limits
   quote: These limits apply while you use the $5 in Free Trial credits. Model RPM Uncached TPM Total TPM TPH TPD inkling-2-small1 15 30K 150K 1M 1M gpt-oss-120b 5 30K 90K 1M 1M
-  checked: '2026-12-20'
+  checked: '2026-12-26'
 - url: https://inference-docs.cerebras.ai/support/rate-limits
   quote: after adding a verified payment method
-  checked: '2026-12-20'
+  checked: '2026-12-26'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

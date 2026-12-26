@@ -19,9 +19,9 @@ watch:
   contains: ["$0.20 in trial credit"]
 status: changed
 status_since: '2026-12-25'
-last_verified: '2026-12-25'
+last_verified: '2026-12-26'
 added: '2026-12-19'
 evidence:
   - url: https://bf16.ai/
     quote: "Eligible new accounts get $0.20 in trial credit once the email address is verified. It is valid for 30 days."
-    checked: '2026-12-25'
+    checked: '2026-12-26'

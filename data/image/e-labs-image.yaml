@@ -25,19 +25,19 @@ watch:
   url: https://www.elabsai.com/features/free-ai-image-generator/
   contains:
     - 5 free images a day
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-26'
 added: '2026-12-24'
 evidence:
   - url: https://www.elabsai.com/features/free-ai-image-generator/
     quote: Sign in to make 5 free AI images a day with FLUX.1 Schnell while the daily free pool lasts.
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   - url: https://www.elabsai.com/features/free-ai-image-generator/
     quote: Resets at midnight UTC
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   - url: https://www.elabsai.com/pricing
     quote: No card needed.
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   - url: https://www.elabsai.com/privacy
     quote: Model providers have different retention and training practices
-    checked: '2026-12-24'
+    checked: '2026-12-26'

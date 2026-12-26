@@ -27,19 +27,19 @@ watch:
   url: https://alook.ai/pricing
   contains: [3 agents, 1 machine]
 status: active
-last_verified: '2026-12-24'
+last_verified: '2026-12-26'
 added: '2026-12-24'
 evidence:
 - url: https://alook.ai/pricing
   quote: 'People and rooms are always free. Pay only for more AI agents or machines — zero token markup.'
-  checked: '2026-12-24'
+  checked: '2026-12-26'
 - url: https://alook.ai/pricing
   quote: 'Free ($0) gives 3 agents / 1 machine'
   note: Pricing FAQ; unlimited servers and human members are also free.
-  checked: '2026-12-24'
+  checked: '2026-12-26'
 - url: https://alook.ai/terms
   quote: 'does not give us ownership of your content or permission to sell it, use it to train models, or use it for unrelated marketing'
-  checked: '2026-12-24'
+  checked: '2026-12-26'
 - url: https://github.com/alookai/alook
   quote: 'Apache-2.0 open source with zero feature locks'
-  checked: '2026-12-24'
+  checked: '2026-12-26'

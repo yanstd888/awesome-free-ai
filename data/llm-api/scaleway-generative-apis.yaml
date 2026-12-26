@@ -16,15 +16,15 @@ api:
   keyless: false
 ninerouterx_id: scaleway
 watch:
-  url: "https://www.scaleway.com/en/generative-apis/"
+  url: "https://www.scaleway.com/en/pricing/model-as-a-service/"
   contains: ["1,000,000 tokens"]
 tos: ok
 affiliation: none
-notes: 1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-16).
+notes: 1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-26).
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
-- url: https://www.scaleway.com/en/generative-apis/
-  quote: Enjoy a free tier of 1,000,000 tokens. Every new customer gets 1,000,000 free tokens—start paying only from the 1,000,001st token.
-  checked: '2026-12-16'
+- url: https://www.scaleway.com/en/pricing/model-as-a-service/
+  quote: You benefit from a free tier on the first 1,000,000 tokens. You'll be charged from token number 1,000,001.
+  checked: '2026-12-26'

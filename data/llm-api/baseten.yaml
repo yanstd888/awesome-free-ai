@@ -21,11 +21,11 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
 - url: https://docs.baseten.co/organization/billing
   quote: New workspaces receive credits for testing and deployment.
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

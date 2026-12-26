@@ -6,12 +6,12 @@ summary: Free models through one OpenAI-compatible gateway, with daily request l
 summary_i18n:
   id: Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi.
 free_type: permanent
-limits: Not published; daily request limit per organization; no token charges
+limits: 200 requests/day, 20/minute per new organization; 1,000/day, 60/minute for paying organizations; no token charges
 access:
 - api
 requires:
   account: true
-  credit_card: null
+  credit_card: false
   phone: null
 api:
   openai_compatible: true
@@ -25,11 +25,11 @@ watch:
   url: https://docs.requesty.ai/features/free-models
   contains:
   - no token charges
-status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+status: changed
+status_since: '2026-12-26'
+last_verified: '2026-12-26'
 added: '2026-12-18'
 evidence:
 - url: https://docs.requesty.ai/features/free-models
   quote: Models available at no cost through the Requesty gateway, with daily request limits per organization
-  checked: '2026-12-18'
+  checked: '2026-12-26'

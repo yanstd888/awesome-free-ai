@@ -1,0 +1,37 @@
+id: martllm
+name: MartLLM
+category: gateways
+url: https://martllm.com
+signup_url: https://martllm.com
+summary: Free account and API key over 1,400 models on one OpenAI-compatible endpoint, with a keyless public catalog; calls are billed from prepaid credit.
+free_type: permanent
+limits: null
+access:
+- api
+requires:
+  account: true
+  credit_card: null
+  phone: null
+api:
+  openai_compatible: true
+  base_url: https://api.martllm.com/v1
+  keyless: false
+  models_endpoint_public: true
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+watch:
+  url: https://martllm.com/llm-api-pricing
+  contains: ["MartLLM"]
+status: unverified
+last_verified: null
+added: '2026-12-26'
+evidence:
+- url: https://martllm.com
+  quote: "Free account and API key, pay-as-you-go from $5 of credit. No monthly fee."
+  checked: '2026-12-26'
+- url: https://api.martllm.com/v1/models?type=chat
+  quote: "200 without an API key"
+  checked: '2026-12-26'

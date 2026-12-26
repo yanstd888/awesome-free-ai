@@ -1,0 +1,23 @@
+id: everpop
+name: Everpop
+category: video
+url: https://everpop.app/
+summary: "AI video clipping that turns uploaded long videos and podcasts into captioned YouTube Shorts, Reels, and TikTok drafts with a free first video and one free video per month."
+free_type: freemium
+limits: "First video free (up to 3h, no credit card); then 1 free video/month with a small Everpop mark; free public YouTube Shorts checker at /verify"
+access:
+- web
+requires:
+  account: true
+  credit_card: false
+  phone: false
+tos: ok
+affiliation: none
+status: active
+last_verified: '2026-12-26'
+added: '2026-12-26'
+notes: "Submitted by an affiliated contributor. Verified live on everpop.app/pricing on 2026-12-26: first video free with no card, then one free video per month with a small Everpop mark; /verify Shorts checker and /safe-zone tools require no account."
+evidence:
+- url: https://everpop.app/pricing
+  quote: "First video on us · no card · paid plans remove the Everpop mark. Then one free video a month, with a small Everpop mark."
+  checked: '2026-12-26'

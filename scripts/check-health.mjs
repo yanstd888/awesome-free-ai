@@ -77,7 +77,7 @@ async function check(e) {
   result.url = { code: site.code, kind: site.kind, ...(site.error ? { error: site.error } : {}) };
   let failed = site.kind === 'error';
 
-  if (e.api?.base_url && (e.api.keyless || e.api.models_endpoint_public)) {
+  if (e.api?.base_url && e.api.openai_compatible && (e.api.keyless || e.api.models_endpoint_public)) {
     const models = await getWithRetry(e.api.base_url.replace(/\/+$/, '') + '/models');
     result.api = { code: models.code, kind: models.kind, ...(models.error ? { error: models.error } : {}) };
     if (models.kind === 'error') failed = true;

@@ -27,19 +27,19 @@ watch:
   url: https://cv.cm/en/ai-image-generator/
   contains:
     - no daily limit
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-26'
 added: '2026-12-24'
 evidence:
   - url: https://cv.cm/en/ai-image-generator/
     quote: 'Free, no account, no daily limit and no watermark: the work runs on your own device, so there is no server cost to charge for.'
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   - url: https://cv.cm/en/ai-image-generator/
     quote: 'Janus-Pro-1B, an open model from DeepSeek, reads your text and draws a 384 × 384 picture token by token. Real-ESRGAN can then enlarge it to 768 or 1536 px.'
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   - url: https://cv.cm/en/ai-image-generator/
     quote: The model downloads once (about 1.5 GB) and is kept in your browser.
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   - url: https://cv.cm/en/ai-image-generator/
     quote: Yes. The DeepSeek Model License allows commercial use.
-    checked: '2026-12-24'
+    checked: '2026-12-26'

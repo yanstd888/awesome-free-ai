@@ -2,9 +2,9 @@ id: aihubmix
 name: AIHubMix
 category: llm-api
 url: https://aihubmix.com/
-summary: 41 free models; 10 trial calls, then daily quotas after a one-time $1 top-up.
+summary: 42 free models; 10 trial calls, then daily quotas after a one-time $1 top-up.
 summary_i18n:
-  id: 41 model gratis; 10 panggilan uji, lalu kuota harian setelah top-up $1 sekali.
+  id: 42 model gratis; 10 panggilan uji, lalu kuota harian setelah top-up $1 sekali.
 free_type: trial
 limits: '10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day'
 access:
@@ -27,9 +27,9 @@ watch:
   - 10 trial calls
 status: active
 status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2026-12-26'
 added: '2026-12-18'
 evidence:
 - url: https://aihubmix.com/models/free
   quote: Every account starts with 10 trial calls, no credit card
-  checked: '2026-12-18'
+  checked: '2026-12-26'

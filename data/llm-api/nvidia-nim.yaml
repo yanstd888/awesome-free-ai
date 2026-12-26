@@ -21,16 +21,16 @@ api:
   keyless: false
 ninerouterx_id: nvidia
 watch:
-  url: "https://build.nvidia.com/explore/discover"
-  contains: ["Free serverless APIs"]
+  url: "https://build.nvidia.com"
+  contains: ["Free inference with leading models"]
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
-- url: https://build.nvidia.com/explore/discover
-  quote: Free serverless APIs for development
-  checked: '2026-12-16'
+- url: https://build.nvidia.com
+  quote: Free inference with leading models
+  checked: '2026-12-26'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

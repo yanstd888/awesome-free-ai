@@ -22,9 +22,9 @@ watch:
   - 50 requests and 200K tokens per day
 status: active
 status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2026-12-26'
 added: '2026-12-18'
 evidence:
 - url: https://clod.io/pricing
   quote: 'Free text models: 50 requests and 200K tokens per day'
-  checked: '2026-12-18'
+  checked: '2026-12-26'

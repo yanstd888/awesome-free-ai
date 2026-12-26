@@ -26,23 +26,23 @@ watch:
   contains:
     - 4 welcome credits
     - without signing up
-status: unverified
-last_verified: null
+status: active
+last_verified: '2026-12-26'
 added: '2026-12-21'
 evidence:
   - url: https://tattoostencilonline.com/pricing
     quote: "Use unlimited free local stencil tools, lettering, all 124 templates, Virtual Skin Try-On, PNG and single-sheet 1:1 calibrated PDF exports in the Tattoo Stencil Studio without signing up."
     note: Pricing page documenting the zero-signup local stencil tools.
-    checked: '2026-12-21'
+    checked: '2026-12-26'
   - url: https://tattoostencilonline.com/pricing
     quote: "Sign in free for up to 4 welcome credits"
     note: Four welcome credits on free sign-up.
-    checked: '2026-12-21'
+    checked: '2026-12-26'
   - url: https://tattoostencilonline.com/privacy
     quote: "image decoding, shadow suppression, XDoG edge extraction, own-photo Virtual Skin Try-On, watermark-free PNG downloads, and single-page 1:1 calibrated PDF generation execute locally inside your browser's memory"
     note: Privacy policy confirming local processing.
-    checked: '2026-12-21'
+    checked: '2026-12-26'
   - url: https://tattoostencilonline.com/privacy
     quote: "After you opt in and start a request, your chosen reference image is uploaded over an encrypted connection. Temporary AI processing files expire within 24 hours."
     note: Optional AI upload is opt-in and temporary.
-    checked: '2026-12-21'
+    checked: '2026-12-26'

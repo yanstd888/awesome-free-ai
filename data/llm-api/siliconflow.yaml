@@ -7,7 +7,7 @@ summary_i18n:
   id: "Model gratis permanen di dalam katalog 100+ model yang sebagian besar berbayar."
   zh-CN: "在 100 多个模型、以付费为主的目录中提供永久免费模型。"
 free_type: permanent
-limits: Selected models are free (e.g. GLM-Z1-9B-0414, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token
+limits: Selected models are free (e.g. Xing4.0-29B, Hunyuan-MT-7B, PaddleOCR-VL-1.5, bge-m3); paid models are per-token
 signup_url: https://cloud.siliconflow.cn/account/ak
 access:
 - api
@@ -26,16 +26,16 @@ watch:
   contains: ["免费"]
 tos: ok
 affiliation: none
-notes: Pricing page lists selected models at no charge (checked 2026-12-16).
+notes: Pricing page lists selected models at no charge (checked 2026-12-26).
 status: active
 status_since: '2026-12-16'
-last_verified: '2026-12-16'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
 - url: https://siliconflow.cn/pricing
   quote: Hunyuan-MT-7B 免费 免费
   note: Free model in the pricing table.
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://docs.siliconflow.cn/
-  note: Official docs checked (checked 2026-12-16)
-  checked: '2026-12-16'
+  note: Official docs checked (checked 2026-12-26)
+  checked: '2026-12-26'

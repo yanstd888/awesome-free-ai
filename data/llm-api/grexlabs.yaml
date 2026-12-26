@@ -29,18 +29,18 @@ data_use: Prompts and completions are processed transiently and are not used to 
 affiliation: none
 notes: The free plan says unlimited, but the FAQ and terms set per-IP and per-key daily caps.
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
 - url: https://www.grexlabs.in/docs
   quote: "Base URL: https://www.grexlabs.in/api/v1"
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://www.grexlabs.in/faq
   quote: "keyless IPs get 60 requests per minute, 20 per 10 seconds and 100 per day"
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://www.grexlabs.in/terms
   quote: "Free tier accounts are limited to 1,000 requests per day per API key."
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://www.grexlabs.in/privacy
   quote: "We do not use your prompts to train machine-learning models."
-  checked: '2026-12-16'
+  checked: '2026-12-26'

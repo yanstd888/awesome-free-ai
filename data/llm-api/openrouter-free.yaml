@@ -28,11 +28,11 @@ ninerouterx_id: openrouter
 affiliation: none
 notes: Free model lineup and rate limits change; check each model's data policy.
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
 - url: https://openrouter.ai/docs/api_reference/limits
   quote: Credits purchased (all time) Requests per minute Requests per day Less than 10 20 50 At least 10 20 1000
-  checked: '2026-12-16'
+  checked: '2026-12-26'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

@@ -25,18 +25,18 @@ watch:
   url: https://plugsky.com/docs
   contains: ["rolling 5-hour window", "21 requests / 10,417 tokens"]
 status: active
-last_verified: '2026-12-17'
+last_verified: '2026-12-26'
 added: '2026-12-16'
 evidence:
   - url: https://plugsky.com/docs
     quote: "The Free plan uses a **rolling 5-hour window**, not a fixed midnight reset."
-    checked: '2026-12-17'
+    checked: '2026-12-26'
   - url: https://plugsky.com/docs
     quote: "1 concurrent, 30 RPM, 32K input / 2K output, no agents."
-    checked: '2026-12-17'
+    checked: '2026-12-26'
   - url: https://plugsky.com/docs
     quote: "https://api.plugsky.com/v1"
-    checked: '2026-12-16'
+    checked: '2026-12-26'
   - url: https://plugsky.com/legal/privacy
     quote: "We do not use your prompts, completions, or uploaded documents to train any AI model."
-    checked: '2026-12-16'
+    checked: '2026-12-26'

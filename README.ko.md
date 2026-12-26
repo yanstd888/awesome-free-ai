@@ -22,7 +22,7 @@
 ## 영수증
 
 ```text
-AWESOME FREE AI                           2026-12-25
+AWESOME FREE AI                           2026-12-26
 ----------------------------------------------------
  96  LLM API                                   $0.00
  20  채팅 앱                                   $0.00
@@ -464,8 +464,8 @@ npm install -g 9routerx && 9routerx
 | [WebScraping.AI](https://awesome-free-ai.yanstd.dev/s/webscraping-ai/) | Web scraping API with 2,000 free API credits each month and proxy handling. |  | 2026-12-19 |
 | [Windmill](https://awesome-free-ai.yanstd.dev/s/windmill/) | Workflow automation platform with a $0 self-hosted plan and no execution cap. |  | 2026-12-19 |
 | [XFeedAPI](https://awesome-free-ai.yanstd.dev/s/xfeedapi/) | Public X search and timeline API with a hosted MCP server; new accounts get 5,000 trial credits for 14 days. |  | 2026-12-20 |
-| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 아직 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 아직 |
+| [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 중단 |
 
 <a id="hosting"></a>
 
@@ -549,4 +549,4 @@ YAML이 어렵나요? [서비스 제안](https://github.com/yanstd888/awesome-fr
 
 데이터: [CC0-1.0](data/LICENSE). 코드: [MIT](LICENSE).
 
-<sub>업데이트: 2026-12-25</sub>
+<sub>업데이트: 2026-12-26</sub>

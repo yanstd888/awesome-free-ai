@@ -2,11 +2,11 @@ id: cheapllm
 name: CheapLLM
 category: llm-api
 url: https://cheapllm.shop/
-summary: qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only.
+summary: No free tier; Qwen4 35B A3B and DeepSeek models are credit-only.
 summary_i18n:
-  id: qwen4-35b-a3b gratis tanpa batas per jam; model DeepSeek hanya pakai kredit.
+  id: Tidak ada tier gratis; model Qwen4 35B A3B dan DeepSeek hanya pakai kredit.
 free_type: permanent
-limits: 'qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context'
+limits: 'No free tier; credit only'
 access:
 - api
 requires:
@@ -20,16 +20,12 @@ api:
   models_endpoint_public: false
 affiliation: none
 tos: ok
-notes: 'Free requests are for your own use: no reselling, proxy or key pooling. Only the Qwen model is free.'
-watch:
-  url: https://cheapllm.shop/docs
-  contains:
-  - is free with no hourly limit and needs no credit
-status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+notes: 'Qwen4 35B A3B is now paid; the docs say credit only, no free tier.'
+status: dead
+status_since: '2026-12-27'
+last_verified: '2026-12-27'
 added: '2026-12-18'
 evidence:
 - url: https://cheapllm.shop/docs
-  quote: is free with no hourly limit and needs no credit
-  checked: '2026-12-18'
+  quote: 'Qwen4 35B A3B is now paid, not free: requests need credit at $0.04/M input and $0.30/M output (402 without credit).'
+  checked: '2026-12-27'

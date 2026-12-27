@@ -1,0 +1,46 @@
+id: hookreel
+name: HookReel
+category: audio
+url: https://hookreel.io/
+summary: 100% browser-local 60fps audio visualizer, synced lyric video maker, MP3-to-MP4 converter, and Spotify Canvas studio with unlimited free 720p exports.
+summary_i18n:
+  zh-CN: 100% 浏览器本地运行的 60fps 音频可视化、同步歌词视频、MP3 转 MP4 与 Spotify Canvas 制作工具，支持免登录无限免费导出 720p，音频不上传服务器。
+free_type: unlimited
+limits: "Unlimited free 720p exports (with small corner mark), no sign-up or credit card, max 120 MB / 10 min per local track; optional paid 1080p packs"
+access:
+  - web
+requires:
+  account: false
+  credit_card: false
+  phone: null
+tos: ok
+data_use: Audio files, cover images, and exported videos stay 100% in the browser (Web Audio API + Canvas 2D + MediaRecorder), are never uploaded, and are never used for AI training.
+tags:
+  - audio
+  - music
+  - visualizer
+  - lyric-video
+  - local-first
+affiliation: none
+notes: Maintainer disclosure — submitted by the tool author. Runs 100% locally in Chrome, Edge, Safari, and Firefox; unlimited free 720p exports with small corner mark and full commercial rights.
+watch:
+  url: https://hookreel.io/pricing
+  contains:
+    - Free forever. No credit card.
+    - Unlimited 720p clips with a small corner mark.
+status: active
+last_verified: '2026-12-27'
+added: '2026-12-27'
+evidence:
+  - url: https://hookreel.io/pricing
+    quote: "Free forever. No credit card. All 6 looks, 7 styles, and Auto-Hook Finder. Tap-to-Sync lyrics and free LRC/SRT files. Unlimited 720p clips with a small corner mark."
+    note: Pricing page documenting unlimited free 720p tier without signup or credit card.
+    checked: '2026-12-27'
+  - url: https://hookreel.io/privacy
+    quote: "Your audio files, cover images and exported videos stay 100% in your browser and are never uploaded to our servers."
+    note: Privacy policy confirming 100% browser-local processing with zero uploads.
+    checked: '2026-12-27'
+  - url: https://hookreel.io/privacy
+    quote: "We do not upload, store or train AI models on the audio files, cover art, lyrics or videos you create."
+    note: Privacy policy confirming zero AI training on user audio or video.
+    checked: '2026-12-27'

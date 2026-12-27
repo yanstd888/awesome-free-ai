@@ -1,0 +1,36 @@
+id: vortex
+name: Vortex by Mergestorm
+category: coding
+url: https://mergestorm.ai/ai-code-review
+summary: AI pull request review for GitHub with 40 free credits a month on public repos.
+free_type: credits
+limits: "40 credits/month (public reviews + Cyclone); private: 25-credit trial 14 days, then 10/month; 100 Surge CI minutes"
+access:
+- web
+- app
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: Code is sent to OpenAI, Anthropic and Google for review; no training unless Share Data is on. Review diffs are deleted 7 days after the review.
+ninerouterx_id: null
+affiliation: none
+notes: Submitted by a Mergestorm team member. GitHub App with read-only code access; credits cover Vortex reviews and Cyclone patches.
+watch:
+  url: https://mergestorm.ai/pricing
+  contains: ["40 monthly credits for public reviews"]
+status: active
+last_verified: '2026-12-27'
+added: '2026-12-27'
+evidence:
+- url: https://mergestorm.ai/pricing
+  quote: 40 monthly credits for public reviews and Cyclone patches in any repository, and 10 monthly credits for private reviews after a private trial of 25 credits for up to 14 days.
+  checked: '2026-12-27'
+- url: https://mergestorm.ai/pricing
+  quote: No card required.
+  checked: '2026-12-27'
+- url: https://mergestorm.ai/privacy
+  quote: Mergestorm does not train models on your code unless Share Data is on for your account.
+  checked: '2026-12-27'

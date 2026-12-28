@@ -8,7 +8,7 @@ tags: [social-media, marketing, automation]
 url: https://www.sofia-post.com/en
 limits: 4 posts per network/month; no time limit; all networks; no card; WhatsApp, API, Zapier, n8n, ChatGPT and Claude
 free_type: permanent
-access: [web]
+access: [web, api]
 requires:
   account: true
   credit_card: false

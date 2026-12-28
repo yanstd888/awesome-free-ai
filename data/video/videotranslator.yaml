@@ -21,11 +21,17 @@ added: '2026-12-28'
 notes: "Submitted by maintainer of VideoTranslator.org. Verified live on 2026-12-28: /tools/srt-translator (50/500 cues) and /tools converters are ongoing free; full-length video translation/dubbing beyond the 2-min preview uses pay-as-you-go credits from $2."
 evidence:
   - url: https://videotranslator.org/tools/srt-translator
-    quote: "Translate SRT, VTT & ASS subtitle files into 31 languages with context-aware AI & exact timestamps intact. Free 50 cues (no signup) or 500 with free account."
+    quote: "You can translate up to 50 subtitle cues without signing in, and up to 500 cues per file with a free account."
     checked: '2026-12-28'
   - url: https://videotranslator.org/
     quote: "Free 2-min preview before paying"
     checked: '2026-12-28'
   - url: https://videotranslator.org/plans
-    quote: "Interactive Demo — Review a complete translated project without signing in. $0 — No signup required"
+    quote: "Review a complete translated project without signing in."
+    checked: '2026-12-28'
+  - url: https://videotranslator.org/tools
+    quote: "All browser-based subtitle, audio and video format converters are free with no watermarks or signup"
+    checked: '2026-12-28'
+  - url: https://videotranslator.org/privacy-policy
+    quote: "Source videos, extracted audio, and generated voice tracks are deleted after 7 days, and exported videos after 3 days"
     checked: '2026-12-28'

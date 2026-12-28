@@ -1,0 +1,28 @@
+id: videotranslator
+name: VideoTranslator.org
+category: video
+url: https://videotranslator.org/
+signup_url: https://videotranslator.org/plans
+summary: "AI video subtitle translation and 31-language AI dubbing with a free 50-to-500-cue SRT translator, browser media converters, and 100 free signup credits."
+free_type: trial
+limits: "SRT/VTT/ASS translator: 50 cues no signup, 500 cues free account; video tasks: 100 free signup credits and 2-min previews (no card)"
+access:
+  - web
+requires:
+  account: false
+  credit_card: false
+  phone: false
+tos: ok
+data_use: "Browser converters under /tools run locally; uploaded videos and dubbing tracks are stored privately for 7 days and rendered MP4s for 3 days."
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-28'
+notes: "Submitted by maintainer of VideoTranslator.org. Verified live on 2026-12-28: /tools/srt-translator (50 cues no signup, 500 signed in), /demo (no signup), plus 100 signup credits and 2-min previews without a card."
+evidence:
+  - url: https://videotranslator.org/tools/srt-translator
+    quote: "Translate SRT, VTT & ASS subtitle files into 31 languages with context-aware AI & exact timestamps intact. Free 50 cues (no signup) or 500 with free account."
+    checked: '2026-12-28'
+  - url: https://videotranslator.org/plans
+    quote: "Interactive Demo — Review a complete translated project without signing in. $0 — No signup required"
+    checked: '2026-12-28'

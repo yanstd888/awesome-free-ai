@@ -3,9 +3,9 @@ name: VideoTranslator.org
 category: video
 url: https://videotranslator.org/
 signup_url: https://videotranslator.org/plans
-summary: "AI video subtitle translation and 31-language AI dubbing with a free 50-to-500-cue SRT translator, browser media converters, and 100 free signup credits."
-free_type: trial
-limits: "SRT/VTT/ASS translator: 50 cues no signup, 500 cues free account; video tasks: 100 free signup credits and 2-min previews (no card)"
+summary: "Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews."
+free_type: permanent
+limits: "SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free"
 access:
   - web
 requires:
@@ -18,10 +18,13 @@ affiliation: none
 status: unverified
 last_verified: null
 added: '2026-12-28'
-notes: "Submitted by maintainer of VideoTranslator.org. Verified live on 2026-12-28: /tools/srt-translator (50 cues no signup, 500 signed in), /demo (no signup), plus 100 signup credits and 2-min previews without a card."
+notes: "Submitted by maintainer of VideoTranslator.org. Verified live on 2026-12-28: /tools/srt-translator (50/500 cues) and /tools converters are ongoing free; full-length video translation/dubbing beyond the 2-min preview uses pay-as-you-go credits from $2."
 evidence:
   - url: https://videotranslator.org/tools/srt-translator
     quote: "Translate SRT, VTT & ASS subtitle files into 31 languages with context-aware AI & exact timestamps intact. Free 50 cues (no signup) or 500 with free account."
+    checked: '2026-12-28'
+  - url: https://videotranslator.org/
+    quote: "Free 2-min preview before paying"
     checked: '2026-12-28'
   - url: https://videotranslator.org/plans
     quote: "Interactive Demo — Review a complete translated project without signing in. $0 — No signup required"

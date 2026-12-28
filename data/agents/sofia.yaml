@@ -1,0 +1,40 @@
+id: sofia
+name: Sofia
+summary: AI social-media agent that turns photos into captions, schedules posts, and publishes to Instagram, Facebook, X, TikTok and LinkedIn.
+summary_i18n:
+  zh-CN: AI 社交媒体代理，可将照片生成文案、安排发帖，并发布到 Instagram、Facebook、X、TikTok 和 LinkedIn。
+category: agents
+tags: [social-media, marketing, automation]
+url: https://www.sofia-post.com/en
+limits: 4 posts per network/month; no time limit; all networks; no card; WhatsApp, API, Zapier, n8n, ChatGPT and Claude
+free_type: permanent
+access: [web]
+requires:
+  account: true
+  credit_card: false
+  phone: false
+data_use: Connected Meta content is not used to train any public AI model; AI sub-processors are prohibited from training on your prompts.
+tos: ok
+ninerouterx_id: null
+affiliation: none
+status: active
+watch:
+  url: https://www.sofia-post.com/en/pricing
+  contains:
+    - "4 posts per network per month"
+evidence:
+  - url: https://www.sofia-post.com/en/pricing
+    quote: "Free Free No time limit. Publish on your own, no credit card needed 4 posts per network per month Every available network"
+    checked: 2026-12-28
+  - url: https://www.sofia-post.com/en/pricing
+    quote: "What happens once my 4 posts of the month are out? They come back the following month."
+    checked: 2026-12-28
+  - url: https://www.sofia-post.com/en/pricing
+    quote: "Sofia on WhatsApp API, Zapier, n8n, ChatGPT and Claude"
+    checked: 2026-12-28
+  - url: https://www.sofia-post.com/en/privacy-policy
+    quote: "We do not use content from your connected Meta accounts to train any public AI model."
+    checked: 2026-12-28
+last_verified: 2026-12-28
+added: 2026-12-28
+notes: Free plan includes WhatsApp chat plus API, Zapier, n8n, ChatGPT and Claude integration. WhatsApp routing still needs a WhatsApp account, and publishing needs the destination networks connected.

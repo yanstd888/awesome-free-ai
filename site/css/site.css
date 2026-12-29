@@ -254,7 +254,7 @@ pre{background:var(--field);border:1px solid var(--rule);border-radius:10px;padd
 .prose h2{margin:48px 0 14px;font-size:1.6rem}
 .prose h3{margin:28px 0 8px}
 .prose table{border-collapse:collapse;width:100%;margin:8px 0 20px;font-size:.97rem}
-.prose th,.prose td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.prose th,.prose td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
 .prose th{color:var(--graphite);font-weight:400}
 
 .day{margin-top:36px}

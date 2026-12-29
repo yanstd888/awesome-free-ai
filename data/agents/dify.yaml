@@ -15,7 +15,8 @@ watch:
   contains: ["Apache License Version 2.0, January 2004"]
 tos: ok
 affiliation: none
-status: active
+status: changed
+status_since: '2026-12-29'
 last_verified: '2026-12-29'
 added: '2026-12-16'
 evidence:

@@ -25,25 +25,25 @@ notes: Maintainer disclosure — submitted by the tool author. Guest preview run
 watch:
   url: https://freeaiclipper.com/pricing
   contains:
-    - Free trial, no card
+    - Free to try, no card
     - 15 free minutes once
 status: active
-last_verified: '2026-12-26'
+last_verified: '2026-12-29'
 added: '2026-12-22'
 evidence:
   - url: https://freeaiclipper.com/pricing
-    quote: "Where available, preview one video a day without signing up, up to 15 minutes per device and internet connection. Sign in to download one free 720p clip per video with a moving watermark and end card."
+    quote: "Preview one video a day without signing up, up to 15 minutes. Sign in to download one free 720p clip per video with a moving watermark and end card."
     note: Pricing page documenting guest preview and free 720p clip download rules.
-    checked: '2026-12-26'
+    checked: '2026-12-29'
   - url: https://freeaiclipper.com/pricing
-    quote: "New accounts get 15 free minutes once where available. Guest usage counts toward that allowance. It does not reset daily."
+    quote: "New accounts get 15 free minutes once, including minutes used as a guest. The allowance does not reset daily."
     note: Pricing page documenting one-time 15-minute account allowance.
-    checked: '2026-12-26'
+    checked: '2026-12-29'
   - url: https://freeaiclipper.com/privacy-policy
     quote: "Free clips are deleted after 7 days and clips made with minutes after 90 days."
     note: Privacy policy confirming clip retention windows.
-    checked: '2026-12-26'
+    checked: '2026-12-29'
   - url: https://freeaiclipper.com/privacy-policy
     quote: "We don't sell your data."
     note: Privacy policy confirming user data is not sold.
-    checked: '2026-12-26'
+    checked: '2026-12-29'

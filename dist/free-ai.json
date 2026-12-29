@@ -6,10 +6,10 @@
   "updated": "2026-12-29",
   "bot_checked_at": "2026-12-29T08:19:37.379Z",
   "counts": {
-    "total": 310,
-    "verified": 289,
+    "total": 309,
+    "verified": 288,
     "by_category": {
-      "llm-api": 95,
+      "llm-api": 94,
       "chat": 20,
       "coding": 38,
       "image": 23,
@@ -1169,20 +1169,20 @@
       "tos": "ok",
       "notes": "OpenAI-compatible API. Free requests are never charged; at the limit you get an error, not a paid response. 5 premium images are lifetime.",
       "watch": {
-        "url": "https://clod.io/pricing",
+        "url": "https://clod.io/pricing.md",
         "contains": [
           "50 requests and 200K tokens per day"
         ]
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-29",
       "added": "2026-12-18",
       "evidence": [
         {
-          "url": "https://clod.io/pricing",
+          "url": "https://clod.io/pricing.md",
           "quote": "Free text models: 50 requests and 200K tokens per day",
-          "checked": "2026-12-26"
+          "checked": "2026-12-29"
         }
       ],
       "display_status": "active",
@@ -2415,20 +2415,20 @@
       "tos": "caution",
       "notes": "Limits are not published. Treat as best-effort; do not rely on it for production.",
       "watch": {
-        "url": "https://llmtr.com/",
+        "url": "https://llmtr.com/pricing",
         "contains": [
-          "LLMTR AI Gateway"
+          "Katalogda ücretsiz olarak işaretlenen modeller"
         ]
       },
       "status": "active",
       "status_since": "2026-12-18",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-29",
       "added": "2026-12-18",
       "evidence": [
         {
-          "url": "https://llmtr.com/",
-          "quote": "Katalogdaki ücretsiz modelleri kredi harcamadan deneyebilirsiniz.",
-          "checked": "2026-12-26"
+          "url": "https://llmtr.com/pricing",
+          "quote": "Katalogda ücretsiz olarak işaretlenen modeller için kullanım sırasında bakiyenizden ek ücret düşülmez.",
+          "checked": "2026-12-29"
         }
       ],
       "display_status": "active",
@@ -3762,61 +3762,6 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-29T08:19:20.282Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/sail-research/"
-    },
-    {
-      "id": "sambanova",
-      "name": "SambaNova Cloud",
-      "category": "llm-api",
-      "url": "https://cloud.sambanova.ai",
-      "summary": "Free-tier API access to open models with daily rate limits.",
-      "summary_i18n": {
-        "id": "Akses API paket gratis ke model terbuka dengan batas laju harian.",
-        "zh-CN": "免费套餐 API 访问开源模型，有每日速度限制。"
-      },
-      "free_type": "permanent",
-      "limits": "20 RPM, 20 RPD, 200,000 tokens/day per model (Free Tier)",
-      "access": [
-        "api"
-      ],
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "api": {
-        "openai_compatible": true,
-        "base_url": "https://api.sambanova.ai/v1",
-        "keyless": false
-      },
-      "ninerouterx_id": "sambanova",
-      "watch": {
-        "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
-        "contains": [
-          "Free Tier"
-        ]
-      },
-      "tos": "ok",
-      "affiliation": "none",
-      "notes": "Free Tier applies when no payment method is linked; limits are per model. SambaCloud models are preview-only.",
-      "status": "active",
-      "last_verified": "2026-12-26",
-      "added": "2026-12-16",
-      "evidence": [
-        {
-          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
-          "quote": "Applied when there is no payment method linked with your account",
-          "checked": "2026-12-26"
-        },
-        {
-          "url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
-          "quote": "All SambaCloud models are Preview models: they are intended for evaluation purposes and developer experimentation only, and should not be used in production environments.",
-          "note": "Free Tier table lists 20 RPM, 20 RPD and 200000 TPD for gpt-oss-120b and gemma-4-31B-it; Developer Tier table lists 60 RPM and 12000 RPD.",
-          "checked": "2026-12-26"
-        }
-      ],
-      "display_status": "active",
-      "bot_checked_at": "2026-12-29T08:19:20.404Z",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/sambanova/"
     },
     {
       "id": "scaleway-generative-apis",
@@ -8368,37 +8313,37 @@
       "watch": {
         "url": "https://freeaiclipper.com/pricing",
         "contains": [
-          "Free trial, no card",
+          "Free to try, no card",
           "15 free minutes once"
         ]
       },
       "status": "active",
-      "last_verified": "2026-12-26",
+      "last_verified": "2026-12-29",
       "added": "2026-12-22",
       "evidence": [
         {
           "url": "https://freeaiclipper.com/pricing",
-          "quote": "Where available, preview one video a day without signing up, up to 15 minutes per device and internet connection. Sign in to download one free 720p clip per video with a moving watermark and end card.",
+          "quote": "Preview one video a day without signing up, up to 15 minutes. Sign in to download one free 720p clip per video with a moving watermark and end card.",
           "note": "Pricing page documenting guest preview and free 720p clip download rules.",
-          "checked": "2026-12-26"
+          "checked": "2026-12-29"
         },
         {
           "url": "https://freeaiclipper.com/pricing",
-          "quote": "New accounts get 15 free minutes once where available. Guest usage counts toward that allowance. It does not reset daily.",
+          "quote": "New accounts get 15 free minutes once, including minutes used as a guest. The allowance does not reset daily.",
           "note": "Pricing page documenting one-time 15-minute account allowance.",
-          "checked": "2026-12-26"
+          "checked": "2026-12-29"
         },
         {
           "url": "https://freeaiclipper.com/privacy-policy",
           "quote": "Free clips are deleted after 7 days and clips made with minutes after 90 days.",
           "note": "Privacy policy confirming clip retention windows.",
-          "checked": "2026-12-26"
+          "checked": "2026-12-29"
         },
         {
           "url": "https://freeaiclipper.com/privacy-policy",
           "quote": "We don't sell your data.",
           "note": "Privacy policy confirming user data is not sold.",
-          "checked": "2026-12-26"
+          "checked": "2026-12-29"
         }
       ],
       "display_status": "active",
@@ -12181,25 +12126,25 @@
         "web"
       ],
       "open_source": {
-        "license": "Dify Open Source License",
+        "license": "Apache-2.0",
         "repo": "https://github.com/langgenius/dify"
       },
       "watch": {
         "url": "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE",
         "contains": [
-          "modified version of the Apache License"
+          "Apache License Version 2.0, January 2004"
         ]
       },
       "tos": "ok",
       "affiliation": "none",
       "status": "active",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-29",
       "added": "2026-12-16",
       "evidence": [
         {
           "url": "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE",
-          "quote": "Dify is licensed under a modified version of the Apache License 2.0",
-          "checked": "2026-12-16"
+          "quote": "Apache License Version 2.0, January 2004",
+          "checked": "2026-12-29"
         }
       ],
       "display_status": "active",
@@ -13786,6 +13731,12 @@
       "ended": null,
       "what": "Docs on 2026-12-27 say Qwen4 35B A3B is now paid and credit only, with no free tier.",
       "source": "https://cheapllm.shop/docs"
+    },
+    {
+      "name": "SambaNova Cloud Free Tier",
+      "ended": null,
+      "what": "No-card Free Tier retired; API access now requires a linked payment method and purchased credits (HTTP 402 PAYMENT_METHOD_REQUIRED).",
+      "source": "https://docs.sambanova.ai/docs/en/models/rate-limits"
     }
   ]
 }

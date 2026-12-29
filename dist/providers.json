@@ -467,7 +467,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "cloudflare-workers-ai",
@@ -974,7 +974,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "meganova",
@@ -1568,28 +1568,6 @@
       "data_use": null,
       "status": "active",
       "last_verified": "2026-12-22"
-    },
-    {
-      "id": "sambanova",
-      "name": "SambaNova Cloud",
-      "url": "https://cloud.sambanova.ai",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/sambanova/",
-      "signup_url": null,
-      "base_url": "https://api.sambanova.ai/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": "sambanova",
-      "free_type": "permanent",
-      "limits": "20 RPM, 20 RPD, 200,000 tokens/day per model (Free Tier)",
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "ok",
-      "data_use": null,
-      "status": "active",
-      "last_verified": "2026-12-26"
     },
     {
       "id": "scaleway-generative-apis",

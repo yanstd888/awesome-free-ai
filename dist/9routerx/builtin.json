@@ -187,14 +187,6 @@
       "status": "active"
     },
     {
-      "id": "sambanova",
-      "name": "SambaNova Cloud",
-      "ninerouterx_id": "sambanova",
-      "signup_url": "https://cloud.sambanova.ai",
-      "limits": "20 RPM, 20 RPD, 200,000 tokens/day per model (Free Tier)",
-      "status": "active"
-    },
-    {
       "id": "scaleway-generative-apis",
       "name": "Scaleway Generative APIs",
       "ninerouterx_id": "scaleway",

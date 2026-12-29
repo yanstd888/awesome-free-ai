@@ -52,3 +52,7 @@
   ended: null
   what: "Docs on 2026-12-27 say Qwen4 35B A3B is now paid and credit only, with no free tier."
   source: https://cheapllm.shop/docs
+- name: SambaNova Cloud Free Tier
+  ended: null
+  what: "No-card Free Tier retired; API access now requires a linked payment method and purchased credits (HTTP 402 PAYMENT_METHOD_REQUIRED)."
+  source: https://docs.sambanova.ai/docs/en/models/rate-limits

@@ -8,17 +8,17 @@ access:
 - self-host
 - web
 open_source:
-  license: Dify Open Source License
+  license: Apache-2.0
   repo: https://github.com/langgenius/dify
 watch:
   url: "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE"
-  contains: ["modified version of the Apache License"]
+  contains: ["Apache License Version 2.0, January 2004"]
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2026-12-29'
 added: '2026-12-16'
 evidence:
 - url: https://raw.githubusercontent.com/langgenius/dify/main/LICENSE
-  quote: Dify is licensed under a modified version of the Apache License 2.0
-  checked: '2026-12-16'
+  quote: Apache License Version 2.0, January 2004
+  checked: '2026-12-29'

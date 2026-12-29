@@ -1,0 +1,39 @@
+id: arcmira-speech-glossary
+name: Arcmira Speech Glossary
+category: audio
+url: https://arcmira.com/speech-glossary
+summary: Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio).
+free_type: permanent
+limits: Not published
+access:
+- web
+requires:
+  account: false
+  credit_card: false
+  phone: null
+tos: ok
+data_use: Browser labs run client-side without uploading audio files; no account or login is required.
+tags:
+- speech-to-text
+- audio
+- webrtc
+- captions
+affiliation: none
+notes: Maintainer disclosure -- submitted by the Arcmira team. All 50 interactive browser labs and 20 Web Audio synthesizers are permanently free with no signup.
+watch:
+  url: https://arcmira.com/speech-glossary/readme
+  contains:
+  - 50 interactive labs
+  - 20 Web Audio
+status: unverified
+last_verified: null
+added: '2026-12-29'
+evidence:
+- url: https://arcmira.com/speech-glossary/readme
+  quote: "50 entries · 50 interactive labs · 20 Web Audio"
+  note: Glossary methodology page confirming 50 browser labs and 20 Web Audio synthesizers.
+  checked: '2026-12-29'
+- url: https://arcmira.com/speech-glossary
+  quote: "Engineering reference with 50 zero-upload browser labs (20 live Web Audio) covering ASR, WER, diarization, captions, RAG, MCP, and spoken media monitoring."
+  note: Main glossary page confirming zero-upload free browser labs with no login.
+  checked: '2026-12-29'

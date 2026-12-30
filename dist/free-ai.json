@@ -10195,7 +10195,7 @@
       "url": "https://arcmira.com/speech-glossary",
       "summary": "Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio).",
       "free_type": "permanent",
-      "limits": "Not published",
+      "limits": null,
       "access": [
         "web"
       ],
@@ -10205,7 +10205,7 @@
         "phone": null
       },
       "tos": "ok",
-      "data_use": "Browser labs run client-side without uploading audio files; no account or login is required.",
+      "data_use": null,
       "tags": [
         "speech-to-text",
         "audio",
@@ -10213,7 +10213,7 @@
         "captions"
       ],
       "affiliation": "none",
-      "notes": "Maintainer disclosure -- submitted by the Arcmira team. All 50 interactive browser labs and 20 Web Audio synthesizers are permanently free with no signup.",
+      "notes": "Maintainer disclosure -- submitted by the Arcmira team. All 50 interactive browser labs and 20 Web Audio synthesizers are permanently free with no signup. Browser labs run client-side without uploading audio files; no account or login is required.",
       "watch": {
         "url": "https://arcmira.com/speech-glossary/readme",
         "contains": [
@@ -13455,8 +13455,7 @@
       "limits": "1,000 one-time credits at sign-up",
       "access": [
         "web",
-        "api",
-        "cli"
+        "api"
       ],
       "requires": {
         "account": true,
@@ -13466,7 +13465,7 @@
       "commercial_use": null,
       "tos": "ok",
       "data_use": null,
-      "affiliation": "none",
+      "affiliation": "maintainer",
       "watch": {
         "url": "https://automatio.ai/pricing",
         "contains": [

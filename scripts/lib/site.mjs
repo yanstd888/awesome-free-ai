@@ -236,7 +236,7 @@ function catchesFor(e) {
   if (e.data_use) out.push(e.data_use);
   if (e.tos === 'caution' && !e.data_use) out.push('The terms are unclear or the provider may end free access without notice. Do not build anything critical on it.');
   if (e.regions?.not_available?.length) out.push(`Not available in: ${e.regions.not_available.join(', ')}.`);
-  if (e.free_type !== 'open-source' && !e.limits) out.push('The provider does not publish exact limits; your account page shows them.');
+  if (e.free_type !== 'open-source' && !e.limits) out.push(r.account === false ? 'The provider does not publish exact limits.' : 'The provider does not publish exact limits; your account page shows them.');
   if (e.notes && e.affiliation === 'none') out.push(e.notes);
   return out;
 }

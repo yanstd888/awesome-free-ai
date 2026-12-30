@@ -9,7 +9,6 @@ limits: 1,000 one-time credits at sign-up
 access:
 - web
 - api
-- cli
 requires:
   account: true
   credit_card: false
@@ -17,7 +16,7 @@ requires:
 commercial_use: null
 tos: ok
 data_use: null
-affiliation: none
+affiliation: maintainer
 watch:
   url: https://automatio.ai/pricing
   contains: ["1,000 credits"]

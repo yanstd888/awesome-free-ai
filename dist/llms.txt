@@ -242,7 +242,7 @@
 - [TTSMaker](https://awesome-free-ai.yanstd.dev/s/ttsmaker/): Free online text-to-speech tool with a weekly character allowance. Limits: 20,000 characters per week; some voices are unlimited. Verified 2026-12-16.
 - [Whisper](https://awesome-free-ai.yanstd.dev/s/whisper/): Open-source speech recognition model to run locally. Verified 2026-12-16.
 - [60db](https://awesome-free-ai.yanstd.dev/s/60db/): Voice AI API for text-to-speech, speech-to-text, chat, memory and OCR with a recurring free plan. Limits: 3,000 credits/month, 10 RPM, 1,000 requests/day, TTS concurrency 1, STT 2; no top-ups. Base URL: https://api.60db.ai/v1. Not verified yet.
-- [Arcmira Speech Glossary](https://awesome-free-ai.yanstd.dev/s/arcmira-speech-glossary/): Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio). Limits: Not published. Not verified yet.
+- [Arcmira Speech Glossary](https://awesome-free-ai.yanstd.dev/s/arcmira-speech-glossary/): Free zero-upload browser suite of 50 interactive speech, ASR, WebRTC, and captioning labs (20 live Web Audio). Not verified yet.
 - [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/): Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. Not verified yet.
 - [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/): Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). Limits: 200 AI credits/day. Not verified yet.
 - [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/): Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. Not verified yet.

@@ -3,9 +3,9 @@ name: Automatio
 category: agents
 url: https://automatio.ai
 signup_url: https://automatio.ai
-summary: Hosted AI agent for browser, research and coding tasks, with 1,000 credits at sign-up.
-free_type: credits
-limits: 1,000 credits at sign-up
+summary: Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits.
+free_type: trial
+limits: 1,000 one-time credits at sign-up
 access:
 - web
 - api

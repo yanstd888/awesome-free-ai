@@ -1,0 +1,44 @@
+id: unlimited-ai-image
+name: Unlimited AI Image
+category: image
+url: https://unlimitedaiimage.com
+summary: Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights.
+free_type: permanent
+limits: 1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo
+access:
+- web
+requires:
+  account: false
+  credit_card: false
+  phone: false
+commercial_use: false
+tos: ok
+data_use: null
+affiliation: none
+notes: Free previews are for personal evaluation only; commercial use requires a paid plan.
+watch:
+  url: https://unlimitedaiimage.com/pricing
+  contains:
+  - 1 daily test image with no login
+status: active
+last_verified: '2026-12-30'
+added: '2026-12-30'
+evidence:
+- url: https://unlimitedaiimage.com
+  quote: '1 daily watermarked test preview (no sign up) · Commercial unlimited from $99/mo across 11 1K models and 4 tools.'
+  checked: '2026-12-30'
+- url: https://unlimitedaiimage.com/pricing
+  quote: 'Start with 1 daily test image with no login, or unlock flat monthly plans with zero credit packs and full commercial rights.'
+  checked: '2026-12-30'
+- url: https://unlimitedaiimage.com/terms
+  quote: 'Strictly limited to 1 daily watermarked evaluation preview per browser and IP address. No login is required. There is no signup bonus.'
+  checked: '2026-12-30'
+- url: https://unlimitedaiimage.com/terms
+  quote: 'Daily watermarked evaluation preview images are provided for personal evaluation only.'
+  checked: '2026-12-30'
+- url: https://unlimitedaiimage.com/privacy
+  quote: 'To enforce the 1-per-day daily watermarked evaluation preview limit and fair-use safeguards, we process hashed IP/network identifiers and browser session cookies.'
+  checked: '2026-12-30'
+- url: https://unlimitedaiimage.com/privacy
+  quote: 'We use your information exclusively to deliver generated images, manage your plan quota, process billing, maintain service security, and respond to support tickets. We do not sell personal data to third parties.'
+  checked: '2026-12-30'

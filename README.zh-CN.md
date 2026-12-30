@@ -27,19 +27,19 @@ AWESOME FREE AI                           2026-12-30
  94  大模型 API                                $0.00
  21  聊天应用                                  $0.00
  38  编程智能体与 IDE                          $0.00
- 23  图像生成                                  $0.00
+ 24  图像生成                                  $0.00
  21  视频生成                                  $0.00
  26  音频                                      $0.00
  15  向量与 RAG                                $0.00
   6  GPU 与笔记本                              $0.00
  16  赠金计划                                  $0.00
  11  本地运行模型                              $0.00
- 29  智能体与自动化                            $0.00
+ 30  智能体与自动化                            $0.00
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-317  项服务，均有来源
-286  已人工核验
+319  项服务，均有来源
+288  已人工核验
 合计                                           $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-30
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 317 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 319 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -269,7 +269,7 @@ npm install -g 9routerx && 9routerx
 
 ## 图像生成
 
-通过浏览器、API 或本地 GPU 免费生成和编辑图像。 23 项服务，22 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
+通过浏览器、API 或本地 GPU 免费生成和编辑图像。 24 项服务，23 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -293,6 +293,7 @@ npm install -g 9routerx && 9routerx
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | 未说明 | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | 未说明 | 2026-12-19 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | 无需银行卡 | 2026-12-26 |
+| [Unlimited AI Image](https://awesome-free-ai.yanstd.dev/s/unlimited-ai-image/) | Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights. | 1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo | 无需注册 | 2026-12-30 |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour | 无需注册 | 2026-12-26 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | 未公布 |  | 2026-12-16 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | 在免费 Gemini 应用中生成和编辑图像。 | Up to four images with a single prompt | 未说明 | 不可用 |
@@ -450,7 +451,7 @@ npm install -g 9routerx && 9routerx
 
 ## 智能体与自动化
 
-用于构建智能体和 AI 工作流的开源工具。 29 项服务，23 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
+用于构建智能体和 AI 工作流的开源工具。 30 项服务，24 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 服务 | 免费内容 | 许可证 | 核验 |
 | --- | --- | --- | --- |
@@ -465,6 +466,7 @@ npm install -g 9routerx && 9routerx
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
 | [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4,000 free search queries for new users. |  | 2026-12-18 |
+| [MakersMCP](https://awesome-free-ai.yanstd.dev/s/makersmcp/) | Open-source MIT MCP server with a free hosted plan of 25 jobs every 24 hours. |  | 2026-12-30 |
 | [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 2026-12-26 |
 | [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
 | [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/) | Web search and data APIs for agents with 5,000 free requests a month. |  | 2026-12-22 |

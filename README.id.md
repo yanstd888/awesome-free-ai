@@ -27,19 +27,19 @@ AWESOME FREE AI                           2026-12-30
  94  API LLM                                   $0.00
  21  Aplikasi chat                             $0.00
  38  Agent coding dan IDE                      $0.00
- 23  Pembuatan gambar                          $0.00
+ 24  Pembuatan gambar                          $0.00
  21  Pembuatan video                           $0.00
  26  Audio                                     $0.00
  15  Embeddings dan RAG                        $0.00
   6  GPU dan notebook                          $0.00
  16  Program kredit                            $0.00
  11  Jalankan model lokal                      $0.00
- 29  Agent dan otomasi                         $0.00
+ 30  Agent dan otomasi                         $0.00
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-317  layanan, semuanya bersumber
-286  diverifikasi manusia
+319  layanan, semuanya bersumber
+288  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 317 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 319 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -269,7 +269,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 23 layanan. 22 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 24 layanan. 23 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -293,6 +293,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 23 layanan. 2
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | Pengguna baru dengan email bisnis dapat kredit gratis $2 untuk uji API. | $2 one-time credits for business-email signup | belum diketahui | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | belum diketahui | 2026-12-19 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | tanpa kartu | 2026-12-26 |
+| [Unlimited AI Image](https://awesome-free-ai.yanstd.dev/s/unlimited-ai-image/) | Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights. | 1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo | tanpa daftar | 2026-12-30 |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour | tanpa daftar | 2026-12-26 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | tidak tersedia |
@@ -450,7 +451,7 @@ Tool gratis untuk menjalankan model terbuka di mesin sendiri. 11 layanan. 11 div
 
 ## Agent dan otomasi
 
-Builder open-source untuk agent dan alur kerja AI. 29 layanan. 23 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
+Builder open-source untuk agent dan alur kerja AI. 30 layanan. 24 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | Layanan | Yang gratis | Lisensi | Dicek |
 | --- | --- | --- | --- |
@@ -465,6 +466,7 @@ Builder open-source untuk agent dan alur kerja AI. 29 layanan. 23 diverifikasi m
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
 | [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4.000 kueri pencarian gratis untuk pengguna baru. |  | 2026-12-18 |
+| [MakersMCP](https://awesome-free-ai.yanstd.dev/s/makersmcp/) | Open-source MIT MCP server with a free hosted plan of 25 jobs every 24 hours. |  | 2026-12-30 |
 | [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 2026-12-26 |
 | [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
 | [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/) | Web search and data APIs for agents with 5,000 free requests a month. |  | 2026-12-22 |

@@ -27,19 +27,19 @@ AWESOME FREE AI                           2026-12-30
  94  LLM API                                   $0.00
  21  चैट ऐप                                     $0.00
  38  कोडिंग एजेंट और IDE                          $0.00
- 23  इमेज जनरेशन                                 $0.00
+ 24  इमेज जनरेशन                                 $0.00
  21  वीडियो जनरेशन                              $0.00
  26  ऑडियो                                     $0.00
  15  एम्बेडिंग और RAG                             $0.00
   6  GPU और नोटबुक                              $0.00
  16  क्रेडिट कार्यक्रम                             $0.00
  11  मॉडल लोकल चलाएँ                            $0.00
- 29  एजेंट और ऑटोमेशन                             $0.00
+ 30  एजेंट और ऑटोमेशन                             $0.00
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-317  सेवाएँ, हर एक स्रोत के साथ
-286  इंसान द्वारा सत्यापित
+319  सेवाएँ, हर एक स्रोत के साथ
+288  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
 
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2026-12-30
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 317 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 319 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -269,7 +269,7 @@ npm install -g 9routerx && 9routerx
 
 ## इमेज जनरेशन
 
-ब्राउज़र, API या अपने GPU पर मुफ़्त में इमेज बनाएँ और संपादित करें. 23 सेवाएँ. 22 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/image/).
+ब्राउज़र, API या अपने GPU पर मुफ़्त में इमेज बनाएँ और संपादित करें. 24 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -293,6 +293,7 @@ npm install -g 9routerx && 9routerx
 | [Runware](https://awesome-free-ai.yanstd.dev/s/runware/) | New users with a business email get $2 in free credits to test the API. | $2 one-time credits for business-email signup | नहीं बताया | 2026-12-18 |
 | [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/) | Image and video moderation API with 2,000 free operations every month. | Free: 2,000 operations/month, max 500/day | नहीं बताया | 2026-12-19 |
 | [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/) | Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. | 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up | कार्ड नहीं | 2026-12-26 |
+| [Unlimited AI Image](https://awesome-free-ai.yanstd.dev/s/unlimited-ai-image/) | Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights. | 1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo | साइनअप नहीं | 2026-12-30 |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour | साइनअप नहीं | 2026-12-26 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | प्रकाशित नहीं |  | 2026-12-16 |
 | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Image generation and editing in the free Gemini app. | Up to four images with a single prompt | नहीं बताया | डाउन |
@@ -450,7 +451,7 @@ npm install -g 9routerx && 9routerx
 
 ## एजेंट और ऑटोमेशन
 
-एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 29 सेवाएँ. 23 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
+एजेंट और AI वर्कफ़्लो बनाने के ओपन-सोर्स टूल. 30 सेवाएँ. 24 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | सेवा | क्या मुफ़्त है | लाइसेंस | जाँचा |
 | --- | --- | --- | --- |
@@ -465,6 +466,7 @@ npm install -g 9routerx && 9routerx
 | [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/) | Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. | CC-BY-4.0 | 2026-12-20 |
 | [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/) | Visual builder for agents and RAG apps. | MIT | 2026-12-16 |
 | [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/) | 4,000 free search queries for new users. |  | 2026-12-18 |
+| [MakersMCP](https://awesome-free-ai.yanstd.dev/s/makersmcp/) | Open-source MIT MCP server with a free hosted plan of 25 jobs every 24 hours. |  | 2026-12-30 |
 | [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/) | Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. |  | 2026-12-26 |
 | [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/) | Workflow automation with AI nodes; free to self-host. | Sustainable Use License | 2026-12-16 |
 | [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/) | Web search and data APIs for agents with 5,000 free requests a month. |  | 2026-12-22 |

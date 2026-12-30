@@ -6,20 +6,20 @@
   "updated": "2026-12-30",
   "bot_checked_at": "2026-12-30T07:54:12.723Z",
   "counts": {
-    "total": 317,
-    "verified": 286,
+    "total": 319,
+    "verified": 288,
     "by_category": {
       "llm-api": 94,
       "chat": 21,
       "coding": 38,
-      "image": 23,
+      "image": 24,
       "video": 21,
       "audio": 26,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
       "credits": 16,
       "local": 11,
-      "agents": 29,
+      "agents": 30,
       "hosting": 7,
       "gateways": 10
     }
@@ -8150,6 +8150,72 @@
       "page_url": "https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/"
     },
     {
+      "id": "unlimited-ai-image",
+      "name": "Unlimited AI Image",
+      "category": "image",
+      "url": "https://unlimitedaiimage.com",
+      "summary": "Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights.",
+      "free_type": "permanent",
+      "limits": "1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo",
+      "access": [
+        "web"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "commercial_use": false,
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "Free previews are for personal evaluation only; commercial use requires a paid plan.",
+      "watch": {
+        "url": "https://unlimitedaiimage.com/pricing",
+        "contains": [
+          "1 daily test image with no login"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-30",
+      "added": "2026-12-30",
+      "evidence": [
+        {
+          "url": "https://unlimitedaiimage.com",
+          "quote": "1 daily watermarked test preview (no sign up) · Commercial unlimited from $99/mo across 11 1K models and 4 tools.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://unlimitedaiimage.com/pricing",
+          "quote": "Start with 1 daily test image with no login, or unlock flat monthly plans with zero credit packs and full commercial rights.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://unlimitedaiimage.com/terms",
+          "quote": "Strictly limited to 1 daily watermarked evaluation preview per browser and IP address. No login is required. There is no signup bonus.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://unlimitedaiimage.com/terms",
+          "quote": "Daily watermarked evaluation preview images are provided for personal evaluation only.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://unlimitedaiimage.com/privacy",
+          "quote": "To enforce the 1-per-day daily watermarked evaluation preview limit and fair-use safeguards, we process hashed IP/network identifiers and browser session cookies.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://unlimitedaiimage.com/privacy",
+          "quote": "We use your information exclusively to deliver generated images, manage your plan quota, process billing, maintain service security, and respond to support tickets. We do not sell personal data to third parties.",
+          "checked": "2026-12-30"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/unlimited-ai-image/"
+    },
+    {
       "id": "veselo-tools",
       "name": "Veselo Free Tools",
       "category": "image",
@@ -12630,6 +12696,84 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-30T07:53:41.865Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/linkup/"
+    },
+    {
+      "id": "makersmcp",
+      "name": "MakersMCP",
+      "category": "agents",
+      "url": "https://makersmcp.com",
+      "signup_url": "https://app.makersmcp.com",
+      "summary": "Open-source MIT MCP server with a free hosted plan of 25 jobs every 24 hours.",
+      "free_type": "permanent",
+      "limits": "Free plan: 25 jobs/24h, 2 concurrent, 15 min/job, 200 MB download, 500 MB stored, 15 min file retention",
+      "access": [
+        "api",
+        "self-host"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null,
+        "other": "Hosted sign-in via Google, GitHub or email code; 18+ required. Self-hosted MIT kits need no account."
+      },
+      "api": {
+        "openai_compatible": false,
+        "base_url": "https://mcp.makersmcp.com/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "affiliation": "none",
+      "notes": "MIT-licensed kits can be self-hosted without an account. Hosted Free plan files are deleted 15 minutes after the job ends.",
+      "watch": {
+        "url": "https://makersmcp.com/terms/",
+        "contains": [
+          "The hosted service has two plans: the Free plan, which costs nothing"
+        ]
+      },
+      "status": "active",
+      "last_verified": "2026-12-30",
+      "added": "2026-12-30",
+      "evidence": [
+        {
+          "url": "https://makersmcp.com/terms/",
+          "quote": "The hosted service has two plans: the Free plan, which costs nothing, and Pro, which has a monthly price, as \"Paying for Pro\" says.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://makersmcp.com/terms/",
+          "quote": "Limit Free Pro Jobs in any 24 hours 25 300 Jobs running or waiting at once 2 10 Time for each job 15 minutes 30 minutes",
+          "note": "Free plan column values.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://makersmcp.com/terms/",
+          "quote": "Size of each file a job downloads 200 MB 500 MB Files kept at once 500 MB 20 GB Time a job's files can be downloaded after it ends 15 minutes 90 days",
+          "note": "Free plan column values.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://makersmcp.com/terms/",
+          "quote": "The open source tools makersmcp and the kits are open source under the MIT license.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://makersmcp.com/privacy/",
+          "quote": "We do not sell this data, use it for advertising or use it to train AI models.",
+          "note": "Policy also states the hosted kits send nothing to AI model providers.",
+          "checked": "2026-12-30"
+        },
+        {
+          "url": "https://makersmcp.com/privacy/",
+          "quote": "A job's files go 15 minutes after the job ends if it started on the Free plan and 90 days after if it started on Pro, unless our admins set another time for your account, which is never more than 90 days, and you can delete them sooner on your account page.",
+          "checked": "2026-12-30"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/makersmcp/"
     },
     {
       "id": "mooncatcher-wire",

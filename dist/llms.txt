@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 317 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-30.
+> Curated, machine-readable list of free AI services: 319 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2026-12-30.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -190,6 +190,7 @@
 - [Runware](https://awesome-free-ai.yanstd.dev/s/runware/): New users with a business email get $2 in free credits to test the API. Limits: $2 one-time credits for business-email signup. Verified 2026-12-18.
 - [Sightengine](https://awesome-free-ai.yanstd.dev/s/sightengine/): Image and video moderation API with 2,000 free operations every month. Limits: Free: 2,000 operations/month, max 500/day. Verified 2026-12-19.
 - [Tattoo Stencil Online](https://awesome-free-ai.yanstd.dev/s/tattoo-stencil-online/): Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design. Limits: 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up. Verified 2026-12-26.
+- [Unlimited AI Image](https://awesome-free-ai.yanstd.dev/s/unlimited-ai-image/): Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights. Limits: 1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo. Verified 2026-12-30.
 - [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/): 106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. Limits: 47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour. Verified 2026-12-26.
 - [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/): Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. Verified 2026-12-16.
 - [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/): Image generation and editing in the free Gemini app. Limits: Up to four images with a single prompt. Not verified yet.
@@ -320,6 +321,7 @@
 - [Health Vietnam](https://awesome-free-ai.yanstd.dev/s/health-vietnam/): Open-source CC-BY-4.0 clinical and nutrition agent skills, browser calculators, and a read-only zero-auth Remote MCP server. Base URL: https://healthvietnam.com/mcp. Verified 2026-12-20.
 - [Langflow](https://awesome-free-ai.yanstd.dev/s/langflow/): Visual builder for agents and RAG apps. Verified 2026-12-16.
 - [Linkup](https://awesome-free-ai.yanstd.dev/s/linkup/): 4,000 free search queries for new users. Limits: 4,000 free queries. Verified 2026-12-18.
+- [MakersMCP](https://awesome-free-ai.yanstd.dev/s/makersmcp/): Open-source MIT MCP server with a free hosted plan of 25 jobs every 24 hours. Limits: Free plan: 25 jobs/24h, 2 concurrent, 15 min/job, 200 MB download, 500 MB stored, 15 min file retention. Base URL: https://mcp.makersmcp.com/v1. Verified 2026-12-30.
 - [Mooncatcher Wire](https://awesome-free-ai.yanstd.dev/s/mooncatcher-wire/): Free remote MCP server for crypto news with 30 requests per minute and 1,000 per day per IP, no account needed. Limits: 30 requests/minute, 1,000 requests/day per IP. Base URL: https://www.mooncatcherwire.com/mcp. Verified 2026-12-26.
 - [n8n](https://awesome-free-ai.yanstd.dev/s/n8n/): Workflow automation with AI nodes; free to self-host. Verified 2026-12-16.
 - [Nimble](https://awesome-free-ai.yanstd.dev/s/nimble/): Web search and data APIs for agents with 5,000 free requests a month. Limits: 5,000 free requests/month; all APIs; no card. Verified 2026-12-22.

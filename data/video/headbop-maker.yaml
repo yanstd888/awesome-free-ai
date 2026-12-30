@@ -17,14 +17,14 @@ affiliation: none
 notes: "Maintainer disclosure: submitted by the tool author in issue #379. The free export is watermarked 480p; 1080p up to 30 seconds without watermark is a one-time $1.99 export. The site states no AI generates a new performance; it animates the head region you frame."
 watch:
   url: https://headbop-maker.net/
-  contains: ["480p clip a day"]
+  contains: ["Free basic export = 480p, up to 5 s, once a day, small Headbop Maker watermark."]
 status: active
-last_verified: '2026-12-26'
+last_verified: '2026-12-30'
 added: '2026-12-26'
 evidence:
   - url: https://headbop-maker.net/
-    quote: "Previewing is free and needs no account. The basic export is one 480p clip a day, up to 5 seconds, with a small Headbop Maker watermark."
-    checked: '2026-12-26'
+    quote: "Free basic export = 480p, up to 5 s, once a day, small Headbop Maker watermark."
+    checked: '2026-12-30'
   - url: https://headbop-maker.net/
-    quote: "You pay nothing here, and there is no account to make."
-    checked: '2026-12-26'
+    quote: "Choose a photo or use the sample drawing to preview the movement without an account."
+    checked: '2026-12-30'

@@ -2,11 +2,11 @@ id: sensenova
 name: SenseNova
 category: llm-api
 url: https://www.sensenova.cn/
-summary: SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan.
+summary: SenseNova's public beta Free plan includes 6.8 Flash Lite and U1 Fast with 60,000 credits every 5 hours.
 summary_i18n:
-  id: 'Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free.'
-free_type: trial
-limits: 'Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta'
+  id: 'Paket Free beta publik SenseNova: 6.8 Flash Lite dan U1 Fast, 60.000 kredit tiap 5 jam.'
+free_type: credits
+limits: 'Free plan: 6.8 Flash Lite + U1 Fast; 60,000 credits/5h; up to 20 API keys'
 access:
 - api
 requires:
@@ -15,16 +15,19 @@ requires:
   phone: null
 affiliation: none
 tos: caution
-notes: Public beta is free; paid tiers are announced as coming. Beta access and quotas can change.
+notes: Public beta Free plan renews 60,000 credits every 5 hours; paid plans and special-model rules are on the Token Plan page. Quotas can change.
 watch:
   url: https://www.sensenova.cn/token-plan
   contains:
-  - 公测期完全免费开放
-status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+  - 60,000 积分 / 5 小时
+status: changed
+status_since: '2026-12-30'
+last_verified: '2026-12-30'
 added: '2026-12-18'
 evidence:
 - url: https://www.sensenova.cn/token-plan
-  quote: 公测期完全免费开放
-  checked: '2026-12-18'
+  quote: 现有官网公测信息显示 Free 支持 SenseNova 6.8 Flash Lite 与 SenseNova U1 Fast，最多 20 个 API Key，60,000 积分 / 5 小时。特殊模型另有规则，具体以官方文档为准。
+  checked: '2026-12-30'
+- url: https://www.sensenova.cn/token-plan
+  quote: 现有 Free 公测页面展示 60,000 积分 / 5 小时。
+  checked: '2026-12-30'

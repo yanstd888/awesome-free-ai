@@ -22,14 +22,14 @@ affiliation: none
 tos: caution
 notes: Limits are not published. Treat as best-effort; do not rely on it for production.
 watch:
-  url: https://llmtr.com/
+  url: https://llmtr.com/llms-full.txt
   contains:
-  - LLMTR AI Gateway
+  - Günlük kullanım kotasıyla ücretsiz sunulur
 status: active
 status_since: '2026-12-18'
-last_verified: '2026-12-26'
+last_verified: '2026-12-30'
 added: '2026-12-18'
 evidence:
-- url: https://llmtr.com/
-  quote: Katalogdaki ücretsiz modelleri kredi harcamadan deneyebilirsiniz.
-  checked: '2026-12-26'
+- url: https://llmtr.com/llms-full.txt
+  quote: Günlük kullanım kotasıyla ücretsiz sunulur; kota dolduğunda istekler ertesi güne kadar sınırlandırılır.
+  checked: '2026-12-30'

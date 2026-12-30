@@ -1,0 +1,30 @@
+id: automatio
+name: Automatio
+category: agents
+url: https://automatio.ai
+signup_url: https://automatio.ai
+summary: Hosted AI agent for browser, research and coding tasks, with 1,000 credits at sign-up.
+free_type: credits
+limits: 1,000 credits at sign-up
+access:
+- web
+- api
+- cli
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+affiliation: none
+watch:
+  url: https://automatio.ai/pricing
+  contains: ["1,000 credits"]
+status: unverified
+last_verified: null
+added: '2026-12-30'
+evidence:
+- url: https://automatio.ai/pricing
+  quote: "Sign up for free and get 1,000 credits to start."
+  checked: '2026-12-30'

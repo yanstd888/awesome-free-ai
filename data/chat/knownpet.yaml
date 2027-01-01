@@ -1,0 +1,40 @@
+id: knownpet
+name: KnownPet
+category: chat
+url: https://knownpet.com
+summary: Free web AI pet care advisor and pet-food label scanner with daily guest and signed-in chat limits plus no-signup dog and cat calculators.
+free_type: permanent
+limits: 3 guest / 8 signed-in daily chats; 1 photo scan/day + 100 bags; no card required
+access:
+  - web
+requires:
+  account: false
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: ok
+data_use: null
+affiliation: maintainer
+notes: Submitted by the KnownPet team. Core pet care calculators and emergency guidance remain free without signup.
+watch:
+  url: https://knownpet.com/pricing
+  contains:
+    - 3 guest / 8 signed-in daily chats
+    - Start free
+status: unverified
+last_verified: null
+added: '2027-01-01'
+evidence:
+  - url: https://knownpet.com/pricing
+    quote: "3 guest / 8 signed-in daily chats"
+    note: "Free Forever ($0) plan card; compare-plans table lists Photo scans: 1/day + 100 bags."
+    checked: '2027-01-01'
+  - url: https://knownpet.com/pricing
+    quote: "Hidden-chicken scanner (100 US bags + paste + photo)"
+    checked: '2027-01-01'
+  - url: https://knownpet.com/pricing
+    quote: "Start free every day — core tools and emergency guidance stay free forever."
+    checked: '2027-01-01'
+  - url: https://knownpet.com/pricing
+    quote: "Not ready to upgrade? Start free — no card required"
+    checked: '2027-01-01'

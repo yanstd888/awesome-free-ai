@@ -5,7 +5,7 @@ url: https://nexroute.run
 signup_url: https://nexroute.run/register
 summary: OpenAI-compatible API gateway with a permanent free tier on a daily token and request quota for e-mail-registered accounts.
 free_type: permanent
-limits: "100,000 tokens/day, 200 requests/day per account, 1 request/s per key, 2,048 max output tokens; resets 00:00 UTC"
+limits: "100,000 tokens/day, 200 requests/day per account, 1 request/s per key, one at a time, 2,048 max output tokens; resets 00:00 UTC"
 access: [api]
 requires:
   account: true
@@ -21,7 +21,7 @@ models:
   - bge-base-en-v1.5
 commercial_use: null
 tos: ok
-data_use: "Request content is not stored on the server and is not used to train models; it is passed to the provider of the chosen model."
+data_use: "The gateway's server does not store request content and does not use it to train models; content is passed to the provider of the chosen model."
 ninerouterx_id: null
 affiliation: none
 notes: "A personal API key from the dashboard is required. The free models are granite-4.0-h-micro and bge-base-en-v1.5; past the quota a free model is served for the balance."

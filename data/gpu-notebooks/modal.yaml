@@ -9,19 +9,19 @@ access:
 - web
 requires:
   account: true
+notes: "Included compute does not cover Model APIs, which are billed per token from the first request."
 watch:
   url: "https://modal.com/pricing"
   contains: ["$30 of compute", "1 TiB free"]
 tos: ok
 affiliation: none
 status: active
-status_since: '2026-12-16'
-last_verified: '2026-12-19'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://modal.com/pricing
   quote: Starter has no monthly fee and includes $30 of compute (GPUs, CPUs, Memory) per month.
-  checked: '2026-12-19'
+  checked: '2027-01-02'
 - url: https://modal.com/pricing
   quote: Volumes include up to 1 TiB free.
-  checked: '2026-12-19'
+  checked: '2027-01-02'

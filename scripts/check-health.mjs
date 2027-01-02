@@ -48,7 +48,12 @@ async function get(url, { text = false } = {}) {
     const kind = res.ok ? 'ok' : BLOCKED.has(res.status) ? 'blocked' : 'error';
     return { code: res.status, ok: res.ok, kind, body };
   } catch (err) {
-    return { code: 0, ok: false, kind: 'error', error: err.name === 'AbortError' ? 'timeout' : String(err.cause?.code || err.message).slice(0, 120) };
+    const code = err.cause?.code;
+    // Some sites (e.g. gemini.google.com) send headers larger than Node's
+    // default limit. The service answered; the fetcher just cannot read it,
+    // so treat it like a bot block instead of downtime.
+    const kind = code === 'UND_ERR_HEADERS_OVERFLOW' ? 'blocked' : 'error';
+    return { code: 0, ok: false, kind, error: err.name === 'AbortError' ? 'timeout' : String(code || err.message).slice(0, 120) };
   } finally {
     clearTimeout(timer);
   }
@@ -91,7 +96,7 @@ async function check(e) {
       const missing = (e.watch.contains || []).filter((p) => !text.toLowerCase().includes(p.toLowerCase()));
       result.watch = { hash, changed: Boolean(prev.watch?.hash && prev.watch.hash !== hash), missing };
     } else {
-      result.watch = { ...(prev.watch || {}), changed: false, missing: [], fetch: page.kind };
+      result.watch = { ...(prev.watch || {}), changed: false, missing: prev.watch?.missing || [], fetch: page.kind };
     }
   }
 
@@ -136,12 +141,17 @@ entries.forEach((e, i) => {
       body: `The watched page ${e.watch.url} changed since the last check.\n\nRe-read the free terms. If they changed, update \`limits\`, \`evidence\` and \`last_verified\` in \`${file}\` (set \`status: changed\` for 14 days if the change is material). If nothing relevant changed, close this issue.`,
     });
   }
-  if (r.watch?.missing?.length) {
+  // Only phrases that newly disappeared this run are candidates. A phrase
+  // that was already missing last run was already reported; re-issuing it
+  // every day is what flooded the tracker with duplicates.
+  const prevMissing = previous.results?.[e.id]?.watch?.missing || [];
+  const newMissing = (r.watch?.missing || []).filter((m) => !prevMissing.includes(m));
+  if (newMissing.length) {
     issues.push({
       id: e.id,
-      title: `[change] ${e.name} no longer mentions: ${r.watch.missing.join(', ')}`,
+      title: `[change] ${e.name} no longer mentions: ${newMissing.join(', ')}`,
       labels: ['change', 'needs-verification'],
-      body: `The watched page ${e.watch.url} no longer contains ${r.watch.missing.map((m) => `"${m}"`).join(', ')}. The free tier may have changed or moved. Check and update \`${file}\`.`,
+      body: `The watched page ${e.watch.url} no longer contains ${newMissing.map((m) => `"${m}"`).join(', ')}. The free tier may have changed or moved. Check and update \`${file}\`.`,
     });
   }
 });

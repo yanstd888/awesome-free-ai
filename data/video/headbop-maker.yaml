@@ -19,12 +19,12 @@ watch:
   url: https://headbop-maker.net/
   contains: ["Free basic export = 480p, up to 5 s, once a day, small Headbop Maker watermark."]
 status: active
-last_verified: '2026-12-30'
+last_verified: '2027-01-02'
 added: '2026-12-26'
 evidence:
   - url: https://headbop-maker.net/
     quote: "Free basic export = 480p, up to 5 s, once a day, small Headbop Maker watermark."
-    checked: '2026-12-30'
+    checked: '2027-01-02'
   - url: https://headbop-maker.net/
     quote: "Choose a photo or use the sample drawing to preview the movement without an account."
-    checked: '2026-12-30'
+    checked: '2027-01-02'

@@ -3,9 +3,9 @@ name: VideoTranslator.org
 category: video
 url: https://videotranslator.org/
 signup_url: https://videotranslator.org/plans
-summary: "Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews."
+summary: "Ongoing free AI SRT/VTT/ASS subtitle translator and local browser media converters."
 free_type: permanent
-limits: "SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free"
+limits: "SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; /tools converters free"
 access:
   - web
 requires:
@@ -15,23 +15,17 @@ requires:
 tos: ok
 data_use: "Browser converters under /tools run locally; uploaded videos and dubbing tracks are stored privately for 7 days and rendered MP4s for 3 days."
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-28'
-notes: "Submitted by maintainer of VideoTranslator.org. Verified live on 2026-12-28: /tools/srt-translator (50/500 cues) and /tools converters are ongoing free; full-length video translation/dubbing beyond the 2-min preview uses pay-as-you-go credits from $2."
+notes: "Submitted by maintainer of VideoTranslator.org. Verified live on 2027-01-02: /tools/srt-translator (50/500 cues) and /tools converters are ongoing free."
 evidence:
   - url: https://videotranslator.org/tools/srt-translator
     quote: "You can translate up to 50 subtitle cues without signing in, and up to 500 cues per file with a free account."
-    checked: '2026-12-28'
-  - url: https://videotranslator.org/
-    quote: "Free 2-min preview before paying"
-    checked: '2026-12-28'
-  - url: https://videotranslator.org/plans
-    quote: "Review a complete translated project without signing in."
-    checked: '2026-12-28'
+    checked: '2027-01-02'
   - url: https://videotranslator.org/tools
     quote: "All browser-based subtitle, audio and video format converters are free with no watermarks or signup"
-    checked: '2026-12-28'
+    checked: '2027-01-02'
   - url: https://videotranslator.org/privacy-policy
     quote: "Source videos, extracted audio, and generated voice tracks are deleted after 7 days, and exported videos after 3 days"
     checked: '2026-12-28'

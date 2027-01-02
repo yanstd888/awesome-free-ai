@@ -19,15 +19,15 @@ watch:
   url: https://seeli.ai/pricing
   contains: ["100 free sign-up credits"]
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-26'
 evidence:
   - url: https://seeli.ai/pricing
     quote: "Seeli includes 100 free sign-up credits and 0-credit shot planning."
-    checked: '2026-12-26'
+    checked: '2027-01-02'
   - url: https://seeli.ai/pricing
     quote: "New accounts (sign-up bonus) | 100 free credits | Added automatically on sign-up"
-    checked: '2026-12-26'
+    checked: '2027-01-02'
   - url: https://seeli.ai/pricing
     quote: "HappyWan 45s 480p Fast (Native Audio) | 50 cr (5s)"
-    checked: '2026-12-26'
+    checked: '2027-01-02'

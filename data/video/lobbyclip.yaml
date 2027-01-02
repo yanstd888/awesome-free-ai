@@ -1,0 +1,35 @@
+id: lobbyclip
+name: LobbyClip
+category: video
+url: https://www.lobbyclip.com/
+summary: AI duo video from two photos, with one lifetime free trial video for Google accounts during daily trial hours.
+free_type: trial
+limits: One lifetime 3-second 480p trial per Google account, 16:00-10:00 Beijing time (UTC+8), subject to capacity
+access: [web]
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: Google sign-in
+commercial_use: null
+tos: caution
+data_use: "Starting an AI video sends photos to Kie.ai for processing; video task records are retained for up to 14 days."
+ninerouterx_id: null
+affiliation: none
+notes: Submitted with the creator's authorization. The trial is reserved on submission, including uncertain or failed tasks. Paid videos from $4.99 with no subscription.
+watch:
+  url: https://www.lobbyclip.com/
+  contains: [one lifetime free 3-second, 480p trial]
+status: active
+last_verified: 2027-01-02
+added: 2027-01-02
+evidence:
+  - url: https://www.lobbyclip.com/
+    quote: "Sign in with Google for one lifetime free 3-second, 480p trial during daily trial hours."
+    checked: 2027-01-02
+  - url: https://www.lobbyclip.com/
+    quote: "Submit between 16:00 and 10:00 the next day, Beijing time (UTC+8), when generation is enabled and capacity is available."
+    checked: 2027-01-02
+  - url: https://www.lobbyclip.com/
+    quote: "Starting an AI video sends your photos to Kie.ai for processing. Video task records are retained for up to 14 days."
+    checked: 2027-01-02

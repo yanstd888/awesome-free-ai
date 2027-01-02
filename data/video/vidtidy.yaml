@@ -3,9 +3,9 @@ name: VidTidy
 category: video
 url: https://vidtidy.cn
 signup_url: https://vidtidy.cn
-summary: AI video and photo cleanup tools with 50 free credits on signup.
+summary: AI video and photo cleanup tools with free credits on signup.
 free_type: trial
-limits: "50 free signup credits (1 credit ≈ ¥0.01; subtitle removal 60 credits/min, min 30); 1 free cloud AI-detection recheck per day"
+limits: "50 free signup credits (1 credit ≈ ¥0.01; subtitle removal 60 credits/min, min 30)"
 access: [web]
 requires:
   account: true
@@ -16,23 +16,19 @@ tos: ok
 data_use: null
 ninerouterx_id: null
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-29'
 notes: "Signup grants 50 credits. Local tools (extract audio, crop, merge, compress) are free without login; server-side subtitle removal and repair require an account. Submitted by the VidTidy team; this listing is editorial and unaffiliated."
 evidence:
   - url: https://vidtidy.cn
     quote: "注册即送 50 积分"
     note: "Homepage banner; signup grants 50 free credits."
-    checked: '2026-12-29'
+    checked: '2027-01-02'
   - url: https://vidtidy.cn
     quote: "1 积分 ≈ 0.01 元"
     note: "Credit value; subtitle removal and repair cost 60 credits/min (30-credit minimum for subtitle removal)."
-    checked: '2026-12-29'
-  - url: https://vidtidy.cn
-    quote: "云端复检每天免费1次"
-    note: "AI image and video detection: local scan is free; cloud recheck is free once per day."
-    checked: '2026-12-29'
+    checked: '2027-01-02'
   - url: https://vidtidy.cn/privacy
     quote: "本地上传的文件存放于服务商的临时存储空间，约 6 小时后自动删除"
     note: "Privacy policy; processed outputs are deleted after 2 hours, and personal information is not provided, sold or shared with third parties except as needed for the service."

@@ -21,8 +21,7 @@ watch:
 tos: ok
 affiliation: none
 status: active
-status_since: '2026-12-16'
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://chatgpt.com/pricing/
@@ -30,7 +29,7 @@ evidence:
   checked: '2026-12-16'
 - url: https://openai.com/chatgpt/pricing/
   quote: "The free version of ChatGPT is available to everyone."
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://openai.com/chatgpt/pricing/
   quote: "Unlimited text chats with GPT-6"
-  checked: '2026-12-16'
+  checked: '2027-01-02'

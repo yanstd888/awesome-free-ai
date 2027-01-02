@@ -6,14 +6,14 @@
   "updated": "2027-01-02",
   "bot_checked_at": "2027-01-01T08:15:27.859Z",
   "counts": {
-    "total": 323,
+    "total": 324,
     "verified": 288,
     "by_category": {
       "llm-api": 94,
       "chat": 22,
       "coding": 38,
       "image": 24,
-      "video": 21,
+      "video": 22,
       "audio": 28,
       "embeddings-rag": 16,
       "gpu-notebooks": 6,
@@ -9105,6 +9105,65 @@
       "display_status": "active",
       "bot_checked_at": "2027-01-01T08:14:57.025Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/wan-video/"
+    },
+    {
+      "id": "fastfaceswap",
+      "name": "FastFaceSwap",
+      "category": "video",
+      "url": "https://fastfaceswap.live",
+      "summary": "Real-time face swap and live camera restyle for video calls and streams, rendered on cloud GPUs, with 18 one-time free credits and no credit card required.",
+      "free_type": "trial",
+      "limits": "18 one-time credits (60 seconds at 720p or 30 seconds at 1080p)",
+      "access": [
+        "web",
+        "app"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": "Live webcam and output video streams are not recorded or stored on disk; personal data is not sold.",
+      "tags": [
+        "video",
+        "face-swap",
+        "live",
+        "virtual-camera"
+      ],
+      "affiliation": "none",
+      "notes": "Submitter disclosure — submitted by the FastFaceSwap team; service is limited to users aged 18 or older. Buying any credit pack permanently unlocks 1080p, watermark-free output, commercial use and the virtual camera. Also available as a Chrome extension and a Windows/macOS desktop app.",
+      "watch": {
+        "url": "https://fastfaceswap.live/pricing",
+        "contains": [
+          "18 credits",
+          "no credit card required"
+        ]
+      },
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2026-12-31",
+      "evidence": [
+        {
+          "url": "https://fastfaceswap.live/pricing",
+          "quote": "Signing up is free and grants 18 credits — 60 seconds on FastSwap Flash or 30 seconds on FastSwap Pro — with no credit card required, so you can verify live quality on your own camera first.",
+          "checked": "2026-12-31"
+        },
+        {
+          "url": "https://fastfaceswap.live/privacy-policy",
+          "quote": "We do not record, archive, or store your live webcam or AI output video streams on disk.",
+          "checked": "2026-12-31"
+        },
+        {
+          "url": "https://fastfaceswap.live/privacy-policy",
+          "quote": "We never sell personal data or biometric templates to third parties.",
+          "checked": "2026-12-31"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/fastfaceswap/"
     },
     {
       "id": "grokvideo",

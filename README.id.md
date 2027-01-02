@@ -28,7 +28,7 @@ AWESOME FREE AI                           2027-01-02
  22  Aplikasi chat                             $0.00
  38  Agent coding dan IDE                      $0.00
  24  Pembuatan gambar                          $0.00
- 21  Pembuatan video                           $0.00
+ 22  Pembuatan video                           $0.00
  28  Audio                                     $0.00
  16  Embeddings dan RAG                        $0.00
   6  GPU dan notebook                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-323  layanan, semuanya bersumber
+324  layanan, semuanya bersumber
 288  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 323 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 324 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -303,7 +303,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 24 layanan. 2
 
 ## Pembuatan video
 
-Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 21 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/video/).
+Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 22 layanan. 17 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/video/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -324,6 +324,7 @@ Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 
 | [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/) | AI video studio with free script and storyboard planning plus sign-up credits for rendering. | 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits | belum diketahui | 2026-12-26 |
 | [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/) | Free plan plus credit-based AI video generation. | Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec | belum diketahui | 2026-12-16 |
 | [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/) | Open-weight video model; free to self-host on a capable GPU. | tidak dipublikasikan |  | 2026-12-16 |
+| [FastFaceSwap](https://awesome-free-ai.yanstd.dev/s/fastfaceswap/) | Real-time face swap and live camera restyle for video calls and streams, rendered on cloud GPUs, with 18 one-time free credits and no credit card required. | 18 one-time credits (60 seconds at 720p or 30 seconds at 1080p) | tanpa kartu | belum |
 | [Grok Video Generator](https://awesome-free-ai.yanstd.dev/s/grokvideo/) | 1 free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits. | 1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr) | tanpa daftar | belum |
 | [NENE Video](https://awesome-free-ai.yanstd.dev/s/nene-video/) | Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server. | 1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90 | tanpa daftar | belum |
 | [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/) | Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. | SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free | tanpa daftar | belum |

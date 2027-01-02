@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 323 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
+> Curated, machine-readable list of free AI services: 324 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -215,6 +215,7 @@
 - [Seeli.ai](https://awesome-free-ai.yanstd.dev/s/seeli/): AI video studio with free script and storyboard planning plus sign-up credits for rendering. Limits: 100 free sign-up credits once; 0-credit planning; 5s 480p renders from 50 credits. Verified 2026-12-26.
 - [Vidu](https://awesome-free-ai.yanstd.dev/s/vidu/): Free plan plus credit-based AI video generation. Limits: Free: $0/month; 10 references/month; Q4 540P uses 2 credits/sec. Verified 2026-12-16.
 - [Wan 2.2](https://awesome-free-ai.yanstd.dev/s/wan-video/): Open-weight video model; free to self-host on a capable GPU. Verified 2026-12-16.
+- [FastFaceSwap](https://awesome-free-ai.yanstd.dev/s/fastfaceswap/): Real-time face swap and live camera restyle for video calls and streams, rendered on cloud GPUs, with 18 one-time free credits and no credit card required. Limits: 18 one-time credits (60 seconds at 720p or 30 seconds at 1080p). Not verified yet.
 - [Grok Video Generator](https://awesome-free-ai.yanstd.dev/s/grokvideo/): 1 free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits. Limits: 1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr). Not verified yet.
 - [NENE Video](https://awesome-free-ai.yanstd.dev/s/nene-video/): Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server. Limits: 1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90. Not verified yet.
 - [VideoTranslator.org](https://awesome-free-ai.yanstd.dev/s/videotranslator/): Ongoing free AI SRT/VTT/ASS subtitle translator, local browser media converters, interactive demo, and free 2-minute video previews. Limits: SRT/VTT/ASS translator: 50 cues no signup, 500 signed in; video tasks: free 2-min preview before paying; /tools converters free. Not verified yet.

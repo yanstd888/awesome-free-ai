@@ -35,9 +35,12 @@ jobs:
           gh label create health --color B60205 --force >/dev/null
           gh label create change --color FBCA04 --force >/dev/null
           gh label create needs-verification --color 0E8A16 --force >/dev/null
+          open_titles=$(gh api --paginate "repos/${GITHUB_REPOSITORY}/issues?state=open&labels=change&per_page=100" --jq '.[].title')
+          open_titles+=$'\n'
+          open_titles+=$(gh api --paginate "repos/${GITHUB_REPOSITORY}/issues?state=open&labels=health&per_page=100" --jq '.[].title')
           jq -c '.[]' status/issues.json | while read -r issue; do
             title=$(echo "$issue" | jq -r .title)
-            if gh issue list --state open --search "in:title \"$title\"" --json number --jq 'length' | grep -q '^0$'; then
+            if ! grep -Fxq "$title" <<<"$open_titles"; then
               labels=$(echo "$issue" | jq -r '.labels | join(",")')
               echo "$issue" | jq -r .body | gh issue create --title "$title" --label "$labels" --body-file -
             fi

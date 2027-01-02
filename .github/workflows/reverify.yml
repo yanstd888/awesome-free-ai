@@ -20,4 +20,9 @@ jobs:
         run: |
           gh label create good-first-issue --color 7057FF --force >/dev/null
           title="Re-verify free terms ($(date -u +%Y-%m))"
-          gh issue create --title "$title" --label "needs-verification,good-first-issue" --body-file status/reverify.md
+          open_titles=$(gh api --paginate "repos/${GITHUB_REPOSITORY}/issues?state=open&labels=needs-verification&per_page=100" --jq '.[].title')
+          if grep -Fxq "$title" <<<"$open_titles"; then
+            echo "Tracking issue already open: $title"
+          else
+            gh issue create --title "$title" --label "needs-verification,good-first-issue" --body-file status/reverify.md
+          fi

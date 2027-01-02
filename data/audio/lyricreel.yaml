@@ -1,0 +1,55 @@
+id: lyricreel
+name: LyricReel
+category: audio
+url: https://lyricreel.app/
+summary: Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with free 720p H.264 exports and no watermark.
+summary_i18n:
+  zh-CN: 浏览器本地运行的歌词视频与卡拉 OK 字幕视频制作工具，支持音频可视化、免登录免费导出 720p 无水印 MP4，音视频不上传服务器。
+free_type: permanent
+limits: "Unlimited free 720p 30fps MP4 exports, no watermark or signup; optional one-time passes for 1080p/60fps ($4.90/24h) or 4K"
+access:
+  - web
+requires:
+  account: false
+  credit_card: false
+  phone: false
+tos: ok
+data_use: Songs, images, and lyrics stay in the browser and are not uploaded; optional speech models load from Hugging Face CDN without sending audio.
+commercial_use: true
+tags:
+  - audio
+  - music
+  - visualizer
+  - lyric-video
+  - local-first
+affiliation: none
+notes: "Submitter disclosure — submitted by a team member affiliated with LyricReel (schema affiliation=none since it is not run by list maintainers or sponsored). Free MP4 exports are 720p 30fps, no watermark. Optional paid passes unlock 1080p/60fps or 4K."
+watch:
+  url: https://lyricreel.app/pricing
+  contains:
+    - Free MP4s have no watermark and no outro card.
+    - Unlimited free exports
+status: unverified
+last_verified: null
+added: '2026-12-31'
+evidence:
+  - url: https://lyricreel.app/pricing
+    quote: "Unlimited free exports · No sign-up"
+    note: Pricing page documenting unlimited free 720p 30fps exports without signup.
+    checked: '2026-12-31'
+  - url: https://lyricreel.app/pricing
+    quote: "Free MP4s have no watermark and no outro card."
+    note: Pricing page confirming watermark-free free MP4 exports.
+    checked: '2026-12-31'
+  - url: https://lyricreel.app/privacy
+    quote: "Songs, images and lyrics you add are processed only in your browser. They are not uploaded to LyricReel or anyone else."
+    note: Privacy policy confirming browser-local processing with zero uploads.
+    checked: '2026-12-31'
+  - url: https://lyricreel.app/privacy
+    quote: "the speech model is downloaded from Hugging Face's CDN to your browser; your audio is not sent there."
+    note: Privacy policy confirming user audio is never sent to Hugging Face CDN.
+    checked: '2026-12-31'
+  - url: https://lyricreel.app/terms
+    quote: "You keep all rights to what you make."
+    note: Terms of use confirming users retain full rights to exported videos.
+    checked: '2026-12-31'

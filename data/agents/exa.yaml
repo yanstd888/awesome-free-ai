@@ -15,16 +15,15 @@ requires:
   phone: null
 affiliation: none
 tos: ok
-notes: No payment method required. The $10 monthly credit is about 2,500 Lite searches.
+notes: "No payment method required. The $10 monthly credit is about 2,500 Lite searches. A separate startup program offers up to $15,000 in credits for eligible startups."
 watch:
   url: https://exa.ai/pricing
   contains:
   - $10 credits a month plus a $10 bonus
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://exa.ai/pricing
   quote: $10 credits a month plus a $10 bonus
-  checked: '2026-12-18'
+  checked: '2027-01-02'

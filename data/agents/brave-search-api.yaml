@@ -11,8 +11,9 @@ access:
 - api
 requires:
   account: true
-  credit_card: null
+  credit_card: true
   phone: null
+  other: "Card required as anti-fraud identity check; not charged when only using free monthly credits"
 affiliation: none
 tos: ok
 notes: Free calls are credited monthly. Paid usage is prepaid; exact per-query rates vary by endpoint.
@@ -21,10 +22,12 @@ watch:
   contains:
   - Up to $20 in free calls every month
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://brave.com/search/api/
   quote: Up to $20 in free calls every month
-  checked: '2026-12-18'
+  checked: '2027-01-02'
+- url: https://brave.com/search/api/
+  quote: "For users who only plan to use the free monthly credits, the card is only used to confirm your identity and will not be charged."
+  checked: '2027-01-02'

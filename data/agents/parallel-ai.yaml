@@ -6,7 +6,7 @@ summary: Free web search through Parallel's MCP server, with no account needed.
 summary_i18n:
   id: Pencarian web gratis lewat server MCP Parallel, tanpa akun.
 free_type: permanent
-limits: Not published; free MCP web search without an account
+limits: Variable limits, enough for personal use; free hosted MCP web search without an account
 access:
 - api
 requires:
@@ -19,12 +19,11 @@ notes: Build gives $5 free monthly with a card on file plus up to $80 at signup;
 watch:
   url: https://parallel.ai/pricing
   contains:
-  - Free web search in your own AI tools
+  - free hosted MCP server
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://parallel.ai/pricing
-  quote: Free web search in your own AI tools
-  checked: '2026-12-18'
+  quote: "Parallel Search is also available via a free hosted MCP server, which is suitable for personal/hobbyist use."
+  checked: '2027-01-02'

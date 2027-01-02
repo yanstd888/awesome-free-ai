@@ -5,7 +5,7 @@ url: https://upvotepulse.com/
 signup_url: https://upvotepulse.com/sign-up
 summary: Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance.
 free_type: permanent
-limits: Up to 50 requests and 12,500 credits per UTC month. Up to 25 items per page, 1 QPS, 1 concurrent request.
+limits: Up to 50 requests and 12,500 credits per UTC month. Up to 25 items per page, 1 QPS.
 access: [api]
 requires:
   account: true
@@ -16,13 +16,13 @@ tos: ok
 data_use: null
 affiliation: none
 notes: Verified accounts only. Cache-first, with a global daily cap. Comment reads can exhaust credits before the request cap. No rollover. Renewal pauses after 60 inactive days until verified sign-in. Managed monitors cost extra. Submitted by UpvotePulse.
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-28'
 evidence:
   - url: https://upvotepulse.com/pricing/
-    quote: "Free Developer includes up to 50 requests/month (12,500 credits · ~31 comment reads) with no card required."
-    checked: '2026-12-28'
+    quote: "Free Developer Up to 50 requests/month (12,500 credits · ~31 comment reads) · no card required · REST, Hosted MCP & webhook sandbox"
+    checked: '2027-01-02'
   - url: https://upvotepulse.com/terms/
     quote: "Eligible newly verified accounts receive a recurring monthly Free Developer allowance of 12,500 credits, 50 requests, and a monthly free-tier live-fetch allowance per UTC calendar month with zero credit card required"
     note: Section 4 also specifies the page, rate and concurrency limits, daily spend cap and inactivity policy.

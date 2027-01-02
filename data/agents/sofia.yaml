@@ -25,16 +25,16 @@ watch:
 evidence:
   - url: https://www.sofia-post.com/en/pricing
     quote: "Free Free No time limit. Publish on your own, no credit card needed 4 posts per network per month Every available network"
-    checked: 2026-12-28
+    checked: '2027-01-02'
   - url: https://www.sofia-post.com/en/pricing
     quote: "What happens once my 4 posts of the month are out? They come back the following month."
-    checked: 2026-12-28
+    checked: '2027-01-02'
   - url: https://www.sofia-post.com/en/pricing
     quote: "Sofia on WhatsApp API, Zapier, n8n, ChatGPT and Claude"
-    checked: 2026-12-28
+    checked: '2027-01-02'
   - url: https://www.sofia-post.com/en/privacy-policy
     quote: "We do not use content from your connected Meta accounts to train any public AI model."
     checked: 2026-12-28
-last_verified: 2026-12-28
+last_verified: '2027-01-02'
 added: 2026-12-28
-notes: Free plan includes WhatsApp chat plus API, Zapier, n8n, ChatGPT and Claude integration. WhatsApp routing still needs a WhatsApp account, and publishing needs the destination networks connected.
+notes: "Free plan includes WhatsApp chat plus API, Zapier, n8n, ChatGPT and Claude integration. WhatsApp routing still needs a WhatsApp account, and publishing needs the destination networks connected. Free plan also includes 20 messages a month to Sofia, shared between WhatsApp and the app."

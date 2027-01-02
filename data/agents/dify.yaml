@@ -12,14 +12,14 @@ open_source:
   repo: https://github.com/langgenius/dify
 watch:
   url: "https://raw.githubusercontent.com/langgenius/dify/main/LICENSE"
-  contains: ["Apache License Version 2.0, January 2004"]
+  contains: ["Apache License", "Version 2.0, January 2004"]
 tos: ok
 affiliation: none
 status: changed
 status_since: '2026-12-29'
-last_verified: '2026-12-29'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://raw.githubusercontent.com/langgenius/dify/main/LICENSE
   quote: Apache License Version 2.0, January 2004
-  checked: '2026-12-29'
+  checked: '2027-01-02'

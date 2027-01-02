@@ -18,7 +18,7 @@ api:
   models_endpoint_public: false
 commercial_use: null
 tos: ok
-data_use: "Data is processed in the EU."
+data_use: null
 ninerouterx_id: null
 affiliation: none
 notes: "The monthly allowance is shared by all Inola models."

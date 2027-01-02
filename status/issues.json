@@ -9,33 +9,6 @@
     "body": "The watched page https://apify.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/apify.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "automatio",
-    "title": "[change] Automatio pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://automatio.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/automatio.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "brave-search-api",
-    "title": "[change] Brave Search API pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://brave.com/search/api/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/brave-search-api.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "exa",
-    "title": "[change] Exa pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://exa.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/exa.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
     "id": "firecrawl",
     "title": "[change] Firecrawl pricing page changed",
     "labels": [
@@ -43,33 +16,6 @@
       "needs-verification"
     ],
     "body": "The watched page https://www.firecrawl.dev/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/firecrawl.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "parallel-ai",
-    "title": "[change] Parallel AI pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://parallel.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/parallel-ai.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "sofia",
-    "title": "[change] Sofia pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://www.sofia-post.com/en/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/sofia.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "tavily",
-    "title": "[change] Tavily pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://tavily.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/agents/tavily.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "arcmira-speech-glossary",
@@ -81,31 +27,13 @@
     "body": "The watched page https://arcmira.com/speech-glossary/readme changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/audio/arcmira-speech-glossary.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "audio-visualizer-online-transcriber",
-    "title": "[change] Audio Visualizer Online — Local Audio Transcriber pricing page changed",
+    "id": "cue-by-sophon",
+    "title": "[change] Cue by Sophon pricing page changed",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://audiovisualizeronline.com/audio-transcriber changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/audio/audio-visualizer-online-transcriber.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "hookreel",
-    "title": "[change] HookReel pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://hookreel.io/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/audio/hookreel.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "speechmatics",
-    "title": "[change] Speechmatics pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://www.speechmatics.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/audio/speechmatics.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+    "body": "The watched page https://heycue.io/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/audio/cue-by-sophon.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "alook",
@@ -117,33 +45,6 @@
     "body": "The watched page https://alook.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/chat/alook.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "chatgpt",
-    "title": "[change] ChatGPT pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://openai.com/chatgpt/pricing/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/chat/chatgpt.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "freebuff",
-    "title": "[change] Freebuff pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://freebuff.com/free changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/chat/freebuff.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "modal",
-    "title": "[change] Modal pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://modal.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/gpu-notebooks/modal.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
     "id": "cv-cm-ai-image-generator",
     "title": "[change] cv.cm AI Image Generator pricing page changed",
     "labels": [
@@ -151,15 +52,6 @@
       "needs-verification"
     ],
     "body": "The watched page https://cv.cm/en/ai-image-generator/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/image/cv-cm-ai-image-generator.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "photoroom-api",
-    "title": "[change] Photoroom API pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://www.photoroom.com/api/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/image/photoroom-api.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "runware",
@@ -171,51 +63,6 @@
     "body": "The watched page https://runware.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/image/runware.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "tattoo-stencil-online",
-    "title": "[change] Tattoo Stencil Online pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://tattoostencilonline.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/image/tattoo-stencil-online.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "unlimited-ai-image",
-    "title": "[change] Unlimited AI Image pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://unlimitedaiimage.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/image/unlimited-ai-image.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "veselo-tools",
-    "title": "[change] Veselo Free Tools pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://veselo.ai/instrumenty changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/image/veselo-tools.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "100milionseek",
-    "title": "[change] 100milionseek pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://100milionseek.top/docs changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/100milionseek.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "ai-horde",
-    "title": "[change] AI Horde pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://aihorde.net/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/ai-horde.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
     "id": "aihubmix",
     "title": "[change] AIHubMix pricing page changed",
     "labels": [
@@ -225,22 +72,22 @@
     "body": "The watched page https://aihubmix.com/models/free changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/aihubmix.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "aion-labs",
-    "title": "[change] Aion Labs pricing page changed",
+    "id": "alibaba-model-studio",
+    "title": "[change] Alibaba Cloud Model Studio pricing page changed",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://www.aionlabs.ai/docs/rate-limits/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/aion-labs.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+    "body": "The watched page https://www.alibabacloud.com/help/en/model-studio/new-free-quota changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/alibaba-model-studio.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "api-airforce",
-    "title": "[change] API Airforce pricing page changed",
+    "id": "amd-token-lab",
+    "title": "[change] AMD Token Lab pricing page changed",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://api.airforce/terms/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/api-airforce.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+    "body": "The watched page https://developer.amd.com/ai-developer-program/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/amd-token-lab.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "baseten",
@@ -259,15 +106,6 @@
       "needs-verification"
     ],
     "body": "The watched page https://bazaarlink.ai/free changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/bazaarlink.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "bf16",
-    "title": "[change] BF16 pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://bf16.ai/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/bf16.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "blockrun",
@@ -324,15 +162,6 @@
     "body": "The watched page https://freepi.ai/docs/models-and-limits changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/freepi.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "grexlabs",
-    "title": "[change] GrexLabs pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://www.grexlabs.in/faq changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/grexlabs.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
     "id": "inpherio",
     "title": "[change] Inpherio pricing page changed",
     "labels": [
@@ -343,12 +172,21 @@
   },
   {
     "id": "kilo-gateway",
-    "title": "[change] Kilo Gateway pricing page changed",
+    "title": "[change] Kilo Gateway no longer mentions: start coding with AI immediately using free models",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://kilo.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/kilo-gateway.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+    "body": "The watched page https://kilo.ai/pricing no longer contains \"start coding with AI immediately using free models\". The free tier may have changed or moved. Check and update `data/llm-api/kilo-gateway.yaml`."
+  },
+  {
+    "id": "kiosapi",
+    "title": "[change] KiosAPI pricing page changed",
+    "labels": [
+      "change",
+      "needs-verification"
+    ],
+    "body": "The watched page https://kiosapi.id/docs changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/kiosapi.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "llmtr",
@@ -358,24 +196,6 @@
       "needs-verification"
     ],
     "body": "The watched page https://llmtr.com/llms-full.txt changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/llmtr.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "munito",
-    "title": "[change] Munito pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://docs.munito.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/munito.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "nvidia-nim",
-    "title": "[change] NVIDIA NIM pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://build.nvidia.com changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/nvidia-nim.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "opencode-zen",
@@ -396,33 +216,6 @@
     "body": "The watched page https://openrouter.ai/docs/api_reference/limits changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/openrouter-free.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "opper",
-    "title": "[change] Opper pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://opper.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/opper.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "plugsky",
-    "title": "[change] Plugsky pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://plugsky.com/docs changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/plugsky.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "regolo-ai",
-    "title": "[change] Regolo.ai pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://regolo.ai/pricing/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/regolo-ai.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
     "id": "requesty",
     "title": "[change] Requesty pricing page changed",
     "labels": [
@@ -441,49 +234,22 @@
     "body": "The watched page https://docs.routeway.ai/getting-started/faq changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/routeway.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "scaleway-generative-apis",
-    "title": "[change] Scaleway Generative APIs pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://www.scaleway.com/en/pricing/model-as-a-service/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/scaleway-generative-apis.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
     "id": "sensenova",
-    "title": "[change] SenseNova pricing page changed",
+    "title": "[change] SenseNova no longer mentions: 公测期完全免费开放",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://www.sensenova.cn/token-plan changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/sensenova.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "sensenova",
-    "title": "[change] SenseNova no longer mentions: 60,000 积分 / 5 小时",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://www.sensenova.cn/token-plan no longer contains \"60,000 积分 / 5 小时\". The free tier may have changed or moved. Check and update `data/llm-api/sensenova.yaml`."
-  },
-  {
-    "id": "siliconflow",
-    "title": "[change] SiliconFlow pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://siliconflow.cn/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/siliconflow.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+    "body": "The watched page https://www.sensenova.cn/token-plan no longer contains \"公测期完全免费开放\". The free tier may have changed or moved. Check and update `data/llm-api/sensenova.yaml`."
   },
   {
     "id": "supertoken",
-    "title": "[change] SuperToken no longer mentions: 200 juta token per hari untuk seluruh pengguna",
+    "title": "[change] SuperToken pricing page changed",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://std.ai.id/free no longer contains \"200 juta token per hari untuk seluruh pengguna\". The free tier may have changed or moved. Check and update `data/llm-api/supertoken.yaml`."
+    "body": "The watched page https://supertoken.id/free/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/supertoken.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "token-harbor",
@@ -495,13 +261,13 @@
     "body": "The watched page https://tokenharbor.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/token-harbor.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "token-harbor",
-    "title": "[change] Token Harbor no longer mentions: Free allowance Resets on a rolling 7-day period",
+    "id": "uncensoredlabs",
+    "title": "[change] UncensoredLabs pricing page changed",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://tokenharbor.ai/pricing no longer contains \"Free allowance Resets on a rolling 7-day period\". The free tier may have changed or moved. Check and update `data/llm-api/token-harbor.yaml`."
+    "body": "The watched page https://uncensoredlabs.dev/models/qwen4-35b-a3b-abliterated changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/uncensoredlabs.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "vaaya",
@@ -513,31 +279,13 @@
     "body": "The watched page https://vaaya.ai/free-llm-api changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/vaaya.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
-    "id": "zro-moonmath",
-    "title": "[change] Zro MoonMath pricing page changed",
+    "id": "headbop-maker",
+    "title": "[change] Headbop Maker pricing page changed",
     "labels": [
       "change",
       "needs-verification"
     ],
-    "body": "The watched page https://zro.moonmath.ai/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/llm-api/zro-moonmath.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "clipreap",
-    "title": "[change] ClipReap pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://freeaiclipper.com/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/video/clipreap.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
-  },
-  {
-    "id": "marly-studio",
-    "title": "[change] Marly Studio pricing page changed",
-    "labels": [
-      "change",
-      "needs-verification"
-    ],
-    "body": "The watched page https://marly.studio/pricing changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/video/marly-studio.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
+    "body": "The watched page https://headbop-maker.net/ changed since the last check.\n\nRe-read the free terms. If they changed, update `limits`, `evidence` and `last_verified` in `data/video/headbop-maker.yaml` (set `status: changed` for 14 days if the change is material). If nothing relevant changed, close this issue."
   },
   {
     "id": "seeli",

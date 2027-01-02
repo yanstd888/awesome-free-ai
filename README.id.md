@@ -39,7 +39,7 @@ AWESOME FREE AI                           2027-01-02
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
 327  layanan, semuanya bersumber
-299  diverifikasi manusia
+301  diverifikasi manusia
 TOTAL                                          $0.00
 ```
 
@@ -63,6 +63,7 @@ Pilihan terverifikasi untuk kebutuhan paling umum.
 | --- | --- | --- |
 | API LLM gratis | [Google AI Studio (Gemini API)](https://awesome-free-ai.yanstd.dev/s/google-ai-studio/) | Request gratis harian untuk model Gemini Flash |
 | API gratis tercepat | [Groq](https://awesome-free-ai.yanstd.dev/s/groq/) | Inferensi LPU dengan jatah gratis harian |
+| Pembuatan gambar | [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Buat dan edit gambar di aplikasi Gemini gratis |
 | Pembuatan video | [Kling AI](https://awesome-free-ai.yanstd.dev/s/kling/) | Kredit gratis harian untuk klip pendek |
 | Text-to-speech | [ElevenLabs](https://awesome-free-ai.yanstd.dev/s/elevenlabs/) | Kredit gratis bulanan untuk proyek pribadi |
 | GPU gratis | [Kaggle Notebooks](https://awesome-free-ai.yanstd.dev/s/kaggle-notebooks/) | Kuota GPU mingguan yang jelas |
@@ -192,7 +193,7 @@ API key dengan free tier, model gratis, atau kredit pendaftaran. Sebagian besar 
 
 ## Aplikasi chat
 
-Asisten AI gratis di browser atau ponsel. 22 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/chat/).
+Asisten AI gratis di browser atau ponsel. 22 layanan. 21 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -203,6 +204,7 @@ Asisten AI gratis di browser atau ponsel. 22 layanan. 20 diverifikasi manusia. [
 | [DeepSeek Chat](https://awesome-free-ai.yanstd.dev/s/deepseek-chat/) | Web and app chat with DeepSeek's latest models, including reasoning mode. | Not published | belum diketahui | 2026-12-17 |
 | [Duck.ai](https://awesome-free-ai.yanstd.dev/s/duck-ai/) | Private free chat with several third-party models, anonymized by DuckDuckGo. | tidak dipublikasikan | belum diketahui | 2026-12-16 |
 | [Freebuff](https://awesome-free-ai.yanstd.dev/s/freebuff/) | Free unlimited AI chat, assistant and coding agent paid for by ads, on web, desktop and CLI. | Unlimited free use; one ad banner; one account per person | tanpa kartu | 2027-01-02 |
+| [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB. | Your limit refreshes every 5 hours until you reach your weekly limit. | belum diketahui | 2026-12-16 |
 | [Grok](https://awesome-free-ai.yanstd.dev/s/grok/) | Free plan with limited AI usage and chat requests on Grok. | Limited AI usage and limited chat requests | belum diketahui | 2026-12-16 |
 | [Jivam AI](https://awesome-free-ai.yanstd.dev/s/jivam-ai/) | Free desktop chat app for Windows, macOS and Ubuntu; managed plan gives 50 messages/day, or bring your own Sarvam AI or Krutrim Cloud key. | 50 messages/day on managed free plan; BYOK has no app limit (provider limits apply) | tanpa kartu, Sarvam AI or Krutrim Cloud key for BYOK; Jivam account for managed plan | 2026-12-17 |
 | [Kimi](https://awesome-free-ai.yanstd.dev/s/kimi/) | Chat with Moonshot's Kimi models and long-context document reading. | Free plan: $0; 1 agent concurrent task | belum diketahui | 2026-12-16 |
@@ -217,7 +219,6 @@ Asisten AI gratis di browser atau ponsel. 22 layanan. 20 diverifikasi manusia. [
 | [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 messages per day with premium Models; no API Credits; resets 00:00 UTC | tanpa kartu | 2027-01-02 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | tanpa daftar | 2026-12-16 |
 | [KnownPet](https://awesome-free-ai.yanstd.dev/s/knownpet/) | Free web AI pet care advisor and pet-food label scanner with daily guest and signed-in chat limits plus no-signup dog and cat calculators. | 3 guest / 8 signed-in daily chats; 3 photo scans/day + 100 bags; no card required | tanpa daftar | belum |
-| [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Asisten Gemini gratis dengan akses ke Gemini, fitur terbatas, dan penyimpanan cloud 15 GB. | Your limit refreshes every 5 hours until you reach your weekly limit. | belum diketahui | tidak tersedia |
 
 <a id="coding"></a>
 
@@ -270,7 +271,7 @@ Editor, agent terminal, dan app builder dengan paket gratis atau pakai key sendi
 
 ## Pembuatan gambar
 
-Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 25 layanan. 24 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
+Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 25 layanan. 25 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/image/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -284,6 +285,7 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 25 layanan. 2
 | [Dreamina image](https://awesome-free-ai.yanstd.dev/s/dreamina-image/) | Daily free credits for image generation in CapCut's Dreamina. | Free daily credits | belum diketahui | 2026-12-16 |
 | [E-Labs Free AI Image Generator](https://awesome-free-ai.yanstd.dev/s/e-labs-image/) | Free daily FLUX.1 Schnell images in the browser with a free account, drawn from a shared daily pool. | 5 images/day per signed-in account while the daily free pool lasts; resets at midnight UTC | tanpa kartu | 2027-01-02 |
 | [FLUX open models](https://awesome-free-ai.yanstd.dev/s/flux-open/) | Open-weight image models to run locally; check each model's license. | tidak dipublikasikan |  | 2026-12-16 |
+| [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | 2026-12-16 |
 | [Grok Video Generator](https://awesome-free-ai.yanstd.dev/s/grokvideo/) | Free daily 1K preview frame (still image) with no sign-up; video generation uses paid credits. | 1 free daily 1K preview frame (still image, no sign-up); 480p and 720p HD video uses paid credits; packs from $9.90 (180 cr) | tanpa daftar | 2027-01-02 |
 | [ImgAI](https://awesome-free-ai.yanstd.dev/s/imgai/) | Image and video generator with free sign-up credits and daily check-in credits for models from OpenAI, Google, FLUX and ByteDance. | 50 sign-up credits once; daily check-in 5-30 credits/day, 100 over 7 days; images from 13 credits | belum diketahui | 2026-12-26 |
 | [Krea](https://awesome-free-ai.yanstd.dev/s/krea-image/) | Image generation with a free signup tier; limits are not published. | Not published | belum diketahui | 2026-12-16 |
@@ -298,7 +300,6 @@ Buat dan edit gambar gratis, lewat browser, API, atau GPU sendiri. 25 layanan. 2
 | [Unlimited AI Image](https://awesome-free-ai.yanstd.dev/s/unlimited-ai-image/) | Free daily watermarked 1K image preview with no signup; paid plans from $99/mo add commercial rights. | 1 watermarked 1K preview per day per browser and IP, no login; commercial plans from $99/mo | tanpa daftar | 2026-12-30 |
 | [Veselo Free Tools](https://awesome-free-ai.yanstd.dev/s/veselo-tools/) | 106 free online tools for photo, video, audio, PDF, text and developer tasks without sign-up or watermarks. | 47 browser-side tools with no request cap; 59 server-side tools capped at 50 free runs/day; public-site checks 10/hour | tanpa daftar | 2027-01-02 |
 | [Z-Image](https://awesome-free-ai.yanstd.dev/s/z-image/) | Open-weight text-to-image model from Tongyi Lab with a fast Turbo variant. | tidak dipublikasikan |  | 2026-12-16 |
-| [Gemini image generation](https://awesome-free-ai.yanstd.dev/s/gemini-image/) | Pembuatan dan pengeditan gambar di aplikasi Gemini gratis. | Up to four images with a single prompt | belum diketahui | tidak tersedia |
 
 <a id="video"></a>
 

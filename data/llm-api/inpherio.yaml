@@ -21,23 +21,24 @@ api:
   base_url: https://inpherio.co.uk/v1
   keyless: false
   models_endpoint_public: true
+notes: "Free use is one account per person and per device; disposable email is rejected and accounts created from a VPN or hosting network get no free models."
 watch:
   url: "https://inpherio.co.uk/"
   contains: ["free model has its own hourly limit"]
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://inpherio.co.uk/
   quote: "Each free model has its own hourly limit (up to 20 calls an hour, shown next to it) and 25 free calls a day in total."
-  checked: '2026-12-26'
+  checked: '2027-01-02'
 - url: https://inpherio.co.uk/
   quote: "Start free - no card needed."
-  checked: '2026-12-26'
+  checked: '2027-01-02'
 - url: https://inpherio.co.uk/
   quote: "verified email address and two-factor sign-in (2FA) turned on"
-  checked: '2026-12-26'
+  checked: '2027-01-02'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

@@ -28,12 +28,12 @@ watch:
 tos: caution
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://aistudio.google.com/docs/pricing
   quote: "Start building free of charge"
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://aistudio.google.com/docs/terms
   quote: "When you use Unpaid Services, including, for example, Google AI Studio and the unpaid quota on Gemini API, Google uses the content you submit to the Services and any generated responses to provide, improve, and develop Google products and services and machine learning technologies"
   checked: '2026-12-16'

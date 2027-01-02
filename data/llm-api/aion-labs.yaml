@@ -27,11 +27,11 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://www.aionlabs.ai/docs/rate-limits/
   quote: TIER TOKENS PER MINUTE DAILY TOKEN LIMIT Free 20,000 20,000
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

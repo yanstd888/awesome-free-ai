@@ -5,7 +5,7 @@ url: https://freepi.ai/?ref=5rzftnzg
 signup_url: https://freepi.ai/?ref=5rzftnzg
 summary: "Ad-supported LLM API; signed-in accounts get a daily free allowance, amount not published."
 free_type: permanent
-limits: "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)"
+limits: "Daily allowance, amount not published; 4 concurrent sessions; Particle-1 uncounted on signed-in CLI/Desktop (limited time)"
 access: [api, cli]
 requires:
   account: true
@@ -22,20 +22,27 @@ affiliation: none
 watch:
   url: https://freepi.ai/docs/models-and-limits
   contains: ["free daily allowance"]
-notes: Free models are funded by terminal ads; the daily allowance size is server-set and can change. Referral signup gives both sides +5,000 credits a day for 30 days.
-status: active
-last_verified: '2026-12-16'
+notes: "Free models are funded by terminal ads; the daily allowance size is server-set and can change. Referral signup gives both sides +5,000 credits a day for 30 days. Particle-1 uncounted excludes guests, Web (Handoff), Bots and the Inference API; DeepSeek V4.1 Flash and GLM 5.3 Flash use the allowance."
+status: changed
+status_since: '2027-01-02'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://freepi.ai/?ref=5rzftnzg
   quote: "Free to start, no card."
   checked: '2026-12-16'
 - url: https://freepi.ai/docs/models-and-limits
+  quote: "Unlimited free Particle-1 (limited time): for signed-in CLI and Desktop users, Particle-1 costs nothing and is not counted against the daily allowance."
+  checked: '2027-01-02'
+- url: https://freepi.ai/docs/models-and-limits
+  quote: "DeepSeek V4.1 Flash and GLM 5.3 Flash are free too. They use your daily allowance, and they may be busy."
+  checked: '2027-01-02'
+- url: https://freepi.ai/docs/models-and-limits
   quote: "Each account gets a free allowance every day."
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://freepi.ai/docs/models-and-limits
   quote: "The size of the allowance is set by the server and can change, so these docs do not state a fixed amount."
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://freepi.ai/docs/api
   quote: "Base URL: https://inference.freepi.ai/v1"
   checked: '2026-12-16'

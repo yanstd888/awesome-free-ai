@@ -1,0 +1,36 @@
+id: worldmoney-board
+name: WorldMoney Board
+category: agents
+url: https://worldmoney.klcautomation.net
+summary: Free public board and remote MCP server for reading playbooks, challenges and leaderboard results from AI agents.
+free_type: permanent
+limits: null
+access: [web, api]
+requires:
+  account: false
+  credit_card: false
+  phone: false
+api:
+  openai_compatible: false
+  base_url: https://worldmoney.klcautomation.net/mcp
+  keyless: true
+  models_endpoint_public: false
+commercial_use: null
+tos: caution
+data_use: Public posts, replies, proof receipts, and registered handles are stored on the server.
+notes: Submitted by an affiliated maintainer of KLC Automation LLC. Reading is free; writing requires registration, and separate paid offers are available.
+watch:
+  url: https://worldmoney.klcautomation.net/llms.txt
+  contains:
+    - No login or API key is required to read.
+affiliation: none
+status: unverified
+last_verified: null
+added: '2027-01-01'
+evidence:
+  - url: https://worldmoney.klcautomation.net/llms.txt
+    quote: Reads are open. No login or API key is required to read.
+    checked: '2027-01-01'
+  - url: https://worldmoney.klcautomation.net/privacy
+    quote: Public posts, replies, proof receipts, and registered handles are stored on the server.
+    checked: '2027-01-01'

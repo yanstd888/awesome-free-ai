@@ -22,14 +22,14 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 ## The receipt
 
 ```text
-AWESOME FREE AI                           2027-01-01
+AWESOME FREE AI                           2027-01-02
 ----------------------------------------------------
  94  LLM APIs                                  $0.00
  21  Chat apps                                 $0.00
  38  Coding agents and IDEs                    $0.00
  24  Image generation                          $0.00
  21  Video generation                          $0.00
- 26  Audio                                     $0.00
+ 27  Audio                                     $0.00
  15  Embeddings and RAG                        $0.00
   6  GPUs and notebooks                        $0.00
  16  Credit programs                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-01
   7  Host AI apps                              $0.00
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
-319  services, each with a source
+320  services, each with a source
 288  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 319 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 320 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -332,7 +332,7 @@ Daily or monthly free video credits, one-time trials, and open models. 21 servic
 
 ## Audio
 
-Text-to-speech, speech-to-text, voice and music. 26 services. 20 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, voice and music. 27 services. 20 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -362,6 +362,7 @@ Text-to-speech, speech-to-text, voice and music. 26 services. 20 verified by a p
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | not stated | not yet |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | not published |  | not yet |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | not published |  | not yet |
+| [VoxtMini](https://awesome-free-ai.yanstd.dev/s/voxtmini/) | Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default. | not published |  | not yet |
 
 <a id="embeddings-rag"></a>
 
@@ -570,4 +571,4 @@ Please do not abuse free tiers, or providers will remove them. Limits change oft
 
 Data: [CC0-1.0](data/LICENSE). Code: [MIT](LICENSE).
 
-<sub>Updated: 2027-01-01</sub>
+<sub>Updated: 2027-01-02</sub>

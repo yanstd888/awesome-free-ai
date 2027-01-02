@@ -3,10 +3,10 @@
   "version": 1,
   "repo": "https://github.com/yanstd888/awesome-free-ai",
   "site": "https://awesome-free-ai.yanstd.dev",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "bot_checked_at": "2027-01-01T08:15:27.859Z",
   "counts": {
-    "total": 319,
+    "total": 320,
     "verified": 288,
     "by_category": {
       "llm-api": 94,
@@ -14,7 +14,7 @@
       "coding": 38,
       "image": 24,
       "video": 21,
-      "audio": 26,
+      "audio": 27,
       "embeddings-rag": 15,
       "gpu-notebooks": 6,
       "credits": 16,
@@ -10454,6 +10454,57 @@
       "display_status": "unverified",
       "bot_checked_at": "2027-01-01T08:14:29.946Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/narrata/"
+    },
+    {
+      "id": "voxtmini",
+      "name": "VoxtMini",
+      "category": "audio",
+      "url": "https://actnow.dev/voxtmini",
+      "signup_url": "https://github.com/hehehai/VoxtMini/releases",
+      "summary": "Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default.",
+      "free_type": "open-source",
+      "limits": null,
+      "open_source": {
+        "license": "Apache-2.0",
+        "repo": "https://github.com/hehehai/VoxtMini"
+      },
+      "access": [
+        "app"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": false,
+        "phone": false
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": null,
+      "tags": [
+        "speech-to-text",
+        "dictation",
+        "open-source",
+        "macos"
+      ],
+      "affiliation": "none",
+      "notes": "Disclosure: submitted by the maker of VoxtMini. Needs macOS 15 or later on Apple silicon and a model download. Dictates in English, Chinese and Japanese. A feature uses a remote service only if you choose one for it. GitHub Releases need no account; the download on actnow.dev asks for a free one.",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2027-01-02",
+      "evidence": [
+        {
+          "url": "https://actnow.dev/voxtmini",
+          "quote": "Free and open source (Apache-2.0)",
+          "checked": "2027-01-02"
+        },
+        {
+          "url": "https://actnow.dev/voxtmini",
+          "quote": "Local models are the default; a feature uses a remote service only when you choose one for it.",
+          "checked": "2027-01-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/voxtmini/"
     },
     {
       "id": "chroma",

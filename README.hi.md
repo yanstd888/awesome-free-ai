@@ -22,14 +22,14 @@
 ## रसीद
 
 ```text
-AWESOME FREE AI                           2027-01-01
+AWESOME FREE AI                           2027-01-02
 ----------------------------------------------------
  94  LLM API                                   $0.00
  21  चैट ऐप                                     $0.00
  38  कोडिंग एजेंट और IDE                          $0.00
  24  इमेज जनरेशन                                 $0.00
  21  वीडियो जनरेशन                              $0.00
- 26  ऑडियो                                     $0.00
+ 27  ऑडियो                                     $0.00
  15  एम्बेडिंग और RAG                             $0.00
   6  GPU और नोटबुक                              $0.00
  16  क्रेडिट कार्यक्रम                             $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-01
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-319  सेवाएँ, हर एक स्रोत के साथ
+320  सेवाएँ, हर एक स्रोत के साथ
 288  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-01
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 319 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 320 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -332,7 +332,7 @@ npm install -g 9routerx && 9routerx
 
 ## ऑडियो
 
-टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत. 26 सेवाएँ. 20 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/audio/).
+टेक्स्ट-टू-स्पीच, स्पीच-टू-टेक्स्ट, आवाज़ और संगीत. 27 सेवाएँ. 20 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -362,6 +362,7 @@ npm install -g 9routerx && 9routerx
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | नहीं बताया | अभी नहीं |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | प्रकाशित नहीं |  | अभी नहीं |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | प्रकाशित नहीं |  | अभी नहीं |
+| [VoxtMini](https://awesome-free-ai.yanstd.dev/s/voxtmini/) | Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default. | प्रकाशित नहीं |  | अभी नहीं |
 
 <a id="embeddings-rag"></a>
 
@@ -570,4 +571,4 @@ YAML नहीं लिखना? [सेवा सुझाएँ](https://git
 
 डेटा: [CC0-1.0](data/LICENSE). कोड: [MIT](LICENSE).
 
-<sub>अपडेट: 2027-01-01</sub>
+<sub>अपडेट: 2027-01-02</sub>

@@ -22,23 +22,22 @@ watch:
   - 185 hours of pre-recorded transcription
   - 333 hours of streaming transcription
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-23'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://www.assemblyai.com/pricing
   quote: The free tier includes up to 185 hours of pre-recorded transcription and up to 333 hours of streaming transcription.
   note: Free-tier allowance.
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://www.assemblyai.com/pricing
   quote: Start free, pay-as-you-go after that – no commitments required.
   note: No commitment required.
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://www.assemblyai.com/pricing
   quote: Yes. You can create an account and start transcribing immediately with no credit card required.
   note: No credit card required.
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://www.assemblyai.com/pricing
   quote: On the free plan, you can open up to 5 new streaming connections per minute.
   note: Free-plan streaming connection limit.
-  checked: '2026-12-23'
+  checked: '2027-01-02'

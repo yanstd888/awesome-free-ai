@@ -30,13 +30,13 @@ watch:
     - Free forever. No credit card.
     - Unlimited 720p clips with a small corner mark.
 status: active
-last_verified: '2026-12-28'
+last_verified: '2027-01-02'
 added: '2026-12-27'
 evidence:
   - url: https://hookreel.io/pricing
     quote: "Free forever. No credit card. All 6 looks, 7 styles, and Auto-Hook Finder. Tap-to-Sync lyrics and free LRC/SRT files. Unlimited 720p clips with a small corner mark."
     note: Pricing page documenting unlimited free 720p tier without signup or credit card.
-    checked: '2026-12-28'
+    checked: '2027-01-02'
   - url: https://hookreel.io/privacy
     quote: "Your audio files, cover images and exported videos stay 100% in your browser and are never uploaded to our servers."
     note: Privacy policy confirming 100% browser-local processing with zero uploads.

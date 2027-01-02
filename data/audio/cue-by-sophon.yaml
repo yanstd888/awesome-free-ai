@@ -3,10 +3,10 @@ name: Cue by Sophon
 category: audio
 url: https://heycue.io
 signup_url: https://heycue.io/pricing
-summary: Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan).
+summary: Free desktop voice dictation and daily AI credits on macOS and Windows on the Free plan.
 summary_i18n:
-  zh-CN: macOS 与 Windows 桌面端免费语音输入与每日 200 AI 积分（Free 套餐 $0 起步）。
-  id: Dikte suara desktop gratis dan 200 kredit AI harian di macOS dan Windows pada paket Free.
+  zh-CN: macOS 与 Windows 桌面端免费语音输入与每日 AI 积分（Free 套餐）。
+  id: Dikte suara desktop gratis dan kredit AI harian di macOS dan Windows pada paket Free.
 free_type: permanent
 limits: 200 AI credits/day
 access:
@@ -31,14 +31,14 @@ watch:
   contains:
   - Cue Free
   - 200 AI credits/day
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-23'
 evidence:
 - url: https://heycue.io/pricing
   quote: "Cue Free Voice dictation and daily AI credits. $0 free to start Cue is free to start · 200 AI credits/day"
   note: Official pricing page confirming the Free plan includes voice dictation and 200 AI credits/day.
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://deepmind.google/models/gemma/gemmaverse/cue-ai/
   quote: "By running Gemma 4 E4B locally for dictation, Cue cut latency by 44%, increased feature usage by 30%, and dropped marginal inference costs to zero"
   note: Google DeepMind Gemmaverse technical case study on Cue's on-device Gemma dictation polishing.

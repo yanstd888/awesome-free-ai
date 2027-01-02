@@ -2,9 +2,9 @@ id: audio-visualizer-online-transcriber
 name: Audio Visualizer Online — Local Audio Transcriber
 category: audio
 url: https://audiovisualizeronline.com/audio-transcriber
-summary: Browser-local Whisper transcription to TXT, SRT, VTT and LRC; only optional Live Dictation uses the browser's speech service.
+summary: Browser-local Whisper transcription to TXT, SRT, VTT, LRC and JSON; only optional Live Dictation uses the browser's speech service.
 free_type: permanent
-limits: Not published
+limits: "No account, no per-minute paywall, and no file-count cap"
 access:
 - web
 requires:
@@ -23,16 +23,16 @@ notes: Maintainer disclosure — submitted by the tool author. File and Record M
 watch:
   url: https://audiovisualizeronline.com/audio-transcriber
   contains:
-  - 100% Local Whisper AI
-  - Zero Upload
+  - zero cloud upload
+  - zero login wall
 status: active
-last_verified: '2026-12-20'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://audiovisualizeronline.com/audio-transcriber
-  quote: "100% Local Whisper AI Zero Upload · No Login · Export TXT/SRT/VTT/LRC"
+  quote: "zero cloud upload, zero login wall, and zero display ads"
   note: Tool page header confirming free local browser Whisper transcription with zero upload and no login.
-  checked: '2026-12-20'
+  checked: '2027-01-02'
 - url: https://audiovisualizeronline.com/privacy
   quote: "Audio Visualizer Online itself never receives, proxies, or stores that microphone audio."
   note: Privacy policy on the optional Live Dictation path.
@@ -41,3 +41,6 @@ evidence:
   quote: "which some browsers (such as Chrome or Safari) route through your browser vendor"
   note: The policy says Live Dictation can go through the browser vendor's speech service.
   checked: '2026-12-20'
+- url: https://audiovisualizeronline.com/audio-transcriber
+  quote: "No account, no per-minute paywall, and no file-count cap."
+  checked: '2027-01-02'

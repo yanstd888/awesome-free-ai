@@ -17,10 +17,10 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://elevenlabs.io/pricing
   quote: 10k credits per month
   note: Free plan $0/mo with 10k credits per month; commercial license is a paid-plan feature.
-  checked: '2026-12-16'
+  checked: '2027-01-02'

@@ -6,7 +6,7 @@
   "updated": "2027-01-02",
   "bot_checked_at": "2027-01-01T08:15:27.859Z",
   "counts": {
-    "total": 320,
+    "total": 321,
     "verified": 288,
     "by_category": {
       "llm-api": 94,
@@ -15,7 +15,7 @@
       "image": 24,
       "video": 21,
       "audio": 27,
-      "embeddings-rag": 15,
+      "embeddings-rag": 16,
       "gpu-notebooks": 6,
       "credits": 16,
       "local": 11,
@@ -11020,6 +11020,59 @@
       "display_status": "active",
       "bot_checked_at": "2027-01-01T08:14:35.440Z",
       "page_url": "https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/"
+    },
+    {
+      "id": "inola-resolver",
+      "name": "Inola Resolver",
+      "category": "embeddings-rag",
+      "url": "https://inola.ai/docs/models/resolver/",
+      "signup_url": "https://console.inola.ai/",
+      "summary": "Free API plan for a model that answers questions about a document with exact quotes from it.",
+      "free_type": "permanent",
+      "limits": "Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": false,
+        "base_url": "https://api.inola.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "commercial_use": null,
+      "tos": "ok",
+      "data_use": "Data is processed in the EU.",
+      "ninerouterx_id": null,
+      "affiliation": "none",
+      "notes": "The monthly allowance is shared by all Inola models.",
+      "status": "unverified",
+      "last_verified": null,
+      "added": "2027-01-02",
+      "evidence": [
+        {
+          "url": "https://inola.ai/pricing/",
+          "quote": "up to 30,000 documents a month in batch, 15,000 real-time",
+          "checked": "2027-01-02"
+        },
+        {
+          "url": "https://inola.ai/",
+          "quote": "No card to start",
+          "checked": "2027-01-02"
+        },
+        {
+          "url": "https://inola.ai/",
+          "quote": "Estimates assume documents of 1,000 tokens (about 750 words); actual capacity depends on the model and is shared across all models in your plan.",
+          "checked": "2027-01-02"
+        }
+      ],
+      "display_status": "unverified",
+      "bot_checked_at": null,
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/inola-resolver/"
     },
     {
       "id": "google-colab",

@@ -30,7 +30,7 @@ AWESOME FREE AI                           2027-01-02
  24  Генерация изображений                     $0.00
  21  Генерация видео                           $0.00
  27  Аудио                                     $0.00
- 15  Эмбеддинги и RAG                          $0.00
+ 16  Эмбеддинги и RAG                          $0.00
   6  GPU и ноутбуки                            $0.00
  16  Программы кредитов                        $0.00
  11  Запуск моделей локально                   $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-320  сервисов, у каждого есть источник
+321  сервисов, у каждого есть источник
 288  проверено человеком
 ИТОГО                                          $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 320 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 321 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -368,7 +368,7 @@ npm install -g 9routerx && 9routerx
 
 ## Эмбеддинги и RAG
 
-API эмбеддингов и реранжирования, а также бесплатные векторные базы. 15 сервисов. 15 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
+API эмбеддингов и реранжирования, а также бесплатные векторные базы. 16 сервисов. 15 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
 
 | Сервис | Что бесплатно | Лимиты | Требования | Проверено |
 | --- | --- | --- | --- | --- |
@@ -387,6 +387,7 @@ API эмбеддингов и реранжирования, а также бес
 | [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | не указано | 2026-12-16 |
 | [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/) | Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. | Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo | без карты | 2026-12-19 |
 | [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | не указано | 2026-12-16 |
+| [Inola Resolver](https://awesome-free-ai.yanstd.dev/s/inola-resolver/) | Free API plan for a model that answers questions about a document with exact quotes from it. | Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model | без карты | ещё нет |
 
 <a id="gpu-notebooks"></a>
 

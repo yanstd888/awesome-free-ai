@@ -30,7 +30,7 @@ AWESOME FREE AI                           2027-01-02
  24  Pembuatan gambar                          $0.00
  21  Pembuatan video                           $0.00
  27  Audio                                     $0.00
- 15  Embeddings dan RAG                        $0.00
+ 16  Embeddings dan RAG                        $0.00
   6  GPU dan notebook                          $0.00
  16  Program kredit                            $0.00
  11  Jalankan model lokal                      $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-320  layanan, semuanya bersumber
+321  layanan, semuanya bersumber
 288  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 320 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 321 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -368,7 +368,7 @@ Text-to-speech, speech-to-text, suara, dan musik. 27 layanan. 20 diverifikasi ma
 
 ## Embeddings dan RAG
 
-API embedding dan rerank serta vector database gratis. 15 layanan. 15 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
+API embedding dan rerank serta vector database gratis. 16 layanan. 15 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -387,6 +387,7 @@ API embedding dan rerank serta vector database gratis. 15 layanan. 15 diverifika
 | [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | belum diketahui | 2026-12-16 |
 | [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/) | Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. | Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo | tanpa kartu | 2026-12-19 |
 | [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | belum diketahui | 2026-12-16 |
+| [Inola Resolver](https://awesome-free-ai.yanstd.dev/s/inola-resolver/) | Free API plan for a model that answers questions about a document with exact quotes from it. | Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model | tanpa kartu | belum |
 
 <a id="gpu-notebooks"></a>
 

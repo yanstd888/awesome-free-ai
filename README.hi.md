@@ -30,7 +30,7 @@ AWESOME FREE AI                           2027-01-02
  24  इमेज जनरेशन                                 $0.00
  21  वीडियो जनरेशन                              $0.00
  27  ऑडियो                                     $0.00
- 15  एम्बेडिंग और RAG                             $0.00
+ 16  एम्बेडिंग और RAG                             $0.00
   6  GPU और नोटबुक                              $0.00
  16  क्रेडिट कार्यक्रम                             $0.00
  11  मॉडल लोकल चलाएँ                            $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  AI ऐप होस्ट करें                             $0.00
  10  गेटवे और राउटर                              $0.00
 ----------------------------------------------------
-320  सेवाएँ, हर एक स्रोत के साथ
+321  सेवाएँ, हर एक स्रोत के साथ
 288  इंसान द्वारा सत्यापित
 कुल                                             $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## वेबसाइट पर खोजें
 
-[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 320 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
+[वेबसाइट](https://awesome-free-ai.yanstd.dev/) पर सभी 321 सेवाएँ एक पृष्ठ पर हैं। नाम, मॉडल या काम से खोजें, और बिना क्रेडिट कार्ड, बिना साइनअप, OpenAI-संगत या 9RouterX में शामिल से फ़िल्टर करें। हर सेवा का अपना पृष्ठ है जिसमें सीमाएँ, शर्त और स्रोत हैं.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI वेबसाइट पर video खोजना, फिर कोडिंग एजेंट श्रेणी खोलना" width="100%"></a>
 
@@ -368,7 +368,7 @@ npm install -g 9routerx && 9routerx
 
 ## एम्बेडिंग और RAG
 
-एम्बेडिंग और रीरैंक APIs तथा मुफ़्त वेक्टर डेटाबेस. 15 सेवाएँ. 15 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
+एम्बेडिंग और रीरैंक APIs तथा मुफ़्त वेक्टर डेटाबेस. 16 सेवाएँ. 15 इंसान द्वारा सत्यापित. [वेबसाइट पर तुलना करें](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
 
 | सेवा | क्या मुफ़्त है | सीमाएँ | ज़रूरतें | जाँचा |
 | --- | --- | --- | --- | --- |
@@ -387,6 +387,7 @@ npm install -g 9routerx && 9routerx
 | [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | नहीं बताया | 2026-12-16 |
 | [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/) | Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. | Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo | कार्ड नहीं | 2026-12-19 |
 | [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | नहीं बताया | 2026-12-16 |
+| [Inola Resolver](https://awesome-free-ai.yanstd.dev/s/inola-resolver/) | Free API plan for a model that answers questions about a document with exact quotes from it. | Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model | कार्ड नहीं | अभी नहीं |
 
 <a id="gpu-notebooks"></a>
 

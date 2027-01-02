@@ -30,7 +30,7 @@ AWESOME FREE AI                           2027-01-02
  24  Bildgenerierung                           $0.00
  21  Videogenerierung                          $0.00
  27  Audio                                     $0.00
- 15  Embeddings und RAG                        $0.00
+ 16  Embeddings und RAG                        $0.00
   6  GPUs und Notebooks                        $0.00
  16  Credit-Programme                          $0.00
  11  Modelle lokal ausführen                   $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  KI-Apps hosten                            $0.00
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
-320  Dienste, jeder mit Quelle
+321  Dienste, jeder mit Quelle
 288  von Menschen geprüft
 GESAMT                                         $0.00
 ```
@@ -47,7 +47,7 @@ GESAMT                                         $0.00
 
 ## Auf der Website suchen
 
-Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 320 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
+Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 321 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Auf der Awesome-Free-AI-Website nach Video suchen und die Kategorie Coding-Agenten öffnen" width="100%"></a>
 
@@ -368,7 +368,7 @@ Text-to-Speech, Speech-to-Text, Stimme und Musik. 27 Dienste. 20 von Menschen ge
 
 ## Embeddings und RAG
 
-Embedding- und Rerank-APIs sowie kostenlose Vektordatenbanken. 15 Dienste. 15 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
+Embedding- und Rerank-APIs sowie kostenlose Vektordatenbanken. 16 Dienste. 15 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
 
 | Dienst | Was kostenlos ist | Limits | Voraussetzungen | Geprüft |
 | --- | --- | --- | --- | --- |
@@ -387,6 +387,7 @@ Embedding- und Rerank-APIs sowie kostenlose Vektordatenbanken. 15 Dienste. 15 vo
 | [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | nicht angegeben | 2026-12-16 |
 | [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/) | Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. | Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo | keine Karte | 2026-12-19 |
 | [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | nicht angegeben | 2026-12-16 |
+| [Inola Resolver](https://awesome-free-ai.yanstd.dev/s/inola-resolver/) | Free API plan for a model that answers questions about a document with exact quotes from it. | Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model | keine Karte | noch nicht |
 
 <a id="gpu-notebooks"></a>
 

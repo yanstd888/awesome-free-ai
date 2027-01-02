@@ -30,7 +30,7 @@ AWESOME FREE AI                           2027-01-02
  24  图像生成                                  $0.00
  21  视频生成                                  $0.00
  27  音频                                      $0.00
- 15  向量与 RAG                                $0.00
+ 16  向量与 RAG                                $0.00
   6  GPU 与笔记本                              $0.00
  16  赠金计划                                  $0.00
  11  本地运行模型                              $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-320  项服务，均有来源
+321  项服务，均有来源
 288  已人工核验
 合计                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 320 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 321 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -368,7 +368,7 @@ npm install -g 9routerx && 9routerx
 
 ## 向量与 RAG
 
-向量嵌入、重排 API 与免费向量数据库。 15 项服务，15 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
+向量嵌入、重排 API 与免费向量数据库。 16 项服务，15 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/embeddings-rag/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -387,6 +387,7 @@ npm install -g 9routerx && 9routerx
 | [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/) | Free token allowance on embedding and rerank models. | First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2 | 未说明 | 2026-12-16 |
 | [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/) | Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. | Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo | 无需银行卡 | 2026-12-19 |
 | [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/) | Free managed Milvus tier. | Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections | 未说明 | 2026-12-16 |
+| [Inola Resolver](https://awesome-free-ai.yanstd.dev/s/inola-resolver/) | Free API plan for a model that answers questions about a document with exact quotes from it. | Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model | 无需银行卡 | 尚未 |
 
 <a id="gpu-notebooks"></a>
 

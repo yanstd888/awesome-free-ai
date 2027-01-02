@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 320 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
+> Curated, machine-readable list of free AI services: 321 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -266,6 +266,7 @@
 - [Voyage AI](https://awesome-free-ai.yanstd.dev/s/voyage-ai/): Free token allowance on embedding and rerank models. Limits: First 200M tokens free for voyage-4 family; 50M for voyage-finance-2 and voyage-law-2. Verified 2026-12-16.
 - [Weaviate](https://awesome-free-ai.yanstd.dev/s/weaviate/): Vector database sandbox with 100k objects, 1 GB memory and free embeddings queries. Limits: Free sandbox: 1 DB, 100k objects, 1 GB memory, 10 GB disk; 2k embeddings/day, 1k Query Agent/mo. Verified 2026-12-19.
 - [Zilliz Cloud](https://awesome-free-ai.yanstd.dev/s/zilliz-cloud/): Free managed Milvus tier. Limits: Free: 5 GB storage, 2.5M vCUs per month, up to 5 collections. Verified 2026-12-16.
+- [Inola Resolver](https://awesome-free-ai.yanstd.dev/s/inola-resolver/): Free API plan for a model that answers questions about a document with exact quotes from it. Limits: Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model. Base URL: https://api.inola.ai/v1. Not verified yet.
 
 ## Free GPUs and notebooks for AI
 

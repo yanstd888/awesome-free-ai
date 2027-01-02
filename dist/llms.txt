@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 324 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
+> Curated, machine-readable list of free AI services: 325 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -343,6 +343,7 @@
 - [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/): Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. Limits: Free: up to 10 owned agents, 1 /loop, 1 Room OKR; BYOS Cloud sandboxes cost 0 platform Credits (own official subscription required). Not verified yet.
 - [Automatio](https://awesome-free-ai.yanstd.dev/s/automatio/): Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits. Limits: 1,000 one-time credits at sign-up. Not verified yet.
 - [Droid](https://awesome-free-ai.yanstd.dev/s/droid/): Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan. Not verified yet.
+- [Manor AI](https://awesome-free-ai.yanstd.dev/s/manor-ai/): Self-hosted AI workspace platform, free to run yourself, where agents work on the team's own documents, tasks and tools. Not verified yet.
 - [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/): MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. Not verified yet.
 - [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/): Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. Limits: Up to 50 requests and 12,500 credits per UTC month. Up to 25 items per page, 1 QPS, 1 concurrent request.. Not verified yet.
 

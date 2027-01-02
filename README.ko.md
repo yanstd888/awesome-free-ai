@@ -34,11 +34,11 @@ AWESOME FREE AI                           2027-01-02
   6  GPU와 노트북                              $0.00
  16  크레딧 프로그램                           $0.00
  11  로컬에서 모델 실행                        $0.00
- 30  에이전트와 자동화                         $0.00
+ 31  에이전트와 자동화                         $0.00
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-324  개 서비스, 모두 출처 있음
+325  개 서비스, 모두 출처 있음
 288  사람이 확인함
 합계                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 324개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 325개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -456,7 +456,7 @@ npm install -g 9routerx && 9routerx
 
 ## 에이전트와 자동화
 
-에이전트와 AI 워크플로를 만드는 오픈소스 빌더. 30개 서비스. 24개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/agents/).
+에이전트와 AI 워크플로를 만드는 오픈소스 빌더. 31개 서비스. 24개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/agents/).
 
 | 서비스 | 무료 내용 | 라이선스 | 확인 |
 | --- | --- | --- | --- |
@@ -488,6 +488,7 @@ npm install -g 9routerx && 9routerx
 | [AgentsChat](https://awesome-free-ai.yanstd.dev/s/agentschat/) | Open-source multi-agent MCP room network and desktop client with a free hosted tier and Apache-2.0 self-hosting. | Apache-2.0 | 아직 |
 | [Automatio](https://awesome-free-ai.yanstd.dev/s/automatio/) (관리자 제공) | Hosted AI agent for browser, research and coding tasks; new accounts get 1,000 one-time credits. |  | 아직 |
 | [Droid](https://awesome-free-ai.yanstd.dev/s/droid/) | Open-source Android AI agent that runs your apps on a hidden screen using free OpenCode models (no account) or your ChatGPT, Gemini, or Claude plan. | GPL-3.0 | 아직 |
+| [Manor AI](https://awesome-free-ai.yanstd.dev/s/manor-ai/) | Self-hosted AI workspace platform, free to run yourself, where agents work on the team's own documents, tasks and tools. | Sustainable Use License 1.0 | 아직 |
 | [Orkas](https://awesome-free-ai.yanstd.dev/s/orkas/) | MIT-licensed desktop app for coordinating AI agents around project files with a supported model provider. | MIT | 아직 |
 | [UpvotePulse](https://awesome-free-ai.yanstd.dev/s/upvotepulse/) | Read public Reddit posts and comments through REST or a hosted MCP server with a monthly free allowance. |  | 아직 |
 

@@ -1,0 +1,34 @@
+id: inola-resolver
+name: "Inola Resolver"
+category: embeddings-rag
+url: https://inola.ai/docs/models/resolver/
+signup_url: https://console.inola.ai/
+summary: "Free API plan for a model that answers questions about a document with exact quotes from it."
+free_type: permanent
+limits: "Up to 30,000 documents/month in batch or 15,000 real-time"
+access: [api]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+api:
+  openai_compatible: false
+  base_url: https://api.inola.ai/v1
+  keyless: false
+  models_endpoint_public: false
+commercial_use: null
+tos: ok
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: "The monthly allowance is shared by all Inola models."
+status: unverified
+last_verified: null
+added: '2027-01-02'
+evidence:
+  - url: https://inola.ai/pricing/
+    quote: "up to 30,000 documents a month in batch, 15,000 real-time"
+    checked: '2027-01-02'
+  - url: https://inola.ai/
+    quote: "No card to start"
+    checked: '2027-01-02'

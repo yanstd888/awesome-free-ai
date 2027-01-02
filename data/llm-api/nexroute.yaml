@@ -16,6 +16,9 @@ api:
   base_url: https://nexroute.run/v1
   keyless: false
   models_endpoint_public: true
+models:
+  - granite-4.0-h-micro
+  - bge-base-en-v1.5
 commercial_use: null
 tos: ok
 data_use: "Request content is not stored on the server and is not used to train models; it is passed to the provider of the chosen model."

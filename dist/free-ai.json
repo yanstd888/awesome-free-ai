@@ -14159,12 +14159,12 @@
       },
       "open_source": {
         "license": "MIT",
-        "repo": "https://github.com/mnfst/llm-gateway"
+        "repo": "https://github.com/mnfst/manifest"
       },
       "tos": "ok",
       "data_use": "Self-hosted; prompts, keys and logs stay on your servers.",
       "affiliation": "none",
-      "notes": "Docker image manifestdotbuild/manifest; optional hosted Manifest Cloud.",
+      "notes": "Docker image manifestdotbuild/manifest.",
       "status": "active",
       "last_verified": "2026-12-22",
       "added": "2026-12-22",

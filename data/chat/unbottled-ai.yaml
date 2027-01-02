@@ -1,0 +1,25 @@
+id: unbottled-ai
+name: unbottled.ai
+category: chat
+url: https://unbottled.ai
+summary: "Monthly free credits for AI chat with a choice of models, usable without an account."
+free_type: credits
+limits: "20 credits a month without an account, 40 with a free account, 90 with the newsletter"
+access:
+- web
+- self-host
+requires:
+  account: false
+  credit_card: false
+  phone: null
+tos: ok
+data_use: null
+affiliation: none
+status: unverified
+last_verified: null
+added: '2027-01-02'
+notes: "Submitted by the unbottled.ai project. Credit cost depends on the model."
+evidence:
+- url: https://unbottled.ai/en-US/subscription/overview
+  quote: "20 free credits a month without an account, 40 with a free account, 90 with a free account and the newsletter. No card needed."
+  checked: '2027-01-02'

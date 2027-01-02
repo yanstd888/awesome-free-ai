@@ -22,15 +22,15 @@ watch:
   url: https://mergestorm.ai/pricing
   contains: ["40 monthly credits for public reviews"]
 status: active
-last_verified: '2026-12-27'
+last_verified: '2027-01-02'
 added: '2026-12-27'
 evidence:
 - url: https://mergestorm.ai/pricing
   quote: 40 monthly credits for public reviews and Cyclone patches in any repository, and 10 monthly credits for private reviews after a private trial of 25 credits for up to 14 days.
-  checked: '2026-12-27'
+  checked: '2027-01-02'
 - url: https://mergestorm.ai/pricing
   quote: No card required.
-  checked: '2026-12-27'
+  checked: '2027-01-02'
 - url: https://mergestorm.ai/privacy
   quote: Mergestorm does not train models on your code unless Share Data is on for your account.
   checked: '2026-12-27'

@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-kado",
+      "url": "https://api.kado.so/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "kado",
+      "name": "Kado",
+      "note": "Permanent free LLM gateway with a daily request and token cap and no paid tier. Limits: 60 req/min burst; 1,000 requests or 2M effective tokens per UTC day. Signup: https://kado.so",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-llmtr",
       "url": "https://llmtr.com/v1",
       "api": [],
@@ -69,7 +81,7 @@
       "models": "free",
       "prefix": "novai",
       "name": "NovAI",
-      "note": "Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute. Limits: 10 free-model calls/day; 5 requests/minute; no card, deposit or phone. Signup: https://aiap",
+      "note": "Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute. Limits: 10 free-model calls/day (reset 00:00 UTC+8; video capped at 5/day); 5 requests/minute; no c",
       "type": "openai-compatible",
       "apiType": "chat"
     },
@@ -82,18 +94,6 @@
       "prefix": "orcarouter",
       "name": "OrcaRouter",
       "note": "OpenAI-compatible router with always-free open-weight models. Limits: Free models: 10 RPM, 50 requests/day (20 RPM, 800/day after $20 paid). Signup: https://www.orcarouter.ai",
-      "type": "openai-compatible",
-      "apiType": "chat"
-    },
-    {
-      "prov": "openai-compatible-chat-plugsky",
-      "url": "https://api.plugsky.com/v1",
-      "api": [],
-      "keys": [],
-      "models": "free",
-      "prefix": "plugsky",
-      "name": "Plugsky",
-      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
       "type": "openai-compatible",
       "apiType": "chat"
     }

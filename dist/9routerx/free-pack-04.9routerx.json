@@ -2,6 +2,18 @@
   "version": 1,
   "links": [
     {
+      "prov": "openai-compatible-chat-plugsky",
+      "url": "https://api.plugsky.com/v1",
+      "api": [],
+      "keys": [],
+      "models": "free",
+      "prefix": "plugsky",
+      "name": "Plugsky",
+      "note": "Free API tier for the micro and lite models with a rolling 5-hour request and token window. Limits: Rolling 5-hour window: ~21 req / 10,417 tokens (new), ~105 / 52,084 (older); 1 concurrent, 30 RPM, 2",
+      "type": "openai-compatible",
+      "apiType": "chat"
+    },
+    {
       "prov": "openai-compatible-chat-routeway",
       "url": "https://api.routeway.ai/v1",
       "api": [],
@@ -75,13 +87,13 @@
     },
     {
       "prov": "openai-compatible-chat-supertoken",
-      "url": "https://std.ai.id/v1",
+      "url": "https://api.supertoken.id/v1",
       "api": [],
       "keys": [],
       "models": "free",
       "prefix": "supertoken",
       "name": "SuperToken",
-      "note": "AI token marketplace with a free tier of shared daily tokens and a public API key. Limits: 200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB). Signup: https://std.ai.id",
+      "note": "AI API marketplace with free models for registered accounts using a personal API key. Limits: Free Tier (supertoken/*): 200M tokens/day shared, resets 00:00 UTC; Free Models (st/*:FREE): per-account d",
       "type": "openai-compatible",
       "apiType": "chat"
     }

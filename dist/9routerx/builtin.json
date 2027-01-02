@@ -75,14 +75,6 @@
       "status": "active"
     },
     {
-      "id": "freepi",
-      "name": "Freepi",
-      "ninerouterx_id": "freepi",
-      "signup_url": "https://freepi.ai/?ref=5rzftnzg",
-      "limits": "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)",
-      "status": "active"
-    },
-    {
       "id": "google-ai-studio",
       "name": "Google AI Studio (Gemini API)",
       "ninerouterx_id": "gemini",
@@ -175,7 +167,7 @@
       "name": "OVHcloud AI Endpoints",
       "ninerouterx_id": "ovh",
       "signup_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
-      "limits": "2 requests/minute per IP per model anonymously; 400/minute per project with a key",
+      "limits": "2 requests/minute per IP per model anonymously; 400/minute per project per model with a key",
       "status": "active"
     },
     {
@@ -233,6 +225,14 @@
       "signup_url": "https://open.bigmodel.cn/usercenter/apikeys",
       "limits": "GLM-4.7-Flash and GLM-4.6V-Flash free input/output/cache",
       "status": "active"
+    },
+    {
+      "id": "freepi",
+      "name": "Freepi",
+      "ninerouterx_id": "freepi",
+      "signup_url": "https://freepi.ai/?ref=5rzftnzg",
+      "limits": "Daily allowance, amount not published; 4 concurrent sessions; Particle-1 uncounted on signed-in CLI/Desktop (limited time)",
+      "status": "changed"
     }
   ]
 }

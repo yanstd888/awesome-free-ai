@@ -125,7 +125,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "trial",
-      "limits": "10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day",
+      "limits": "10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day (some models 50/day, 5/min)",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -134,7 +134,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "aion-labs",
@@ -157,7 +157,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "alibaba-model-studio",
@@ -179,7 +179,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "amd-token-lab",
@@ -201,7 +201,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-19"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "ant-digital-dtmaas",
@@ -270,6 +270,28 @@
       "last_verified": "2026-12-16"
     },
     {
+      "id": "arka-api",
+      "name": "Arka API",
+      "url": "https://arka.builditomi.com",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/arka-api/",
+      "signup_url": null,
+      "base_url": "https://api.builditomi.com/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "trial",
+      "limits": "10,000,000 tokens once per account, no expiry; then $0.10/M input and $0.40/M output",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "ok",
+      "data_use": "Zero data retention: messages, images, files, tool results and answers are handled in memory only; token counts are kept for billing.",
+      "status": "active",
+      "last_verified": "2027-01-02"
+    },
+    {
       "id": "axforge",
       "name": "AxForge",
       "url": "https://axforge.ai",
@@ -290,7 +312,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "baichuan-ai",
@@ -303,7 +325,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "credits",
-      "limits": "CNY 80 signup credit (~10M Baichuan 2 Turbo tokens), valid 3 months",
+      "limits": "CNY 80 signup credit for new users, valid 3 months after registration",
       "requires": {
         "account": true,
         "credit_card": null,
@@ -312,7 +334,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-19"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "baidu-qianfan",
@@ -356,7 +378,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "bazaarlink",
@@ -378,7 +400,7 @@
       "tos": "caution",
       "data_use": "BazaarLink does not train on request content; upstream model providers may train under their own policies.",
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "blockrun",
@@ -400,7 +422,7 @@
       "tos": "caution",
       "data_use": "Free models are served on free tiers whose terms may let the host use prompts to improve its service",
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "bytez",
@@ -445,7 +467,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "clod",
@@ -467,7 +489,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-29"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "cloudflare-workers-ai",
@@ -489,7 +511,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "cohere",
@@ -577,7 +599,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "free-ai",
@@ -599,7 +621,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "freeinference",
@@ -621,29 +643,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
-    },
-    {
-      "id": "freepi",
-      "name": "Freepi",
-      "url": "https://freepi.ai/?ref=5rzftnzg",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/freepi/",
-      "signup_url": "https://freepi.ai/?ref=5rzftnzg",
-      "base_url": "https://inference.freepi.ai/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": "freepi",
-      "free_type": "permanent",
-      "limits": "Daily free allowance, amount not published; up to 4 concurrent sessions; DeepSeek V4.1 Flash uncounted (limited time)",
-      "requires": {
-        "account": true,
-        "credit_card": false,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": "Free-tier prompts, code, tool outputs, and conversations may be stored for advertising and AI model training.",
-      "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "gonka-broker",
@@ -687,7 +687,7 @@
       "tos": "caution",
       "data_use": "Free-tier prompts may be used to improve Google products.",
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "grexlabs",
@@ -709,7 +709,7 @@
       "tos": "ok",
       "data_use": "Prompts and completions are processed transiently and are not used to train models, per the privacy policy.",
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "groq",
@@ -864,7 +864,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "kado",
@@ -908,7 +908,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "kiosapi",
@@ -930,7 +930,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "krafton-raon",
@@ -974,7 +974,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-30"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "meganova",
@@ -1039,7 +1039,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "mixlayer",
@@ -1127,7 +1127,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-19"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "nebius",
@@ -1207,7 +1207,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "10 free-model calls/day; 5 requests/minute; no card, deposit or phone",
+      "limits": "10 free-model calls/day (reset 00:00 UTC+8; video capped at 5/day); 5 requests/minute; no card, deposit or phone",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -1216,7 +1216,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "novita",
@@ -1260,7 +1260,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "opencode-zen",
@@ -1282,7 +1282,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "openrouter-free",
@@ -1304,7 +1304,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "opentyphoon",
@@ -1348,7 +1348,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "orcarouter",
@@ -1384,7 +1384,7 @@
       "keyless": true,
       "ninerouterx_id": "ovh",
       "free_type": "permanent",
-      "limits": "2 requests/minute per IP per model anonymously; 400/minute per project with a key",
+      "limits": "2 requests/minute per IP per model anonymously; 400/minute per project per model with a key",
       "requires": {
         "account": false,
         "credit_card": null,
@@ -1393,7 +1393,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "plamo",
@@ -1437,7 +1437,7 @@
       "tos": "ok",
       "data_use": "Plugsky does not use prompts, completions, or RAG documents to train models; free-tier failover providers may keep short-lived abuse logs.",
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "pollinations-text",
@@ -1503,7 +1503,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "replicate",
@@ -1547,7 +1547,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "sail-research",
@@ -1585,7 +1585,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "sea-lion",
@@ -1630,7 +1630,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "simplellm",
@@ -1718,7 +1718,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "token-harbor",
@@ -1731,7 +1731,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "Free allowance resets every rolling 7 days; amount not published",
+      "limits": "Free allowance every 7 days; amount not published; 2 models",
       "requires": {
         "account": true,
         "credit_card": false,
@@ -1740,7 +1740,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-25"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "upstage",
@@ -1781,7 +1781,7 @@
       "tos": "ok",
       "data_use": "Free-tier prompts are not used for training.",
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "vercel-ai-gateway",
@@ -1803,7 +1803,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "active",
-      "last_verified": "2026-12-16"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "vlm-run",
@@ -1903,7 +1903,7 @@
       "keyless": false,
       "ninerouterx_id": null,
       "free_type": "permanent",
-      "limits": "Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily",
+      "limits": "Not published; daily free allowance on DeepSeek V4.1 Flash with 256K context, resets daily",
       "requires": {
         "account": true,
         "credit_card": null,
@@ -1912,7 +1912,7 @@
       "tos": "caution",
       "data_use": "Requests using the daily allowance may be retained.",
       "status": "active",
-      "last_verified": "2026-12-18"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "bf16",
@@ -1934,7 +1934,29 @@
       "tos": "caution",
       "data_use": "No prompt retention or training; only billing and operational metadata is stored.",
       "status": "changed",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "freepi",
+      "name": "Freepi",
+      "url": "https://freepi.ai/?ref=5rzftnzg",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/freepi/",
+      "signup_url": "https://freepi.ai/?ref=5rzftnzg",
+      "base_url": "https://inference.freepi.ai/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": "freepi",
+      "free_type": "permanent",
+      "limits": "Daily allowance, amount not published; 4 concurrent sessions; Particle-1 uncounted on signed-in CLI/Desktop (limited time)",
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "tos": "caution",
+      "data_use": "Free-tier prompts, code, tool outputs, and conversations may be stored for advertising and AI model training.",
+      "status": "changed",
+      "last_verified": "2027-01-02"
     },
     {
       "id": "llm-kiwi",
@@ -1956,7 +1978,7 @@
       "tos": "ok",
       "data_use": null,
       "status": "changed",
-      "last_verified": "2026-12-25"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "requesty",
@@ -1978,7 +2000,7 @@
       "tos": "caution",
       "data_use": null,
       "status": "changed",
-      "last_verified": "2026-12-26"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "sensenova",
@@ -1990,39 +2012,39 @@
       "openai_compatible": false,
       "keyless": false,
       "ninerouterx_id": null,
-      "free_type": "credits",
-      "limits": "Free plan: 6.8 Flash Lite + U1 Fast; 60,000 credits/5h; up to 20 API keys",
+      "free_type": "permanent",
+      "limits": null,
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": true
+      },
+      "tos": "caution",
+      "data_use": null,
+      "status": "changed",
+      "last_verified": "2027-01-02"
+    },
+    {
+      "id": "supertoken",
+      "name": "SuperToken",
+      "url": "https://supertoken.id",
+      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/",
+      "signup_url": null,
+      "base_url": "https://api.supertoken.id/v1",
+      "openai_compatible": true,
+      "keyless": false,
+      "ninerouterx_id": null,
+      "free_type": "permanent",
+      "limits": "Free Tier (supertoken/*): 200M tokens/day shared, resets 00:00 UTC; Free Models (st/*:FREE): per-account daily allowance",
       "requires": {
         "account": true,
         "credit_card": null,
         "phone": null
       },
-      "tos": "caution",
-      "data_use": null,
-      "status": "changed",
-      "last_verified": "2026-12-30"
-    },
-    {
-      "id": "supertoken",
-      "name": "SuperToken",
-      "url": "https://std.ai.id",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/supertoken/",
-      "signup_url": null,
-      "base_url": "https://std.ai.id/v1",
-      "openai_compatible": true,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "permanent",
-      "limits": "200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB)",
-      "requires": {
-        "account": false,
-        "credit_card": false,
-        "phone": null
-      },
       "tos": "ok",
       "data_use": null,
       "status": "changed",
-      "last_verified": "2026-12-27"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "uncensoredlabs",
@@ -2044,29 +2066,7 @@
       "tos": "caution",
       "data_use": "Zero prompt logs.",
       "status": "changed",
-      "last_verified": "2026-12-27"
-    },
-    {
-      "id": "friendli-ai",
-      "name": "FriendliAI",
-      "url": "https://friendli.ai/",
-      "page_url": "https://awesome-free-ai.yanstd.dev/s/friendli-ai/",
-      "signup_url": null,
-      "base_url": null,
-      "openai_compatible": false,
-      "keyless": false,
-      "ninerouterx_id": null,
-      "free_type": "trial",
-      "limits": "Trial Services may be free for a limited period; amount not published",
-      "requires": {
-        "account": true,
-        "credit_card": null,
-        "phone": null
-      },
-      "tos": "caution",
-      "data_use": null,
-      "status": "unverified",
-      "last_verified": null
+      "last_verified": "2027-01-02"
     }
   ]
 }

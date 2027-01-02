@@ -26,11 +26,11 @@ tos: caution
 affiliation: none
 notes: Free models are limited-time and require the OpenCode client; paid models or Go are for other clients.
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://opencode.ai/docs/console/models/
   quote: Free-tier chat models require OpenCode; use paid models or Go from other clients.
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

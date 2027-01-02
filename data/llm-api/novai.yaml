@@ -6,7 +6,7 @@ summary: 'Five Chinese models free through one OpenAI-compatible endpoint: 10 ca
 summary_i18n:
   id: 'Lima model Tiongkok gratis via endpoint OpenAI-compatible: 10 panggilan/hari, 5/menit.'
 free_type: permanent
-limits: 10 free-model calls/day; 5 requests/minute; no card, deposit or phone
+limits: 10 free-model calls/day (reset 00:00 UTC+8; video capped at 5/day); 5 requests/minute; no card, deposit or phone
 access:
 - api
 requires:
@@ -24,12 +24,11 @@ notes: Free models are Chinese models; paid models need credit. No phone number 
 watch:
   url: https://aiapi-pro.com/free
   contains:
-  - 10 free-model calls a day, 5 requests per minute
+  - 10 free-model calls per day and 5 requests per minute
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://aiapi-pro.com/free
-  quote: 10 free-model calls a day, 5 requests per minute
-  checked: '2026-12-18'
+  quote: "10 free-model calls per day and 5 requests per minute, resetting at 00:00 UTC+8"
+  checked: '2027-01-02'

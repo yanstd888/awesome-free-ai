@@ -17,9 +17,9 @@ watch:
   url: https://docs.munito.ai/pricing
   contains: ["verified phone number", "free tier"]
 status: active
-last_verified: '2026-12-19'
+last_verified: '2027-01-02'
 added: '2026-12-19'
 evidence:
   - url: https://docs.munito.ai/pricing
     quote: "A new account with a verified phone number can use the free tier, when capacity is available."
-    checked: '2026-12-19'
+    checked: '2027-01-02'

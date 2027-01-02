@@ -26,16 +26,14 @@ watch:
   contains: ["免费"]
 tos: ok
 affiliation: none
-notes: Pricing page lists selected models at no charge (checked 2026-12-26).
+notes: Pricing page lists selected models at no charge (checked 2027-01-02).
 status: active
-status_since: '2026-12-16'
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://siliconflow.cn/pricing
-  quote: Hunyuan-MT-7B 免费 免费
-  note: Free model in the pricing table.
-  checked: '2026-12-26'
+  quote: "免费模型示例：Xing4.0-29B、Hunyuan-MT-7B、PaddleOCR-VL-1.5、bge-m3"
+  checked: '2027-01-02'
 - url: https://docs.siliconflow.cn/
   note: Official docs checked (checked 2026-12-26)
   checked: '2026-12-26'

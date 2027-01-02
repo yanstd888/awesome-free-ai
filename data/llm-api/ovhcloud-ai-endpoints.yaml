@@ -7,7 +7,7 @@ summary_i18n:
   id: "Akses gratis anonim ke model terbuka yang di-host di UE, tanpa API key."
   zh-CN: "匿名免费访问托管在欧盟的开源权重模型，无需 API 密钥。"
 free_type: permanent
-limits: 2 requests/minute per IP per model anonymously; 400/minute per project with a key
+limits: 2 requests/minute per IP per model anonymously; 400/minute per project per model with a key
 access:
 - api
 requires:
@@ -25,11 +25,11 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-capabilities
   quote: 'Anonymous: 2 requests per minute, per IP and per model.'
-  checked: '2026-12-18'
+  checked: '2027-01-02'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

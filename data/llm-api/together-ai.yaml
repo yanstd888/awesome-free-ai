@@ -25,11 +25,11 @@ tos: caution
 ninerouterx_id: together
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://www.together.ai/pricing
   quote: Ternary Bonsai 27B Free Free
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

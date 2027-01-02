@@ -1,39 +1,46 @@
 id: supertoken
 name: SuperToken
 category: llm-api
-url: https://std.ai.id
-summary: AI token marketplace with a free tier of shared daily tokens and a public API key.
+url: https://supertoken.id
+summary: AI API marketplace with free models for registered accounts using a personal API key.
 summary_i18n:
-  id: "Marketplace token AI dengan paket gratis token harian bersama dan API key publik."
-  zh-CN: "AI token 市场，免费套餐提供共享每日 token 和公开 API 密钥。"
+  id: "Marketplace API AI dengan model gratis untuk akun terdaftar memakai API key pribadi."
+  zh-CN: "AI API 市场，注册账户可使用个人 API 密钥调用免费模型。"
 free_type: permanent
-limits: 200 million tokens/day shared across all users; resets 00:00 UTC (07:00 WIB)
+limits: "Free Tier (supertoken/*): 200M tokens/day shared, resets 00:00 UTC; Free Models (st/*:FREE): per-account daily allowance"
 access:
 - api
-- web
 requires:
-  account: false
-  credit_card: false
+  account: true
+  credit_card: null
   phone: null
 api:
   openai_compatible: true
-  base_url: https://std.ai.id/v1
+  base_url: https://api.supertoken.id/v1
   keyless: false
-  models_endpoint_public: false
 affiliation: maintainer
-notes: Free tier needs no signup and uses one shared public API key; 200 million tokens/day is shared by all users and resets 00:00 UTC (07:00 WIB).
+notes: Registered account and a personal st_ API key from the dashboard are required; there is no shared public key. The free page states the Free Tier (supertoken/*) currently has no models; Free Models are listed on the free page. No numeric RPM is published on the free page.
 watch:
-  url: "https://std.ai.id/free"
-  contains: ["200 juta token per hari untuk seluruh pengguna"]
+  url: "https://supertoken.id/free/"
+  contains: ["200 juta token per hari", "Tidak ada API key publik bersama"]
 tos: ok
 status: changed
-status_since: '2026-12-27'
-last_verified: '2026-12-27'
+status_since: '2027-01-02'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
-- url: https://std.ai.id/free
-  quote: Kuota Free Tier dibatasi 200 juta token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB).
-  checked: '2026-12-27'
-- url: https://std.ai.id/docs
-  quote: BASE URL https://std.ai.id/v1
-  checked: '2026-12-16'
+- url: https://supertoken.id/free/
+  quote: "API AI gratis SuperToken wajib memakai akun terdaftar dan API key pribadi dari dasbor; tidak ada API key publik bersama."
+  checked: '2027-01-02'
+- url: https://supertoken.id/free/
+  quote: "Kuota Free Tier dibatasi 200 juta token per hari untuk seluruh pengguna, lalu diatur ulang setiap pukul 00.00 UTC (07.00 WIB)."
+  checked: '2027-01-02'
+- url: https://supertoken.id/free/
+  quote: "Belum ada model di tier gratis."
+  checked: '2027-01-02'
+- url: https://supertoken.id/free/
+  quote: "Free Models memakai jatah harian per akun."
+  checked: '2027-01-02'
+- url: https://supertoken.id/free/
+  quote: "Gunakan base URL https://api.supertoken.id/v1"
+  checked: '2027-01-02'

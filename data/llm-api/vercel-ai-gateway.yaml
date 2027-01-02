@@ -19,17 +19,18 @@ api:
   base_url: https://ai-gateway.vercel.sh/v1
   keyless: false
 ninerouterx_id: vercel-ai-gateway
+notes: "Buying credits moves the team to the paid tier and ends the monthly free credit."
 watch:
   url: "https://vercel.com/docs/ai-gateway/pricing"
   contains: ["Free and paid tiers"]
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://vercel.com/docs/ai-gateway/pricing
   quote: $5/month included
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

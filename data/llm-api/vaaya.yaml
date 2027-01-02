@@ -20,6 +20,7 @@ api:
   openai_compatible: true
   base_url: https://vaaya.ai/api/llm/v1
   keyless: false
+notes: "The same key also covers free embeddings (up to 1,000,000 tokens/day), speech (up to 5,000 characters/day) and transcription (up to 30 minutes of audio/day)."
 watch:
   url: "https://vaaya.ai/free-llm-api"
   contains: ["200,000 tokens a day"]
@@ -27,11 +28,11 @@ tos: ok
 data_use: Free-tier prompts are not used for training.
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://vaaya.ai/free-llm-api
   quote: 200,000 tokens a day and 30 requests a minute.
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://github.com/mnfst/awesome-free-llm-apis
   note: awesome-free-llm-apis data.json (CC0), lastUpdated 2026-11-15

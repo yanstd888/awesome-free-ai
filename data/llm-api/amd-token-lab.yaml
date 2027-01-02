@@ -17,9 +17,9 @@ watch:
   url: https://developer.amd.com/ai-developer-program/
   contains: ["Token Lab"]
 status: active
-last_verified: '2026-12-19'
+last_verified: '2027-01-02'
 added: '2026-12-19'
 evidence:
   - url: https://developer.amd.com/ai-developer-program/
     quote: "Complimentary compute credits from AMD Developer Cloud or instant API access through Token Lab."
-    checked: '2026-12-19'
+    checked: '2027-01-02'

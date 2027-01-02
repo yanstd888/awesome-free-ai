@@ -22,10 +22,10 @@ affiliation: none
 watch:
   url: https://www.openmel.dev/pricing
   contains: [free forever]
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: 2026-12-17
 evidence:
   - url: https://www.openmel.dev/pricing
     quote: "The full Mel terminal, free forever — and the AI agent on your own provider key, at your provider's price."
-    checked: 2026-12-17
+    checked: '2027-01-02'

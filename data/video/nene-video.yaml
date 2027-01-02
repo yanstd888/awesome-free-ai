@@ -3,9 +3,9 @@ name: NENE Video
 category: video
 url: https://nene.video/
 signup_url: https://nene.video/
-summary: "Browser-based 60fps AI motion graphics studio with unlimited 0-credit templates and Quick Edit, plus a keyless remote MCP server."
+summary: "Browser-based AI motion graphics studio with 0-credit templates and Quick Edit, plus a daily free preview."
 free_type: permanent
-limits: "1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; MCP preview image 3/hr per IP; packs from $9.90"
+limits: "1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit; packs from $9.90"
 access:
   - web
   - api
@@ -16,19 +16,19 @@ requires:
 tos: ok
 data_use: null
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-29'
-notes: "Free preview and local Quick Edit need no login. Remote MCP at https://mcp.nene.video/mcp is keyless and read-only (preview image 3/hr per IP). One-time packs from $9.90 (150 cr, never expire). Submitted by the NENE team; this listing is editorial and unaffiliated."
+notes: "Free preview and local Quick Edit need no login. One-time packs from $9.90 (150 cr, never expire). Submitted by the NENE team; this listing is editorial and unaffiliated."
 evidence:
   - url: https://nene.video/llms.txt
     quote: "1/day watermarked 720p preview + unlimited 0-cr templates & Quick Edit."
     note: "Official free preview description (0 cr, no login)."
-    checked: '2026-12-29'
+    checked: '2027-01-02'
   - url: https://nene.video/llms.txt
     quote: "No Sign-Up · No Credit Card · No Subscription."
     note: "Header summary of access requirements."
-    checked: '2026-12-29'
+    checked: '2027-01-02'
   - url: https://mcp.nene.video/mcp
     quote: "\"auth\":\"none\",\"readOnly\":true"
     note: "MCP discovery response; the free preview image tool is rate-limited to 3/hr per IP."

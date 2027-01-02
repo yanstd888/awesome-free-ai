@@ -4,7 +4,7 @@ category: chat
 url: https://sebaioffical.lovable.app/
 summary: "Free chat with Seb AI on free models plus a daily allowance of premium-model messages."
 free_type: permanent
-limits: "Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC"
+limits: "Unlimited messages with free Models; 12 messages per day with premium Models; no API Credits; resets 00:00 UTC"
 access:
 - web
 requires:
@@ -21,19 +21,19 @@ watch:
   contains:
   - unlimited messages with free Models
   - 12 messages per day with premium Models
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-24'
 evidence:
 - url: https://sebaioffical.lovable.app/terms
   quote: "Free (£0): unlimited messages with free Models and 12 messages per day with premium Models. No API Credits are included."
-  checked: '2026-12-24'
+  checked: '2027-01-02'
 - url: https://sebaioffical.lovable.app/terms
   quote: "Daily message allowances reset at 00:00 Coordinated Universal Time (UTC) and do not roll over."
-  checked: '2026-12-24'
+  checked: '2027-01-02'
 - url: https://sebaioffical.lovable.app/privacy
   quote: "We do not sell your personal data and do not use it for third-party advertising."
-  checked: '2026-12-24'
+  checked: '2027-01-02'
 - url: https://sebaioffical.lovable.app/terms
   quote: "You grant Seb AI a worldwide, non-exclusive, royalty-free licence to host, store, process, transmit and display your Content solely as necessary to provide, maintain, secure and improve the Services"
   checked: '2026-12-24'

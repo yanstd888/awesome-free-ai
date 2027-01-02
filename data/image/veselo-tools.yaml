@@ -18,7 +18,7 @@ data_use: Browser-side tools process files locally; server-side free tools delet
 affiliation: none
 notes: Submitted by the Veselo AI team (KOLAYDER69); this listing is editorial and unaffiliated. Russian-language interface.
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-22'
 watch:
   url: https://veselo.ai/instrumenty
@@ -26,17 +26,17 @@ watch:
   - серверные до 50 обработок в день
 evidence:
 - url: https://veselo.ai/instrumenty
-  quote: '83 бесплатных онлайн-инструментов прямо в браузере'
-  checked: '2026-12-26'
+  quote: '106 бесплатных онлайн-инструментов прямо в браузере'
+  checked: '2027-01-02'
 - url: https://veselo.ai/instrumenty
   quote: 'Цена: бесплатно — браузерные без лимита, серверные до 50 обработок в день'
-  checked: '2026-12-26'
+  checked: '2027-01-02'
 - url: https://veselo.ai/instrumenty
-  quote: 'Инструментов: 83 (33 прямо в браузере, 50 на нашем сервере)'
-  checked: '2026-12-26'
+  quote: 'Инструментов: 106 (47 прямо в браузере, 59 на нашем сервере)'
+  checked: '2027-01-02'
 - url: https://veselo.ai/instrumenty
   quote: 'Без регистрации и водяного знака'
-  checked: '2026-12-26'
+  checked: '2027-01-02'
 - url: https://veselo.ai/instrumenty/proverka-sayta-dlya-neyrosetey
   quote: 'Проверка: публичный сайт по HTTPS/HTTP, до 10 проверок в час — бесплатно и без регистрации'
   note: Public-site check tools; same 10/hour limit is stated on the other public-site check pages.

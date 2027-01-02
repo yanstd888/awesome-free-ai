@@ -11,19 +11,19 @@ access:
 - api
 requires:
   account: true
-  credit_card: false
+  credit_card: null
   phone: null
 commercial_use: null
 tos: ok
 data_use: null
-affiliation: maintainer
+affiliation: none
 watch:
   url: https://automatio.ai/pricing
   contains: ["1,000 credits"]
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-30'
 evidence:
 - url: https://automatio.ai/pricing
   quote: "Sign up for free and get 1,000 credits to start."
-  checked: '2026-12-30'
+  checked: '2027-01-02'

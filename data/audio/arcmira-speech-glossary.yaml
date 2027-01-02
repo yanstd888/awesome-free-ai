@@ -23,16 +23,16 @@ notes: Maintainer disclosure -- submitted by the Arcmira team. All 50 interactiv
 watch:
   url: https://arcmira.com/speech-glossary/readme
   contains:
-  - 50 interactive labs
-  - 20 Web Audio
+  - "50 Bespoke, 20 Live Web Audio"
+  - zero file uploads
 status: unverified
 last_verified: null
 added: '2026-12-29'
 evidence:
 - url: https://arcmira.com/speech-glossary/readme
-  quote: "50 entries · 50 interactive labs · 20 Web Audio"
+  quote: "Deterministic Interactive Labs (50 Bespoke, 20 Live Web Audio)"
   note: Glossary methodology page confirming 50 browser labs and 20 Web Audio synthesizers.
-  checked: '2026-12-29'
+  checked: '2027-01-02'
 - url: https://arcmira.com/speech-glossary
   quote: "Engineering reference with 50 zero-upload browser labs (20 live Web Audio) covering ASR, WER, diarization, captions, RAG, MCP, and spoken media monitoring."
   note: Main glossary page confirming zero-upload free browser labs with no login.

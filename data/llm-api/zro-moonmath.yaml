@@ -6,7 +6,7 @@ summary: DeepSeek V4.1 Flash free every day with a resetting allowance; requests
 summary_i18n:
   id: DeepSeek V4.1 Flash gratis tiap hari dengan kuota yang direset; permintaan bisa disimpan.
 free_type: permanent
-limits: Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily
+limits: Not published; daily free allowance on DeepSeek V4.1 Flash with 256K context, resets daily
 access:
 - api
 requires:
@@ -22,13 +22,12 @@ watch:
   contains:
   - Free daily usage on DeepSeek V4.1 Flash
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://zro.moonmath.ai/pricing
   quote: Free daily usage on DeepSeek V4.1 Flash. Resets every day.
-  checked: '2026-12-18'
+  checked: '2027-01-02'
 - url: https://zro.moonmath.ai/pricing
   quote: Requests using the daily allowance may be retained.
-  checked: '2026-12-18'
+  checked: '2027-01-02'

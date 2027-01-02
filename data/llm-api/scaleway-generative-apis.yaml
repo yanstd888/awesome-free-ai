@@ -22,9 +22,9 @@ tos: ok
 affiliation: none
 notes: 1,000,000 free tokens for every new customer, then pay-as-you-go (checked 2026-12-26).
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://www.scaleway.com/en/pricing/model-as-a-service/
   quote: You benefit from a free tier on the first 1,000,000 tokens. You'll be charged from token number 1,000,001.
-  checked: '2026-12-26'
+  checked: '2027-01-02'

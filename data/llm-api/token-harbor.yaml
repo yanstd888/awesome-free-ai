@@ -2,9 +2,9 @@ id: token-harbor
 name: "Token Harbor"
 category: llm-api
 url: https://tokenharbor.ai/
-summary: "Free weekly allowance for a rotating lineup of models on an OpenAI-compatible API."
+summary: "Free weekly allowance for 2 models on an OpenAI-compatible API."
 free_type: permanent
-limits: "Free allowance resets every rolling 7 days; amount not published"
+limits: "Free allowance every 7 days; amount not published; 2 models"
 access: [api]
 requires:
   account: true
@@ -12,17 +12,17 @@ requires:
   phone: null
 tos: caution
 affiliation: none
-notes: "Rotating model lineup; free allowance amount is not published. No card required."
+notes: "Free allowance amount is not published; 2 models, including DeepSeek V4.1 Flash. No card required."
 watch:
   url: https://tokenharbor.ai/pricing
-  contains: ["Free allowance Resets on a rolling 7-day period"]
+  contains: ["A free allowance every 7 days"]
 status: active
-last_verified: '2026-12-25'
+last_verified: '2027-01-02'
 added: '2026-12-19'
 evidence:
   - url: https://tokenharbor.ai/pricing
-    quote: "Free allowance Resets on a rolling 7-day period"
-    checked: '2026-12-25'
+    quote: "A free allowance every 7 days"
+    checked: '2027-01-02'
   - url: https://tokenharbor.ai/pricing
-    quote: "No card required."
-    checked: '2026-12-25'
+    quote: "Every account starts free. No card needed."
+    checked: '2027-01-02'

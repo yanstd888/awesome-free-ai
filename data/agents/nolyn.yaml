@@ -1,0 +1,34 @@
+id: nolyn
+name: Nolyn
+category: agents
+url: https://www.nolyn.ai/influencer-campaign-reporting
+summary: Influencer campaign reports from public post links, with a one-time credit grant and a lifetime lookup cap on free accounts.
+free_type: trial
+limits: 100 credits once for eligible new accounts; up to 20 post lookups in total, no monthly reset; no card
+access: [web]
+requires:
+  account: true
+  credit_card: false
+  phone: null
+commercial_use: null
+tos: caution
+data_use: null
+ninerouterx_id: null
+affiliation: none
+notes: Submitted by Nolyn. Eligibility criteria for the 100-credit grant and data-use terms were not stated on the evidence pages; lookups use about 1 credit per post link and report writing adds credits.
+watch:
+  url: https://www.nolyn.ai/tools/influencer-campaign-report
+  contains: [Up to 20 lookups in total]
+status: active
+last_verified: 2027-01-02
+added: 2027-01-02
+evidence:
+  - url: https://www.nolyn.ai/tools/influencer-campaign-report
+    quote: "Eligible new accounts get 100 credits once without a card."
+    checked: 2027-01-02
+  - url: https://www.nolyn.ai/tools/influencer-campaign-report
+    quote: "The free limit is 20 lookups in total, shared across single and bulk checks. The allowance does not reset each month."
+    checked: 2027-01-02
+  - url: https://www.nolyn.ai/influencer-campaign-reporting
+    quote: "Eligible new accounts get 100 credits once. Each free account has up to 20 post lookups in total across all tasks."
+    checked: 2027-01-02

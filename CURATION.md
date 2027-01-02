@@ -41,7 +41,7 @@ The bot never edits `status`. It shows 🔴 when a service fails three daily che
 
 ## Affiliation
 
-The maintainers also run [9RouterX](https://github.com/yanstd888/9routerx) and [SuperToken](https://std.ai.id). Their entries have `affiliation: maintainer`, are marked ⭐ everywhere, follow every rule above, and are sorted like any other entry. Competing gateways are listed on equal terms. Paid placements, if any, use `affiliation: sponsor`, appear only in the Sponsor section and are labelled.
+The maintainers also run [9RouterX](https://github.com/yanstd888/9routerx) and [SuperToken](https://supertoken.id). Their entries have `affiliation: maintainer`, are marked ⭐ everywhere, follow every rule above, and are sorted like any other entry. Competing gateways are listed on equal terms. Paid placements, if any, use `affiliation: sponsor`, appear only in the Sponsor section and are labelled.
 
 ## Verification checklist (maintainers)
 

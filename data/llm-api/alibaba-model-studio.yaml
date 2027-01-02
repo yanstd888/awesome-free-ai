@@ -26,14 +26,14 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://www.alibabacloud.com/help/en/model-studio/new-free-quota
   quote: The free quota is valid for 90 days
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://www.alibabacloud.com/help/en/model-studio/new-free-quota
   quote: Each model has its own free quota (usually 1 million tokens)
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://github.com/ShaikhWarsi/free-ai-tools
   note: free-ai-tools (MIT), 2026 edition

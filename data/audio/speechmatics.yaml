@@ -6,7 +6,7 @@ summary: Sign-up includes $100 in speech-to-text credits; bonus credits last 12 
 summary_i18n:
   id: Pendaftaran dapat kredit $100 untuk speech-to-text; kredit bonus berlaku 12 bulan.
 free_type: trial
-limits: $100 in credits; sign-up bonus credits last 12 months
+limits: $100 in credits; sign-up bonus credits last 12 months; first 1 million TTS characters free
 access:
 - api
 requires:
@@ -19,12 +19,14 @@ notes: One-time sign-up credits, not a recurring free tier. Credit-pack and annu
 watch:
   url: https://www.speechmatics.com/pricing
   contains:
-  - $100 in credits
+  - last 12 months
 status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://www.speechmatics.com/pricing
-  quote: $100 in credits
-  checked: '2026-12-18'
+  quote: "Sign-up bonus, credit-pack credits and annual subscription credits last 12 months."
+  checked: '2027-01-02'
+- url: https://www.speechmatics.com/pricing
+  quote: "First 1 million characters free"
+  checked: '2027-01-02'

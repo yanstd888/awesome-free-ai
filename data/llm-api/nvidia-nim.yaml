@@ -26,11 +26,11 @@ watch:
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://build.nvidia.com
   quote: Free inference with leading models
-  checked: '2026-12-26'
+  checked: '2027-01-02'
 - url: https://github.com/yanstd888/9routerx/blob/main/docs/reference/FREE_TIERS.md
   note: 9RouterX free-tier catalog, curated 2026-11-30

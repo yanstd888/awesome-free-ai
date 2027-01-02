@@ -25,17 +25,17 @@ notes: Submitted by the maker of E-Labs. The daily pool is shared, so free image
 watch:
   url: https://www.elabsai.com/features/free-ai-image-generator/
   contains:
-    - 5 free images a day
+    - 5 FLUX.1 Schnell images a day
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-24'
 evidence:
   - url: https://www.elabsai.com/features/free-ai-image-generator/
     quote: Sign in to make 5 free AI images a day with FLUX.1 Schnell while the daily free pool lasts.
-    checked: '2026-12-26'
+    checked: '2027-01-02'
   - url: https://www.elabsai.com/features/free-ai-image-generator/
     quote: Resets at midnight UTC
-    checked: '2026-12-26'
+    checked: '2027-01-02'
   - url: https://www.elabsai.com/pricing
     quote: No card needed.
     checked: '2026-12-26'

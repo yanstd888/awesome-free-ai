@@ -2,7 +2,7 @@ id: aiboyfriendcall
 name: AI Boyfriend Call
 category: chat
 url: https://aiboyfriendcall.com
-summary: "Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up."
+summary: "Free daily live voice call, warm-up texts and voicemail previews with no sign-up."
 free_type: permanent
 limits: "Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90."
 access:
@@ -14,19 +14,19 @@ requires:
 tos: ok
 data_use: null
 affiliation: none
-status: unverified
-last_verified: null
+status: active
+last_verified: '2027-01-02'
 added: '2026-12-29'
 notes: "100% SFW fictional AI roleplay studio (18+). No subscription; optional non-expiring passes from $9.90 (30 cr). Submitted by the AI Boyfriend Call team; this listing is editorial and unaffiliated."
 evidence:
 - url: https://aiboyfriendcall.com/llms.txt
   quote: "Voicemail previews, 3 daily warm-up text turns, 1 daily 30s live bidirectional voice call"
   note: "Official free trial summary in llms.txt."
-  checked: '2026-12-29'
+  checked: '2027-01-02'
 - url: https://aiboyfriendcall.com/
   quote: "Preview portrait & 14s voicemail"
   note: "Free Daily Trial allowance table on the homepage."
-  checked: '2026-12-29'
+  checked: '2027-01-02'
 - url: https://aiboyfriendcall.com/privacy
   quote: "We never sell personal data or run third-party behavioral ad trackers."
   note: "Privacy Policy; live voice audio is also described as processed ephemerally and not used for biometric voiceprint training."

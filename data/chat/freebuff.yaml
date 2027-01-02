@@ -12,7 +12,7 @@ access:
 - cli
 requires:
   account: true
-  credit_card: null
+  credit_card: false
   phone: null
 commercial_use: null
 tos: caution
@@ -22,8 +22,7 @@ watch:
   url: https://freebuff.com/free
   contains: ["Ads pay for it", "Unlimited on every device"]
 status: active
-status_since: '2026-12-17'
-last_verified: '2026-12-17'
+last_verified: '2027-01-02'
 added: '2026-12-17'
 evidence:
 - url: https://freebuff.com/
@@ -31,10 +30,13 @@ evidence:
   checked: '2026-12-17'
 - url: https://freebuff.com/free
   quote: "Yes. Ads pay for it, so you don’t. Use it as much as you like."
-  checked: '2026-12-17'
+  checked: '2027-01-02'
 - url: https://freebuff.com/privacy-policy
   quote: "Some models and features collect Prompt and Project Data, including agent traces, for AI training."
   checked: '2026-12-17'
 - url: https://freebuff.com/terms-of-service
   quote: "Our free usage limits and model eligibility are intended to apply to each person, not to each account."
   checked: '2026-12-17'
+- url: https://freebuff.com/free
+  quote: "with no credit card, API key, or monthly cap"
+  checked: '2027-01-02'

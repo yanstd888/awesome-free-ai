@@ -4,9 +4,9 @@ name: Tattoo Stencil Online
 category: image
 url: https://tattoostencilonline.com/
 signup_url: https://tattoostencilonline.com/account
-summary: Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus 4 welcome credits for AI tattoo design.
+summary: Browser-local tattoo stencil extraction and 1:1 PDF export without sign-up, plus up to 4 welcome credits for AI tattoo design.
 free_type: credits
-limits: 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up
+limits: Up to 4 welcome credits on free sign-up; local stencil tools and single-sheet 1:1 PDF export are free without sign-up
 access:
   - web
 requires:
@@ -21,24 +21,24 @@ tags:
   - local
   - stencil
 affiliation: none
-notes: Maintainer disclosure — submitted by the tool author. Core local stencil tools run without an account; free sign-up adds 4 welcome credits for AI design and multi-page sleeve PDFs.
+notes: Maintainer disclosure — submitted by the tool author. Core local stencil tools run without an account; free sign-up adds up to 4 welcome credits for AI design and multi-page sleeve PDFs.
 watch:
   url: https://tattoostencilonline.com/pricing
   contains:
     - 4 welcome credits
-    - without signing up
+    - "No signup is required for free local tools"
 status: active
-last_verified: '2026-12-26'
+last_verified: '2027-01-02'
 added: '2026-12-21'
 evidence:
   - url: https://tattoostencilonline.com/pricing
     quote: "Use unlimited free local stencil tools, lettering, all 124 templates, Virtual Skin Try-On, PNG and single-sheet 1:1 calibrated PDF exports in the Tattoo Stencil Studio without signing up."
     note: Pricing page documenting the zero-signup local stencil tools.
-    checked: '2026-12-26'
+    checked: '2027-01-02'
   - url: https://tattoostencilonline.com/pricing
     quote: "Sign in free for up to 4 welcome credits"
     note: Four welcome credits on free sign-up.
-    checked: '2026-12-26'
+    checked: '2027-01-02'
   - url: https://tattoostencilonline.com/privacy
     quote: "image decoding, shadow suppression, XDoG edge extraction, own-photo Virtual Skin Try-On, watermark-free PNG downloads, and single-page 1:1 calibrated PDF generation execute locally inside your browser's memory"
     note: Privacy policy confirming local processing.

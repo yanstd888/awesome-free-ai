@@ -56,3 +56,7 @@
   ended: null
   what: "No-card Free Tier retired; API access now requires a linked payment method and purchased credits (HTTP 402 PAYMENT_METHOD_REQUIRED)."
   source: https://docs.sambanova.ai/docs/en/models/rate-limits
+- name: FriendliAI
+  ended: null
+  what: "Pricing page lists pay-per-token only, no public free tier; trial services only at provider discretion in terms."
+  source: https://friendli.ai/pricing

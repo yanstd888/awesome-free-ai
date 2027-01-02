@@ -13,15 +13,14 @@ requires:
   credit_card: null
 watch:
   url: "https://windsurf.com/pricing"
-  contains: ["The Free plan includes a light quota"]
+  contains: ["Light quota to code with agents", "Unlimited Tab completions"]
 tos: ok
 affiliation: none
 status: active
-status_since: '2026-12-16'
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://windsurf.com/pricing
-  quote: The Free plan includes a light quota to code with agents, limited model availability, unlimited inline edits, and unlimited Tab completions.
+  quote: "Light quota to code with agents"
   note: windsurf.com now redirects to Devin (Cognition) pricing.
-  checked: '2026-12-16'
+  checked: '2027-01-02'

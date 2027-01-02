@@ -122,3 +122,9 @@
   decision: rejected
   decided: 2026-12-26
   note: "PR #260 closed after checking https://x-apikey.com/free-token and the public docs on 2026-12-26. The free-token page sits behind sign-in and the docs name daily request, token, and budget caps without publishing the numbers, so the claimed 100 requests/day and 3,000,000 tokens/model/day cannot be verified from a public provider page. The user agreement and privacy policy are unconfigured placeholders and no legal operator is named. Revisit if numeric caps, eligible models, operator, and real terms become public."
+- name: WorldMoney Board
+  url: https://worldmoney.klcautomation.net
+  reason: Public board of user-written money-making playbooks with paid featured slots; free part is reading content, not an AI service.
+  decision: rejected
+  decided: 2027-01-02
+  note: "Rejected from PR #597. Reads are open with no login, but that is reading user content and an MCP over it, not an AI model or agent tool; the site mainly sells paid placement (Featured Slot USD 29, Sponsored Challenge USD 99, Founding Seat USD 1,000) and posting requires registration. Revisit only if it becomes a usable AI tool or service rather than a content board with paid placement."

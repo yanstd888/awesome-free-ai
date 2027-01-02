@@ -2,9 +2,9 @@ id: friendli-ai
 name: "FriendliAI"
 category: llm-api
 url: https://friendli.ai/
-summary: "Inference platform offering trial services free for a limited period."
+summary: "Inference platform with pay-per-token pricing and no public free tier."
 free_type: trial
-limits: "Trial Services may be free for a limited period; amount not published"
+limits: null
 access: [api]
 requires:
   account: true
@@ -12,11 +12,18 @@ requires:
   phone: null
 tos: caution
 affiliation: none
-notes: "Hosted Model APIs are pay-per-token; no free tier is listed on the pricing page."
-status: unverified
-last_verified: null
+notes: "Pricing lists pay-per-token only, with no public free tier or credits. Trial Services exist only at the provider discretion in the terms, with no published amount or duration, so there is no free offer a user can claim."
+status: dead
+status_since: '2027-01-02'
+last_verified: '2027-01-02'
 added: '2026-12-19'
 evidence:
   - url: https://friendli.ai/terms-of-service
     quote: "make Trial Services available at no charge for a limited duration"
     checked: '2026-12-19'
+  - url: https://friendli.ai/pricing
+    quote: "Pay per token"
+    checked: '2027-01-02'
+  - url: https://friendli.ai/terms-of-service
+    quote: "FriendliAI may, in its discretion, make Trial Services available at no charge for a limited duration"
+    checked: '2027-01-02'

@@ -6,7 +6,7 @@ summary: New accounts start with EUR 50 in free transcription credits.
 summary_i18n:
   id: Akun baru dapat kredit transkripsi gratis 50 euro.
 free_type: trial
-limits: EUR 50 one-time credits
+limits: EUR 50 one-time credits, valid one year
 access:
 - api
 requires:
@@ -14,17 +14,24 @@ requires:
   credit_card: null
   phone: null
 affiliation: none
-tos: ok
-notes: One-time credits; exact expiry is not stated on the pricing page.
+tos: caution
+data_use: Model training is on by default on Free and Self-serve; opt out anytime in Settings > Data retention.
+notes: One-time credits valid for one year; then the account moves to Self-serve top-up.
 watch:
   url: https://www.gladia.io/pricing
   contains:
   - 50€ free
-status: active
-status_since: '2026-12-18'
-last_verified: '2026-12-18'
+status: changed
+status_since: '2027-01-02'
+last_verified: '2027-01-02'
 added: '2026-12-18'
 evidence:
 - url: https://www.gladia.io/pricing
   quote: Start with 50€ free
-  checked: '2026-12-18'
+  checked: '2027-01-02'
+- url: https://www.gladia.io/pricing
+  quote: "New accounts get 50€ in free credits, valid for one year."
+  checked: '2027-01-02'
+- url: https://www.gladia.io/pricing
+  quote: "On Free and Self-serve, model training is on by default, and you can opt out anytime"
+  checked: '2027-01-02'

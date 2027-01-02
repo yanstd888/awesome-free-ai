@@ -23,21 +23,21 @@ watch:
   contains: ["50 request/hari"]
 notes: Free tier needs a verified email; free models do not draw on the paid balance.
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://kiosapi.id/docs
   quote: "Model gratis 50 request/hari tanpa top-up; badge Gratis di picker model"
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://kiosapi.id/docs
   quote: "Free tier: 50 request/hari per akun (reset 07:00 WIB), wajib email terverifikasi."
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://kiosapi.id/docs
   quote: "Free tier: maksimal output ~2048 token & input ~24k karakter per request."
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://kiosapi.id/docs
   quote: "Base URL : https://api.kiosapi.id/v1"
-  checked: '2026-12-16'
+  checked: '2027-01-02'
 - url: https://kiosapi.id/terms
   quote: "Batas yang berlaku saat ini tercantum pada Dokumentasi dan dapat diubah atau dihentikan sewaktu-waktu."
   checked: '2026-12-16'

@@ -26,19 +26,18 @@ watch:
   - 10M DeepSeek V4.1 Flash tokens a week
   - reset every Monday 00:00 UTC
 status: active
-status_since: '2026-12-23'
-last_verified: '2026-12-23'
+last_verified: '2027-01-02'
 added: '2026-12-23'
 evidence:
 - url: https://dl.new/free
   quote: 10M DeepSeek V4.1 Flash tokens a week (95.5% caching applied), reset every Monday 00:00 UTC
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://dl.new/free
   quote: No card, sign in with GitHub.
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://dl.new/free
   quote: Requests pause until Monday, or you move to a paid plan. We never charge overage.
-  checked: '2026-12-23'
+  checked: '2027-01-02'
 - url: https://dl.new/free
   quote: It works with any OpenAI-style client at https://api.dl.new/v1
-  checked: '2026-12-23'
+  checked: '2027-01-02'

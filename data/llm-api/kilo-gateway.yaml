@@ -2,10 +2,10 @@ id: kilo-gateway
 name: Kilo Gateway
 category: llm-api
 url: https://kilo.ai
-summary: Free model pool through Kilo Gateway, with an Auto Free router across free models.
+summary: Free models through Kilo Gateway, with Auto Model Free routing across free models.
 summary_i18n:
-  id: "Kumpulan model gratis lewat Kilo Gateway, dengan router Auto Free antar model gratis."
-  zh-CN: "通过 Kilo Gateway 提供免费模型池，并用 Auto Free 路由在免费模型间切换。"
+  id: "Model gratis lewat Kilo Gateway, dengan routing Auto Model Free antar model gratis."
+  zh-CN: "通过 Kilo Gateway 提供免费模型，并用 Auto Model Free 路由在免费模型间切换。"
 free_type: permanent
 signup_url: https://app.kilo.ai/profile
 limits: null
@@ -23,16 +23,16 @@ api:
 ninerouterx_id: kilo-gateway
 watch:
   url: "https://kilo.ai/pricing"
-  contains: ["Auto Free routes to free models"]
+  contains: ["start coding with AI immediately using free models"]
 tos: ok
 affiliation: none
 status: active
-last_verified: '2026-12-16'
+last_verified: '2027-01-02'
 added: '2026-12-16'
 evidence:
 - url: https://kilo.ai/pricing
-  quote: "Auto Free routes to free models through Kilo Gateway where available"
-  checked: '2026-12-16'
+  quote: "start coding with AI immediately using free models, local models (Ollama, LM Studio), or your own API keys"
+  checked: '2027-01-02'
 - url: https://kilo.ai/docs/gateway
   quote: "All gateway API requests use the following base URL:"
   checked: '2026-12-16'

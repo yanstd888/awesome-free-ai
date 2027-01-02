@@ -29,7 +29,7 @@ AWESOME FREE AI                           2027-01-02
  38  Agent coding dan IDE                      $0.00
  24  Pembuatan gambar                          $0.00
  21  Pembuatan video                           $0.00
- 27  Audio                                     $0.00
+ 28  Audio                                     $0.00
  16  Embeddings dan RAG                        $0.00
   6  GPU dan notebook                          $0.00
  16  Program kredit                            $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Hosting aplikasi AI                       $0.00
  10  Gateway dan router                        $0.00
 ----------------------------------------------------
-322  layanan, semuanya bersumber
+323  layanan, semuanya bersumber
 288  diverifikasi manusia
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Cari di website
 
-[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 322 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
+[Website](https://awesome-free-ai.yanstd.dev/) memuat semua 323 layanan dalam satu halaman. Cari berdasarkan nama, model, atau kebutuhan, lalu filter: tanpa kartu kredit, tanpa daftar, kompatibel OpenAI, atau bawaan 9RouterX. Setiap layanan punya halaman sendiri berisi batas, syarat, dan sumbernya.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Mencari "video" di website Awesome Free AI, lalu membuka kategori coding agents" width="100%"></a>
 
@@ -333,7 +333,7 @@ Kredit video gratis harian atau bulanan, trial sekali pakai, dan model terbuka. 
 
 ## Audio
 
-Text-to-speech, speech-to-text, suara, dan musik. 27 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-speech, speech-to-text, suara, dan musik. 28 layanan. 20 diverifikasi manusia. [Bandingkan di website](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Layanan | Yang gratis | Batas | Syarat | Dicek |
 | --- | --- | --- | --- | --- |
@@ -362,6 +362,7 @@ Text-to-speech, speech-to-text, suara, dan musik. 27 layanan. 20 diverifikasi ma
 | [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | tidak dipublikasikan |  | belum |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Dikte suara desktop gratis dan 200 kredit AI harian di macOS dan Windows pada paket Free. | 200 AI credits/day | belum diketahui | belum |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | tidak dipublikasikan |  | belum |
+| [LyricReel](https://awesome-free-ai.yanstd.dev/s/lyricreel/) | Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with free 720p H.264 exports and no watermark. | Unlimited free 720p 30fps MP4 exports, no watermark or signup; optional one-time passes for 1080p/60fps ($4.90/24h) or 4K | tanpa daftar | belum |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | tidak dipublikasikan |  | belum |
 | [VoxtMini](https://awesome-free-ai.yanstd.dev/s/voxtmini/) | Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default. | tidak dipublikasikan |  | belum |
 

@@ -29,7 +29,7 @@ AWESOME FREE AI                           2027-01-02
  38  코딩 에이전트와 IDE                       $0.00
  24  이미지 생성                               $0.00
  21  비디오 생성                               $0.00
- 27  오디오                                    $0.00
+ 28  오디오                                    $0.00
  16  임베딩과 RAG                              $0.00
   6  GPU와 노트북                              $0.00
  16  크레딧 프로그램                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  AI 앱 호스팅                              $0.00
  10  게이트웨이와 라우터                       $0.00
 ----------------------------------------------------
-322  개 서비스, 모두 출처 있음
+323  개 서비스, 모두 출처 있음
 288  사람이 확인함
 합계                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## 웹사이트에서 검색
 
-[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 322개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
+[웹사이트](https://awesome-free-ai.yanstd.dev/)에는 323개 서비스가 한 페이지에 있습니다. 이름, 모델, 작업으로 검색하고 신용카드 불필요, 가입 불필요, OpenAI 호환, 9RouterX 내장으로 필터링하세요. 각 서비스에는 제한, 조건, 출처가 있는 전용 페이지가 있습니다.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Awesome Free AI 웹사이트에서 video를 검색하고 코딩 에이전트 카테고리를 여는 모습" width="100%"></a>
 
@@ -333,7 +333,7 @@ npm install -g 9routerx && 9routerx
 
 ## 오디오
 
-텍스트 음성 변환, 음성 인식, 음성, 음악. 27개 서비스. 20개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/audio/).
+텍스트 음성 변환, 음성 인식, 음성, 음악. 28개 서비스. 20개는 사람이 확인함. [웹사이트에서 비교](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | 서비스 | 무료 내용 | 제한 | 요건 | 확인 |
 | --- | --- | --- | --- | --- |
@@ -362,6 +362,7 @@ npm install -g 9routerx && 9routerx
 | [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | 미공개 |  | 아직 |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | 미기재 | 아직 |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | 미공개 |  | 아직 |
+| [LyricReel](https://awesome-free-ai.yanstd.dev/s/lyricreel/) | Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with free 720p H.264 exports and no watermark. | Unlimited free 720p 30fps MP4 exports, no watermark or signup; optional one-time passes for 1080p/60fps ($4.90/24h) or 4K | 가입 불필요 | 아직 |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | 미공개 |  | 아직 |
 | [VoxtMini](https://awesome-free-ai.yanstd.dev/s/voxtmini/) | Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default. | 미공개 |  | 아직 |
 

@@ -29,7 +29,7 @@ AWESOME FREE AI                           2027-01-02
  38  Coding-Agenten und IDEs                   $0.00
  24  Bildgenerierung                           $0.00
  21  Videogenerierung                          $0.00
- 27  Audio                                     $0.00
+ 28  Audio                                     $0.00
  16  Embeddings und RAG                        $0.00
   6  GPUs und Notebooks                        $0.00
  16  Credit-Programme                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  KI-Apps hosten                            $0.00
  10  Gateways und Router                       $0.00
 ----------------------------------------------------
-322  Dienste, jeder mit Quelle
+323  Dienste, jeder mit Quelle
 288  von Menschen geprüft
 GESAMT                                         $0.00
 ```
@@ -47,7 +47,7 @@ GESAMT                                         $0.00
 
 ## Auf der Website suchen
 
-Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 322 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
+Die [Website](https://awesome-free-ai.yanstd.dev/) zeigt alle 323 Dienste auf einer Seite. Suche nach Name, Modell oder Aufgabe und filtere nach ohne Kreditkarte, ohne Anmeldung, OpenAI-kompatibel oder in 9RouterX eingebaut. Jeder Dienst hat eine eigene Seite mit Limits, Haken und Quelle.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Auf der Awesome-Free-AI-Website nach Video suchen und die Kategorie Coding-Agenten öffnen" width="100%"></a>
 
@@ -333,7 +333,7 @@ Tägliche oder monatliche kostenlose Videoguthaben, Einmal-Tests und offene Mode
 
 ## Audio
 
-Text-to-Speech, Speech-to-Text, Stimme und Musik. 27 Dienste. 20 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/audio/).
+Text-to-Speech, Speech-to-Text, Stimme und Musik. 28 Dienste. 20 von Menschen geprüft. [Auf der Website vergleichen](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Dienst | Was kostenlos ist | Limits | Voraussetzungen | Geprüft |
 | --- | --- | --- | --- | --- |
@@ -362,6 +362,7 @@ Text-to-Speech, Speech-to-Text, Stimme und Musik. 27 Dienste. 20 von Menschen ge
 | [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | nicht veröffentlicht |  | noch nicht |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | nicht angegeben | noch nicht |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | nicht veröffentlicht |  | noch nicht |
+| [LyricReel](https://awesome-free-ai.yanstd.dev/s/lyricreel/) | Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with free 720p H.264 exports and no watermark. | Unlimited free 720p 30fps MP4 exports, no watermark or signup; optional one-time passes for 1080p/60fps ($4.90/24h) or 4K | keine Anmeldung | noch nicht |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | nicht veröffentlicht |  | noch nicht |
 | [VoxtMini](https://awesome-free-ai.yanstd.dev/s/voxtmini/) | Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default. | nicht veröffentlicht |  | noch nicht |
 

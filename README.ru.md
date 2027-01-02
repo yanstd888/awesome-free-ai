@@ -29,7 +29,7 @@ AWESOME FREE AI                           2027-01-02
  38  Агенты для кода и IDE                     $0.00
  24  Генерация изображений                     $0.00
  21  Генерация видео                           $0.00
- 27  Аудио                                     $0.00
+ 28  Аудио                                     $0.00
  16  Эмбеддинги и RAG                          $0.00
   6  GPU и ноутбуки                            $0.00
  16  Программы кредитов                        $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-322  сервисов, у каждого есть источник
+323  сервисов, у каждого есть источник
 288  проверено человеком
 ИТОГО                                          $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 322 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 323 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -333,7 +333,7 @@ npm install -g 9routerx && 9routerx
 
 ## Аудио
 
-Озвучка текста, распознавание речи, голос и музыка. 27 сервисов. 20 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/audio/).
+Озвучка текста, распознавание речи, голос и музыка. 28 сервисов. 20 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/audio/).
 
 | Сервис | Что бесплатно | Лимиты | Требования | Проверено |
 | --- | --- | --- | --- | --- |
@@ -362,6 +362,7 @@ npm install -g 9routerx && 9routerx
 | [AudioSmith](https://awesome-free-ai.yanstd.dev/s/audiosmith/) | Free open-source Mac app for text-to-speech, voice design and cloning, audiobooks, video dubbing and transcription, with models that run on the Mac. | не опубликовано |  | ещё нет |
 | [Cue by Sophon](https://awesome-free-ai.yanstd.dev/s/cue-by-sophon/) | Free desktop voice dictation and daily AI credits on macOS and Windows (200 AI credits/day on the Free plan). | 200 AI credits/day | не указано | ещё нет |
 | [FireVoice](https://awesome-free-ai.yanstd.dev/s/firevoice/) | Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer. | не опубликовано |  | ещё нет |
+| [LyricReel](https://awesome-free-ai.yanstd.dev/s/lyricreel/) | Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with free 720p H.264 exports and no watermark. | Unlimited free 720p 30fps MP4 exports, no watermark or signup; optional one-time passes for 1080p/60fps ($4.90/24h) or 4K | без регистрации | ещё нет |
 | [Narrata](https://awesome-free-ai.yanstd.dev/s/narrata/) | Free open-source web app and Chrome extension that reads PDFs, EPUBs and web pages aloud in English with a voice that runs in the browser. | не опубликовано |  | ещё нет |
 | [VoxtMini](https://awesome-free-ai.yanstd.dev/s/voxtmini/) | Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default. | не опубликовано |  | ещё нет |
 

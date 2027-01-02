@@ -1,0 +1,59 @@
+id: nexroute
+name: NexRoute
+category: llm-api
+url: https://nexroute.run
+signup_url: https://nexroute.run/register
+summary: OpenAI-compatible API gateway with a permanent free tier on a daily token and request quota for e-mail-registered accounts.
+free_type: permanent
+limits: "100,000 tokens/day, 200 requests/day per account, 1 request/s per key, one at a time, 2,048 max output tokens; resets 00:00 UTC"
+access: [api]
+requires:
+  account: true
+  credit_card: false
+  phone: false
+api:
+  openai_compatible: true
+  base_url: https://nexroute.run/v1
+  keyless: false
+  models_endpoint_public: true
+models:
+  - granite-4.0-h-micro
+  - bge-base-en-v1.5
+commercial_use: null
+tos: ok
+data_use: "The gateway's server does not store request content and does not use it to train models; content is passed to the provider of the chosen model."
+ninerouterx_id: null
+affiliation: none
+notes: "A personal API key from the dashboard is required. The free models are granite-4.0-h-micro and bge-base-en-v1.5; past the quota a free model is served for the balance."
+watch:
+  url: https://nexroute.run/docs
+  contains: ["100,000 tokens", "200 requests"]
+status: unverified
+status_since: '2027-01-02'
+last_verified: null
+added: '2027-01-02'
+evidence:
+  - url: https://nexroute.run/docs
+    quote: "Every account has a daily quota of 100,000 tokens and 200 requests right after e-mail sign-up"
+    checked: '2027-01-02'
+  - url: https://nexroute.run/docs
+    quote: "The free models are granite-4.0-h-micro"
+    checked: '2027-01-02'
+  - url: https://nexroute.run/docs
+    quote: "It resets daily at 00:00 UTC"
+    checked: '2027-01-02'
+  - url: https://nexroute.run/docs
+    quote: "Free models go at 1 request per second per key, one request at a time."
+    checked: '2027-01-02'
+  - url: https://nexroute.run/docs
+    quote: "The output is capped at 2,048 tokens"
+    checked: '2027-01-02'
+  - url: https://nexroute.run/docs
+    quote: "Sign-up is by e-mail only — no phone verification."
+    checked: '2027-01-02'
+  - url: https://nexroute.run/docs
+    quote: "https://nexroute.run/v1"
+    checked: '2027-01-02'
+  - url: https://nexroute.run/privacy
+    quote: "The Service does not use request content to train models"
+    checked: '2027-01-02'

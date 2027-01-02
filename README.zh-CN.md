@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2027-01-02
 ----------------------------------------------------
  94  大模型 API                                $0.00
- 21  聊天应用                                  $0.00
+ 22  聊天应用                                  $0.00
  38  编程智能体与 IDE                          $0.00
  24  图像生成                                  $0.00
  21  视频生成                                  $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  托管 AI 应用                              $0.00
  10  网关与路由                                $0.00
 ----------------------------------------------------
-321  项服务，均有来源
+322  项服务，均有来源
 288  已人工核验
 合计                                           $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## 在网站上搜索
 
-[网站](https://awesome-free-ai.yanstd.dev/)把全部 321 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
+[网站](https://awesome-free-ai.yanstd.dev/)把全部 322 个服务放在一个页面上。可按名称、模型或用途搜索，并筛选无需信用卡、无需注册、兼容 OpenAI 或已内置于 9RouterX 的服务。每个服务都有独立页面，列出额度、限制和来源。
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="在 Awesome Free AI 网站上搜索 video，然后打开编程智能体分类" width="100%"></a>
 
@@ -192,7 +192,7 @@ npm install -g 9routerx && 9routerx
 
 ## 聊天应用
 
-可在浏览器或手机上免费使用的 AI 助手。 21 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
+可在浏览器或手机上免费使用的 AI 助手。 22 项服务，18 项已人工核验。 [在网站上比较](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | 服务 | 免费内容 | 限制 | 要求 | 核验 |
 | --- | --- | --- | --- | --- |
@@ -215,6 +215,7 @@ npm install -g 9routerx && 9routerx
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | 免费 Qwen 助手，支持对话、搜索、图像和视频生成。 | 未公布 | 未说明 | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | 无需注册 | 2026-12-16 |
 | [AI Boyfriend Call](https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/) | Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up. | Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90. | 无需注册 | 尚未 |
+| [KnownPet](https://awesome-free-ai.yanstd.dev/s/knownpet/) | Free web AI pet care advisor and pet-food label scanner with daily guest and signed-in chat limits plus no-signup dog and cat calculators. | 3 guest / 8 signed-in daily chats; 3 photo scans/day + 100 bags; no card required | 无需注册 | 尚未 |
 | [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | 无需银行卡 | 尚未 |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | 免费 Gemini 助手，可使用 Gemini、部分功能及 15 GB 云存储。 | Your limit refreshes every 5 hours until you reach your weekly limit. | 未说明 | 不可用 |
 

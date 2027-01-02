@@ -25,7 +25,7 @@ Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, i
 AWESOME FREE AI                           2027-01-02
 ----------------------------------------------------
  94  LLM APIs                                  $0.00
- 21  Chat apps                                 $0.00
+ 22  Chat apps                                 $0.00
  38  Coding agents and IDEs                    $0.00
  24  Image generation                          $0.00
  21  Video generation                          $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Host AI apps                              $0.00
  10  Gateways and routers                      $0.00
 ----------------------------------------------------
-321  services, each with a source
+322  services, each with a source
 288  verified by a person
 TOTAL                                          $0.00
 ```
@@ -47,7 +47,7 @@ TOTAL                                          $0.00
 
 ## Search it on the website
 
-The [website](https://awesome-free-ai.yanstd.dev/) has all 321 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
+The [website](https://awesome-free-ai.yanstd.dev/) has all 322 services on one page. Search by name, model or task, and filter to no credit card, no signup, OpenAI-compatible or built into 9RouterX. Every service gets its own page with the limits, the catch and the source.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Searching the Awesome Free AI website for video, then opening the coding agents category" width="100%"></a>
 
@@ -192,7 +192,7 @@ API keys with a free tier, free models or signup credit. Most are OpenAI-compati
 
 ## Chat apps
 
-Free AI assistants you use in the browser or on your phone. 21 services. 18 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/chat/).
+Free AI assistants you use in the browser or on your phone. 22 services. 18 verified by a person. [Compare them on the website](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Service | What's free | Limits | Needs | Checked |
 | --- | --- | --- | --- | --- |
@@ -215,6 +215,7 @@ Free AI assistants you use in the browser or on your phone. 21 services. 18 veri
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | Free Qwen assistant with chat, search, image and video generation. | not published | not stated | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | no signup | 2026-12-16 |
 | [AI Boyfriend Call](https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/) | Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up. | Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90. | no signup | not yet |
+| [KnownPet](https://awesome-free-ai.yanstd.dev/s/knownpet/) | Free web AI pet care advisor and pet-food label scanner with daily guest and signed-in chat limits plus no-signup dog and cat calculators. | 3 guest / 8 signed-in daily chats; 3 photo scans/day + 100 bags; no card required | no signup | not yet |
 | [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | no card | not yet |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | not stated | down |
 

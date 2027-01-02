@@ -1,6 +1,6 @@
 # Awesome Free AI
 
-> Curated, machine-readable list of free AI services: 321 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
+> Curated, machine-readable list of free AI services: 322 entries across llm apis, chat apps, coding agents and ides, image generation, video generation, audio, embeddings and rag, gpus and notebooks, credit programs, run models locally, agents and automation, host ai apps, gateways and routers. Each entry states what is free, the published limits, requirements, the source, and when a person last verified it. Updated 2027-01-02.
 
 - Full data (JSON): https://awesome-free-ai.yanstd.dev/free-ai.json
 - LLM providers only: https://raw.githubusercontent.com/yanstd888/awesome-free-ai/main/dist/providers.json
@@ -124,6 +124,7 @@
 - [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/): Free Qwen assistant with chat, search, image and video generation. Verified 2026-12-16.
 - [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/): Chat with Z.ai's GLM models; guest mode works without an account. Limits: Not published. Verified 2026-12-16.
 - [AI Boyfriend Call](https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/): Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up. Limits: Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90.. Not verified yet.
+- [KnownPet](https://awesome-free-ai.yanstd.dev/s/knownpet/): Free web AI pet care advisor and pet-food label scanner with daily guest and signed-in chat limits plus no-signup dog and cat calculators. Limits: 3 guest / 8 signed-in daily chats; 3 photo scans/day + 100 bags; no card required. Not verified yet.
 - [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/): Free chat with Seb AI on free models plus a daily allowance of premium-model messages. Limits: Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC. Not verified yet.
 - [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/): Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. Limits: Your limit refreshes every 5 hours until you reach your weekly limit.. Not verified yet.
 

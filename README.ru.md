@@ -25,7 +25,7 @@
 AWESOME FREE AI                           2027-01-02
 ----------------------------------------------------
  94  API LLM                                   $0.00
- 21  Чаты                                      $0.00
+ 22  Чаты                                      $0.00
  38  Агенты для кода и IDE                     $0.00
  24  Генерация изображений                     $0.00
  21  Генерация видео                           $0.00
@@ -38,7 +38,7 @@ AWESOME FREE AI                           2027-01-02
   7  Хостинг ИИ-приложений                     $0.00
  10  Шлюзы и роутеры                           $0.00
 ----------------------------------------------------
-321  сервисов, у каждого есть источник
+322  сервисов, у каждого есть источник
 288  проверено человеком
 ИТОГО                                          $0.00
 ```
@@ -47,7 +47,7 @@ AWESOME FREE AI                           2027-01-02
 
 ## Искать на сайте
 
-На [сайте](https://awesome-free-ai.yanstd.dev/) все 321 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
+На [сайте](https://awesome-free-ai.yanstd.dev/) все 322 сервисов на одной странице. Ищите по названию, модели или задаче и фильтруйте по «без карты», «без регистрации», «совместимо с OpenAI» или «встроено в 9RouterX». У каждого сервиса своя страница с лимитами, подвохом и источником.
 
 <a href="https://awesome-free-ai.yanstd.dev/"><img src="assets/demo.gif" alt="Поиск video на сайте Awesome Free AI и открытие категории агентов для кода" width="100%"></a>
 
@@ -192,7 +192,7 @@ npm install -g 9routerx && 9routerx
 
 ## Чаты
 
-Бесплатные ИИ-помощники для браузера и телефона. 21 сервисов. 18 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/chat/).
+Бесплатные ИИ-помощники для браузера и телефона. 22 сервисов. 18 проверено человеком. [Сравнить на сайте](https://awesome-free-ai.yanstd.dev/c/chat/).
 
 | Сервис | Что бесплатно | Лимиты | Требования | Проверено |
 | --- | --- | --- | --- | --- |
@@ -215,6 +215,7 @@ npm install -g 9routerx && 9routerx
 | [Qwen Chat](https://awesome-free-ai.yanstd.dev/s/qwen-chat/) | Free Qwen assistant with chat, search, image and video generation. | не опубликовано | не указано | 2026-12-16 |
 | [Z.ai Chat](https://awesome-free-ai.yanstd.dev/s/z-ai-chat/) | Chat with Z.ai's GLM models; guest mode works without an account. | Not published | без регистрации | 2026-12-16 |
 | [AI Boyfriend Call](https://awesome-free-ai.yanstd.dev/s/aiboyfriendcall/) | Free daily 30s live bidirectional voice call, 3 warm-up text turns, portrait preview and 14s voicemails with no sign-up. | Free daily allowance: 30s live voice (eligible regions), 3 warm-up texts, portrait preview and 14s voicemails; one-time passes from $9.90. | без регистрации | ещё нет |
+| [KnownPet](https://awesome-free-ai.yanstd.dev/s/knownpet/) | Free web AI pet care advisor and pet-food label scanner with daily guest and signed-in chat limits plus no-signup dog and cat calculators. | 3 guest / 8 signed-in daily chats; 3 photo scans/day + 100 bags; no card required | без регистрации | ещё нет |
 | [Seb AI](https://awesome-free-ai.yanstd.dev/s/seb-ai/) | Free chat with Seb AI on free models plus a daily allowance of premium-model messages. | Unlimited messages with free Models; 12 premium Models per day; no API Credits; resets 00:00 UTC | без карты | ещё нет |
 | [Gemini app](https://awesome-free-ai.yanstd.dev/s/gemini-app/) | Free Gemini assistant with access to Gemini, limited features and 15 GB of cloud storage. | Your limit refreshes every 5 hours until you reach your weekly limit. | не указано | недоступно |
 

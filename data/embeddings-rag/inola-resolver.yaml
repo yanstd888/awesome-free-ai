@@ -5,7 +5,7 @@ url: https://inola.ai/docs/models/resolver/
 signup_url: https://console.inola.ai/
 summary: "Free API plan for a model that answers questions about a document with exact quotes from it."
 free_type: permanent
-limits: "Up to 30,000 documents/month in batch or 15,000 real-time"
+limits: "Shared free allowance; est. up to 30,000 docs/month batch or 15,000 real-time at 1,000 tokens/doc, varies by model"
 access: [api]
 requires:
   account: true
@@ -18,7 +18,7 @@ api:
   models_endpoint_public: false
 commercial_use: null
 tos: ok
-data_use: null
+data_use: "Data is processed in the EU."
 ninerouterx_id: null
 affiliation: none
 notes: "The monthly allowance is shared by all Inola models."
@@ -31,4 +31,7 @@ evidence:
     checked: '2027-01-02'
   - url: https://inola.ai/
     quote: "No card to start"
+    checked: '2027-01-02'
+  - url: https://inola.ai/
+    quote: "Estimates assume documents of 1,000 tokens (about 750 words); actual capacity depends on the model and is shared across all models in your plan."
     checked: '2027-01-02'

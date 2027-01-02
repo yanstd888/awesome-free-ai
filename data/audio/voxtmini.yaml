@@ -1,0 +1,37 @@
+id: voxtmini
+name: VoxtMini
+category: audio
+url: https://actnow.dev/voxtmini
+signup_url: https://github.com/hehehai/VoxtMini/releases
+summary: Free open-source Mac dictation app that types what you say into any app, with speech models that run on the Mac by default.
+free_type: open-source
+limits: null
+open_source:
+  license: Apache-2.0
+  repo: https://github.com/hehehai/VoxtMini
+access:
+- app
+requires:
+  account: false
+  credit_card: false
+  phone: false
+commercial_use: null
+tos: ok
+data_use: null
+tags:
+- speech-to-text
+- dictation
+- open-source
+- macos
+affiliation: none
+notes: "Disclosure: submitted by the maker of VoxtMini. Needs macOS 15 or later on Apple silicon and a model download. Dictates in English, Chinese and Japanese. A feature uses a remote service only if you choose one for it. GitHub Releases need no account; the download on actnow.dev asks for a free one."
+status: unverified
+last_verified: null
+added: '2027-01-02'
+evidence:
+- url: https://actnow.dev/voxtmini
+  quote: "Free and open source (Apache-2.0)"
+  checked: '2027-01-02'
+- url: https://actnow.dev/voxtmini
+  quote: "Local models are the default; a feature uses a remote service only when you choose one for it."
+  checked: '2027-01-02'

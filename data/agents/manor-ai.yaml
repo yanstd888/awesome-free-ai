@@ -1,0 +1,36 @@
+id: manor-ai
+name: Manor AI
+category: agents
+url: https://github.com/manor-os/manor-ai
+summary: Self-hosted AI workspace platform, free to run yourself, where agents work on the team's own documents, tasks and tools.
+free_type: open-source
+limits: null
+access:
+  - self-host
+  - web
+requires:
+  account: true
+  credit_card: null
+  phone: null
+  other: Needs your own model provider key (BYOK), added in Settings, before agents can answer
+open_source:
+  license: Sustainable Use License 1.0
+  repo: https://github.com/manor-os/manor-ai
+watch:
+  url: https://raw.githubusercontent.com/manor-os/manor-ai/main/LICENSE
+  contains: ["Sustainable Use License"]
+commercial_use: null
+data_use: Self-hosted; workspace data stays in your deployment, model calls go to your BYOK provider.
+tos: ok
+affiliation: none
+notes: "Submitted by a Manor AI team member. Sustainable Use License 1.0: internal, personal and non-commercial use permitted; charging for a hosted service is not."
+status: unverified
+last_verified: null
+added: '2026-12-30'
+evidence:
+  - url: https://raw.githubusercontent.com/manor-os/manor-ai/main/LICENSE
+    quote: The licensor grants you a non-exclusive, royalty-free, worldwide, non-sublicensable, non-transferable license to use, copy, distribute, make available, and prepare derivative works of the software
+    checked: '2026-12-30'
+  - url: https://github.com/manor-os/manor-ai
+    quote: "After signing in, add your model provider keys in Settings. Manor AI is BYOK in self-hosted deployments"
+    checked: '2027-01-02'

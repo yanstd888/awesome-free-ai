@@ -2,9 +2,9 @@ id: lyricreel
 name: LyricReel
 category: audio
 url: https://lyricreel.app/
-summary: Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with unlimited free 720p H.264 exports and no watermark.
+summary: Browser-local lyric video maker, karaoke highlight generator, and audio visualizer with free 720p H.264 exports and no watermark.
 summary_i18n:
-  zh-CN: 浏览器本地运行的歌词视频与卡拉 OK 字幕视频制作工具，支持音频可视化、免登录无限免费导出 720p 无水印 MP4，音视频不上传服务器。
+  zh-CN: 浏览器本地运行的歌词视频与卡拉 OK 字幕视频制作工具，支持音频可视化、免登录免费导出 720p 无水印 MP4，音视频不上传服务器。
 free_type: permanent
 limits: "Unlimited free 720p 30fps MP4 exports, no watermark or signup; optional one-time passes for 1080p/60fps ($4.90/24h) or 4K"
 access:
@@ -12,7 +12,7 @@ access:
 requires:
   account: false
   credit_card: false
-  phone: null
+  phone: false
 tos: ok
 data_use: Songs, images, and lyrics stay in the browser and are not uploaded; optional speech models load from Hugging Face CDN without sending audio.
 commercial_use: true
@@ -30,11 +30,11 @@ watch:
     - Free MP4s have no watermark and no outro card.
     - Unlimited free exports
 status: unverified
-last_verified: '2026-12-31'
+last_verified: null
 added: '2026-12-31'
 evidence:
   - url: https://lyricreel.app/pricing
-    quote: "Free $0 Unlimited free exports · No sign-up 720p, 30 fps H."
+    quote: "Unlimited free exports · No sign-up"
     note: Pricing page documenting unlimited free 720p 30fps exports without signup.
     checked: '2026-12-31'
   - url: https://lyricreel.app/pricing
